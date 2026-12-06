@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>UIA scan benchmark</title>
+<form>
+    <label for="email">Email address</label>
+    <input type="email" id="email">
+    <label for="priority">Priority</label>
+    <select id="priority"><option value="normal">Normal</option><option value="urgent">Urgent</option></select>
+    <label for="subscribe">Subscribe</label>
+    <input type="checkbox" id="subscribe">
+    <button id="save">Save</button>
+</form>
+<p role="status"></p>
+<div hidden id="background"></div>
+<script>
+    const background = document.getElementById("background");
+    const count = document.querySelectorAll("*").length;
+    const fragment = document.createDocumentFragment();
+    for (let i = count; i < 5000; i++) fragment.append(document.createElement("span"));
+    background.append(fragment);
+    document.querySelector("form").onsubmit = (event) => {
+        event.preventDefault();
+        document.querySelector('[role="status"]').textContent = "Saved";
+    };
+</script>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>UIA controls</title>
+<h1>Test controls</h1>
+<form aria-label="Preferences">
+    <label for="email">Email address</label><input id="email" type="email">
+    <label>Password <input type="password" value="secret-test-password"></label>
+    <label>Search term <input type="search"></label>
+    <label>Quantity <input type="number"></label>
+    <label>Home page <input type="url"></label>
+    <label>Phone <input type="tel"></label>
+    <label>Delivery date <input type="date"></label>
+    <label>Priority <select><option value="normal">Normal</option><option value="urgent">Urgent</option></select></label>
+    <label><input type="checkbox"> Subscribe</label>
+    <label><input type="radio" name="plan"> Solo</label>
+    <label><input type="radio" name="plan"> Team</label>
+    <label>Notes <textarea></textarea></label>
+    <button type="button" disabled>Disabled control</button>
+    <div aria-disabled="true"><button type="button">Disabled descendant</button></div>
+    <button type="button" hidden>Hidden control</button>
+    <div inert><button type="button">Inert control</button></div>
+    <input type="hidden" value="secret-hidden-token">
+    <button type="submit" data-testid="save">Save preferences</button>
+    <p role="status"></p>
+</form>
+<div role="textbox" aria-label="Editable note" contenteditable="true">secret-editor-value</div>
+<div role="button" tabindex="0" aria-labelledby="custom-label" id="custom">Custom</div>
+<span id="custom-label">Open details</span>
+<label>Read only <input readonly value="secret-readonly-value"></label>
+<details><summary>Collapsible details</summary><button>Hidden by details</button></details>
+<label>Upload file <input type="file"></label>
+<label>Volume <input type="range"></label>
+<a href="/frame.html">Read documentation</a>
+<button id="replace" type="button">Replace save button</button>
+<button id="duplicate" type="button">Duplicate save button</button>
+<table>
+    <tbody>
+        <tr data-key="alpha"><th scope="row">Alpha</th><td><button data-testid="edit">Edit</button></td></tr>
+        <tr data-key="beta"><th scope="row">Beta</th><td><button data-testid="edit">Edit</button></td></tr>
+    </tbody>
+</table>
+<p id="row-result"></p>
+<div id="shadow-host"></div>
+<script>
+    const form = document.querySelector("form");
+    let saves = 0;
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        form.querySelector('[role="status"]').textContent = "Saved " + (++saves);
+    });
+    const replaceSave = () => {
+        const save = form.querySelector('[data-testid="save"]');
+        save.replaceWith(save.cloneNode(true));
+    };
+    document.getElementById("replace").onclick = replaceSave;
+    document.getElementById("duplicate").onclick = () => {
+        const save = form.querySelector('[data-testid="save"]');
+        save.replaceWith(save.cloneNode(true), save.cloneNode(true));
+    };
+    document.querySelector("table").addEventListener("click", (event) => {
+        if (event.target.localName === "button") {
+            document.getElementById("row-result").textContent =
+                "Editing " + event.target.closest("[data-key]").dataset.key;
+        }
+    });
+    document.getElementById("custom").addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+            document.getElementById("row-result").textContent = "Details opened";
+        }
+    });
+    const shadow = document.getElementById("shadow-host").attachShadow({ mode: "open" });
+    shadow.innerHTML = '<button id="shadow-action">Shadow action</button><p role="status"></p>';
+    shadow.querySelector("button").onclick = () => {
+        shadow.querySelector('[role="status"]').textContent = "Shadow action done";
+    };
+</script>

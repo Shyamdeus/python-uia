@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Session isolation</title>
+<form>
+    <label for="account">Account marker</label><input id="account" required>
+    <button>Save marker</button>
+</form>
+<p id="result"></p>
+<script>
+    const input = document.querySelector("input");
+    const result = document.getElementById("result");
+    function show() {
+        const cookie = document.cookie.split("; ").find((entry) => entry.startsWith("account="));
+        const marker = localStorage.getItem("account");
+        result.textContent = marker && cookie === ("account=" + marker) ? "Current: " + marker : "No marker";
+    }
+    document.querySelector("form").onsubmit = (event) => {
+        event.preventDefault();
+        if (!/^[a-z0-9-]+$/.test(input.value)) return;
+        localStorage.setItem("account", input.value);
+        document.cookie = "account=" + input.value + "; Path=/; SameSite=Lax";
+        show();
+    };
+    show();
+</script>

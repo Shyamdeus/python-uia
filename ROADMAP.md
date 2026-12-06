@@ -1,5 +1,11 @@
 # Python UIA development roadmap
 
+## Alpha status
+
+Version 0.1.0a1 includes the browser foundation, DOM scanner, verified actions, frame and open shadow-root inspection, named session profiles, CLI, and authenticated local API. Six runnable framework fixtures cover the current compatibility examples. See the [verification and benchmark guide](benchmarks/README.md) for test coverage and results.
+
+The milestones below retain the original acceptance targets. Broader framework and UI-library coverage, headed benchmark runs, full persistent browser profiles, and optional MCP, desktop, and vision work remain roadmap items.
+
 ## Architecture
 
 - **Browser runtime** — Async Playwright with Chromium in headed and headless modes. Use isolated contexts for separate sessions and dedicated profile directories when full persistence is needed. Keep cookies, storage, permissions, and element inventories scoped to each session. Request reauthentication when a saved session expires.

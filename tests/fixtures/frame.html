@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Framed controls</title>
+<button id="confirm">Confirm frame</button>
+<p role="status"></p>
+<script>
+    document.querySelector("button").onclick = () => {
+        document.querySelector('[role="status"]').textContent = "Frame confirmed";
+    };
+</script>

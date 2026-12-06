@@ -1,0 +1,119 @@
+{
+  "python": "3.14.5",
+  "os": "Windows",
+  "iterations_per_session": 15,
+  "results": [
+    {
+      "implementation": "python-uia",
+      "concurrency": 1,
+      "browser_version": "159.0.8154.6",
+      "seconds": 1.178,
+      "jobs_per_minute": 50.9,
+      "session_budgets_met": 1,
+      "verified_actions": 30,
+      "expected_actions": 30,
+      "memory_snapshot": {
+        "python_rss_mib": 56.07,
+        "browser_rss_mib": 197.13
+      }
+    },
+    {
+      "implementation": "playwright-explicit",
+      "concurrency": 1,
+      "browser_version": "159.0.8154.6",
+      "seconds": 0.973,
+      "jobs_per_minute": 61.6,
+      "session_budgets_met": 1,
+      "verified_actions": 30,
+      "expected_actions": 30,
+      "memory_snapshot": {
+        "python_rss_mib": 56.22,
+        "browser_rss_mib": 192.89
+      }
+    },
+    {
+      "implementation": "python-uia",
+      "concurrency": 3,
+      "browser_version": "159.0.8154.6",
+      "seconds": 1.468,
+      "jobs_per_minute": 122.6,
+      "session_budgets_met": 3,
+      "verified_actions": 90,
+      "expected_actions": 90,
+      "memory_snapshot": {
+        "python_rss_mib": 56.79,
+        "browser_rss_mib": 362.09
+      }
+    },
+    {
+      "implementation": "playwright-explicit",
+      "concurrency": 3,
+      "browser_version": "159.0.8154.6",
+      "seconds": 1.229,
+      "jobs_per_minute": 146.4,
+      "session_budgets_met": 3,
+      "verified_actions": 90,
+      "expected_actions": 90,
+      "memory_snapshot": {
+        "python_rss_mib": 57.15,
+        "browser_rss_mib": 278.67
+      }
+    },
+    {
+      "implementation": "python-uia",
+      "concurrency": 5,
+      "browser_version": "159.0.8154.6",
+      "seconds": 2.231,
+      "jobs_per_minute": 134.4,
+      "session_budgets_met": 5,
+      "verified_actions": 150,
+      "expected_actions": 150,
+      "memory_snapshot": {
+        "python_rss_mib": 57.68,
+        "browser_rss_mib": 524.34
+      }
+    },
+    {
+      "implementation": "playwright-explicit",
+      "concurrency": 5,
+      "browser_version": "159.0.8154.6",
+      "seconds": 1.767,
+      "jobs_per_minute": 169.8,
+      "session_budgets_met": 5,
+      "verified_actions": 150,
+      "expected_actions": 150,
+      "memory_snapshot": {
+        "python_rss_mib": 58.0,
+        "browser_rss_mib": 510.48
+      }
+    },
+    {
+      "implementation": "python-uia",
+      "concurrency": 10,
+      "browser_version": "159.0.8154.6",
+      "seconds": 5.037,
+      "jobs_per_minute": 119.1,
+      "session_budgets_met": 10,
+      "verified_actions": 300,
+      "expected_actions": 300,
+      "memory_snapshot": {
+        "python_rss_mib": 58.8,
+        "browser_rss_mib": 950.27
+      }
+    },
+    {
+      "implementation": "playwright-explicit",
+      "concurrency": 10,
+      "browser_version": "159.0.8154.6",
+      "seconds": 2.934,
+      "jobs_per_minute": 204.5,
+      "session_budgets_met": 10,
+      "verified_actions": 300,
+      "expected_actions": 300,
+      "memory_snapshot": {
+        "python_rss_mib": 58.82,
+        "browser_rss_mib": 914.67
+      }
+    }
+  ]
+}

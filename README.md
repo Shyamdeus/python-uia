@@ -1,15 +1,36 @@
 # Python UIA
 
-Python UIA (User Interface Automation) is a planned Python library for browser automation. It will discover interactive controls, assign them references that scripts can use, and verify the outcome of each action. The first release will build on Chromium and Playwright.
+Python UIA discovers interactive controls in Chromium, gives them session-scoped IDs, and verifies browser actions. It uses async Playwright and works from Python, the command line, or a local HTTP API.
 
-**Project status** — Planning. This repository contains the design and development roadmap. The first milestone is a runnable browser foundation.
+**Version 0.1.0a1** is an early alpha. The repository includes runnable samples for plain HTML, React, Vue, Svelte, HTMX, and open-shadow Web Components.
 
-## Planned capabilities
+## Quick start
 
-- Discover buttons, links, form fields, and custom controls from the rendered DOM and accessibility information.
-- Return a structured inventory and let scripts click, fill, and select controls through session-scoped references.
-- Run workflows in isolated browser sessions with named profiles and explicit account selection.
-- Verify outcomes such as a visible confirmation or a changed field value, and report stale or ambiguous targets.
-- Test against local fixtures for popular web frameworks and UI libraries, with optional filtering for known ads and trackers.
+Clone the repository and run these commands from its root with Python 3.11 or newer and uv installed.
 
-See the [development roadmap](ROADMAP.md) for the architecture, milestone criteria, and benchmark plan.
+```shell
+uv sync
+uv run playwright install chromium
+uv run python -m http.server 8000 --bind 127.0.0.1 --directory tests/fixtures
+```
+
+In a second terminal, scan the local test page.
+
+```shell
+uv run python-uia scan http://127.0.0.1:8000/
+```
+
+The JSON inventory shows roles, names, supported actions, viewport bounds, and UIA IDs. IDs belong to the live page that produced them. Use the SDK or local API when you want to scan and act in the same session.
+
+## Tutorials
+
+- [Run the same workflow across six web frameworks](docs/frameworks.md) and see how Python UIA handles a React rerender, an HTMX partial update, and open shadow DOM.
+- [Discover controls and verify actions with Python](docs/python-sdk.md), including isolated profiles, filtering, and error handling.
+- [Run the authenticated local HTTP API](docs/local-api.md) and submit a verified workflow.
+- [Run the tests and compare with raw Playwright](benchmarks/README.md).
+
+## Scope
+
+The alpha supports native controls, common ARIA widgets, nested frames, and open shadow roots. Matching uses DOM and accessibility cues, with stable IDs or test IDs for safe reuse after a rerender. Browsing starts in compatibility mode. Configurable request filters can block hosts or resource types when you enable them.
+
+Closed shadow DOM, canvas-only controls, additional framework coverage, and optional desktop, visual, and MCP integrations are tracked in the [development roadmap](ROADMAP.md).

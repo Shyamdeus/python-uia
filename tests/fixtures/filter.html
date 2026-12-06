@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Request filtering</title>
+<p id="essential"></p>
+<p id="tracker"></p>
+<script>
+    const sameOrigin = new URL("/frame.html", location.href);
+    const tracker = new URL(sameOrigin);
+    tracker.hostname = "localhost";
+    fetch(sameOrigin).then(() => {
+        document.getElementById("essential").textContent = "Essential request loaded";
+    });
+    const frame = document.createElement("iframe");
+    frame.src = tracker;
+    document.body.append(frame);
+    fetch(tracker, { mode: "no-cors" }).then(
+        () => { document.getElementById("tracker").textContent = "Tracker request loaded"; },
+        () => { document.getElementById("tracker").textContent = "Tracker request blocked"; },
+    );
+</script>
