@@ -1,0 +1,58 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:17+00:00",
+  "requested_url": "https://account.squarespace.com/",
+  "candidate_workflow": "login and CMS",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 11,
+  "observed_url": "https://login.squarespace.com/api/1/login/oauth/provider/authorize",
+  "inventory": {
+    "url": "https://login.squarespace.com/api/1/login/oauth/provider/authorize",
+    "inventory": "before.jsonl",
+    "page_id": "52f835b6204344dbade650737e3f2045",
+    "session_id": "559bb101e79f41d5b8f15764c18b6970",
+    "revision": 1,
+    "controls": 11,
+    "in_viewport": 11,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 4,
+      "generic": 2,
+      "link": 3,
+      "textbox": 2
+    },
+    "skipped_frames": 1
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "cea64423cf9541f2beb5ffed54d63351",
+        "role": "textbox",
+        "name": "Email address"
+      },
+      {
+        "uia_id": "3cf7747b3a0742d7b13cfe8d883113b3",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "1013935145094336bcc9ac0ebd1c9078",
+        "role": "generic",
+        "name": "<div>Please enable Javascript to use this application.</div> Create AccountLog into SquarespaceEmail addressPasswordLog InorContinue with GoogleContinue with AppleContinue with FacebookCan’t log in?"
+      },
+      {
+        "uia_id": "de4037e8e68a481d9466cb3413d565a6",
+        "role": "generic",
+        "name": "Create AccountLog into SquarespaceEmail addressPasswordLog InorContinue with GoogleContinue with AppleContinue with FacebookCan’t log in?"
+      },
+      {
+        "uia_id": "e849d2deda1c4dfe9845f053b5497f1a",
+        "role": "link",
+        "name": "Can’t log in?"
+      }
+    ]
+  }
+}

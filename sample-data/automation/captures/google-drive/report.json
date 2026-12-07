@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:53+00:00",
+  "requested_url": "https://drive.google.com/",
+  "candidate_workflow": "login, document and file upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 9,
+  "observed_url": "https://accounts.google.com/v3/signin/identifier",
+  "inventory": {
+    "url": "https://accounts.google.com/v3/signin/identifier",
+    "inventory": "before.jsonl",
+    "page_id": "91f0a61192e141a58fda15a160401c1a",
+    "session_id": "d4a260cc67c743ebb5fc7f9bfa1c8b65",
+    "revision": 1,
+    "controls": 9,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "combobox": 1,
+      "link": 6,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "794537f36e4e4090970fae5d054ab50c",
+        "role": "textbox",
+        "name": "Email or phone"
+      }
+    ]
+  }
+}

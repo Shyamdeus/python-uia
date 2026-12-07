@@ -1,0 +1,26 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:40+00:00",
+  "requested_url": "https://partner.booking.com/",
+  "candidate_workflow": "partner entry and property details",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 202,
+  "controls": 3,
+  "observed_url": "https://partner.booking.com/",
+  "inventory": {
+    "url": "https://partner.booking.com/",
+    "inventory": "before.jsonl",
+    "page_id": "98487016d424433bb001819371f5d7ab",
+    "session_id": "5a82a619851a45e2814661f49d9d62e5",
+    "revision": 1,
+    "controls": 3,
+    "in_viewport": 3,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "combobox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

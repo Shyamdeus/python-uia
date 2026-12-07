@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:07+00:00",
+  "requested_url": "https://monday.com/",
+  "candidate_workflow": "login and work intake",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 124,
+  "observed_url": "https://monday.com/",
+  "inventory": {
+    "url": "https://monday.com/",
+    "inventory": "before.jsonl",
+    "page_id": "ab19e47025844b249e4e5a046396ab99",
+    "session_id": "c1e45a55066f4b36bd819a2694d7076e",
+    "revision": 1,
+    "controls": 124,
+    "in_viewport": 15,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 11,
+      "generic": 2,
+      "link": 94,
+      "tab": 17
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "275ea6f1ebd2452ab6c0d0c59bddcfbc",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

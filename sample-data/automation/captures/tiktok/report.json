@@ -1,0 +1,11 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:40+00:00",
+  "requested_url": "https://www.tiktok.com/upload",
+  "candidate_workflow": "creator video upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "navigation_error",
+  "http_status": null,
+  "controls": 0,
+  "error_code": "ACTION_FAILED",
+  "detail": "Navigation failed."
+}

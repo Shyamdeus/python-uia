@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:03+00:00",
+  "requested_url": "https://zoom.us/signin",
+  "candidate_workflow": "login and meeting setup",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://zoom.us/signin",
+  "inventory": {
+    "url": "https://zoom.us/signin",
+    "inventory": "before.jsonl",
+    "page_id": "201960ae8d7c492ba6f449286634b91e",
+    "session_id": "8183d407ad0040f99e99ec3fea23b639",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

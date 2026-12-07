@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:54+00:00",
+  "requested_url": "https://www.dropbox.com/login",
+  "candidate_workflow": "login, file upload and sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://www.dropbox.com/login",
+  "inventory": {
+    "url": "https://www.dropbox.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "9ea1a6f6310b4cf1abbe68d97c54749e",
+    "session_id": "51dbe170b5be4d9f932286f33514cae3",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

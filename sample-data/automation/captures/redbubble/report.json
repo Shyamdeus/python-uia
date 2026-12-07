@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:33+00:00",
+  "requested_url": "https://www.redbubble.com/",
+  "candidate_workflow": "login and artwork listing",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.redbubble.com/",
+  "inventory": {
+    "url": "https://www.redbubble.com/",
+    "inventory": "before.jsonl",
+    "page_id": "3fa4b400af684270b654793688a02a60",
+    "session_id": "f2976134eb504ac59a13af761d611292",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:14+00:00",
+  "requested_url": "https://tally.so/",
+  "candidate_workflow": "login and forms with uploads",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 123,
+  "observed_url": "https://tally.so/",
+  "inventory": {
+    "url": "https://tally.so/",
+    "inventory": "before.jsonl",
+    "page_id": "8b2199d61c0b4004b19229d705b7de19",
+    "session_id": "987eb37179ed43dd80bb8336abcce5ef",
+    "revision": 1,
+    "controls": 123,
+    "in_viewport": 8,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 4,
+      "generic": 27,
+      "link": 92
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "edfaaad50b6846bcb658cfe01958c224",
+        "role": "link",
+        "name": "Log in"
+      }
+    ],
+    "upload": [
+      {
+        "uia_id": "7b4097aba5e74d5f9f7fbe557eb48a83",
+        "role": "link",
+        "name": "File uploads"
+      }
+    ]
+  }
+}

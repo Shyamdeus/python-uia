@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:45+00:00",
+  "requested_url": "https://web.whatsapp.com/",
+  "candidate_workflow": "QR login and file sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 6,
+  "observed_url": "https://web.whatsapp.com/",
+  "inventory": {
+    "url": "https://web.whatsapp.com/",
+    "inventory": "before.jsonl",
+    "page_id": "d5afe868fa914d8c86d141623f1fc21a",
+    "session_id": "b1bc7ec3c50343b195bc1b4f1a2839cf",
+    "revision": 1,
+    "controls": 6,
+    "in_viewport": 6,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 6
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,12 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:15+00:00",
+  "requested_url": "https://www.canva.com/login/",
+  "candidate_workflow": "login, asset upload and design export",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.canva.com/login/",
+  "error_code": "SCAN_FAILED",
+  "detail": "Could not scan the main document."
+}

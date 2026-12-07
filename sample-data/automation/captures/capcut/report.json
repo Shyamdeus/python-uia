@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:16+00:00",
+  "requested_url": "https://www.capcut.com/",
+  "candidate_workflow": "login and video editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 93,
+  "observed_url": "https://www.capcut.com/",
+  "inventory": {
+    "url": "https://www.capcut.com/",
+    "inventory": "before.jsonl",
+    "page_id": "6eff36ebdb9e42588228ff6744fab533",
+    "session_id": "0289026a55324e1cafcb9d3c83beddc7",
+    "revision": 1,
+    "controls": 93,
+    "in_viewport": 14,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 18,
+      "generic": 6,
+      "link": 69
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

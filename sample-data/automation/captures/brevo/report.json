@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:32+00:00",
+  "requested_url": "https://www.brevo.com/",
+  "candidate_workflow": "login and campaign editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 99,
+  "observed_url": "https://www.brevo.com/",
+  "inventory": {
+    "url": "https://www.brevo.com/",
+    "inventory": "before.jsonl",
+    "page_id": "22b7c6809f1a4caba0f410957c9bf861",
+    "session_id": "201eb3dda9cc41a2b860e863067185c3",
+    "revision": 1,
+    "controls": 99,
+    "in_viewport": 11,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "link": 91,
+      "tab": 2,
+      "tabpanel": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "c77c774cd9664affbe1e56cb36e6b330",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

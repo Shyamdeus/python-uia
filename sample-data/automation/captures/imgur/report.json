@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:02+00:00",
+  "requested_url": "https://imgur.com/upload",
+  "candidate_workflow": "image creation and upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://imgur.com/upload",
+  "inventory": {
+    "url": "https://imgur.com/upload",
+    "inventory": "before.jsonl",
+    "page_id": "463efb7c633c4e3e8cf09cca1d9d96ce",
+    "session_id": "31d5b8f437eb49eb8f07deb648342484",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:21+00:00",
+  "requested_url": "https://www.ebay.com/sl/sell",
+  "candidate_workflow": "seller entry and item photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 2,
+  "observed_url": "https://www.ebay.com/splashui/challenge",
+  "inventory": {
+    "url": "https://www.ebay.com/splashui/challenge",
+    "inventory": "before.jsonl",
+    "page_id": "0e77e9aae7e34ac1b7c4157911af8102",
+    "session_id": "ff64adff77db4df19f022bbef8025c48",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 2,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

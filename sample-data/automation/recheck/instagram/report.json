@@ -1,0 +1,54 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:45+00:00",
+  "requested_url": "https://www.instagram.com/accounts/login/",
+  "candidate_workflow": "photo posts, stories",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 21,
+  "observed_url": "https://www.instagram.com/accounts/login/",
+  "inventory": {
+    "url": "https://www.instagram.com/accounts/login/",
+    "inventory": "before.jsonl",
+    "page_id": "3ce4396634b6465eb68d535f4c08ac10",
+    "session_id": "39aa993ec54240b39ecbf1903c6aa5f0",
+    "revision": 1,
+    "controls": 21,
+    "in_viewport": 21,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 18,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "1491d12a08104acba84f154cb69035cb",
+        "role": "textbox",
+        "name": "Mobile number, username or email"
+      },
+      {
+        "uia_id": "bfaeff6ceadf442aacbefe643a110b96",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "cc598488db074bb0b09d603762b8655a",
+        "role": "button",
+        "name": "Log in with Facebook"
+      }
+    ],
+    "upload": [
+      {
+        "uia_id": "08378ede5d4d4c919a78d27013055ff6",
+        "role": "link",
+        "name": "Contact Uploading & Non-Users"
+      }
+    ]
+  }
+}

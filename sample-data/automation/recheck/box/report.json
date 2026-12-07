@@ -1,0 +1,53 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:21+00:00",
+  "requested_url": "https://account.box.com/login",
+  "candidate_workflow": "login, file upload and sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 13,
+  "observed_url": "https://account.box.com/login",
+  "inventory": {
+    "url": "https://account.box.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "af2ebbf62d91420995e9c338545a4c7f",
+    "session_id": "95e8460f59c24952ad8e7665a686317d",
+    "revision": 1,
+    "controls": 13,
+    "in_viewport": 13,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 4,
+      "generic": 1,
+      "link": 7,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "39604536d418493bb1efb9c8395a8a0f",
+        "role": "textbox",
+        "name": "Email Address"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "8242dc5afabb43bc84ce241a7858eb27",
+        "role": "generic",
+        "name": "English (US)Sign UpSign In to Your AccountEmail AddressNextorSign in with GoogleNot your device? Sign in privately. Learn moreDon't have an account? Sign Up© 2026 BoxPrivacy PolicyTermsHelpSign in with Google"
+      },
+      {
+        "uia_id": "407a221fd3f34cdeaf551fe0a764e3ac",
+        "role": "button",
+        "name": "Sign in with Google"
+      },
+      {
+        "uia_id": "24f6abc7077e44c89a937e5df3e9caa6",
+        "role": "link",
+        "name": "Sign in with Google"
+      }
+    ]
+  }
+}

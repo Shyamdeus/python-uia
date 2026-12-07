@@ -1,0 +1,62 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:15+00:00",
+  "requested_url": "https://www.jotform.com/login/",
+  "candidate_workflow": "login and forms",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 10,
+  "observed_url": "https://www.jotform.com/login/",
+  "inventory": {
+    "url": "https://www.jotform.com/login/",
+    "inventory": "before.jsonl",
+    "page_id": "bdda788caae5467182bea18f9184ede7",
+    "session_id": "fd8d19a4ae0d4471955d33e16bf53bc9",
+    "revision": 1,
+    "controls": 10,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 7,
+      "link": 1,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "866269aa9252445199f3514c870fc77f",
+        "role": "textbox",
+        "name": "Email address or username"
+      },
+      {
+        "uia_id": "74905926eb214106a393b205b36b8c5e",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "d51d3e26aeca4507a2bdd0751dcf14de",
+        "role": "button",
+        "name": "Login with Google"
+      },
+      {
+        "uia_id": "ebc431da3042451e96c4dad722245232",
+        "role": "button",
+        "name": "Login with Apple"
+      },
+      {
+        "uia_id": "0b45f949f67646f6b67ae895d93351f5",
+        "role": "button",
+        "name": "Login with Salesforce"
+      },
+      {
+        "uia_id": "89fcf0b9f5424db4aec6c9445350bf50",
+        "role": "button",
+        "name": "Log in"
+      }
+    ]
+  }
+}

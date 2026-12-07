@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:00+00:00",
+  "requested_url": "https://odysee.com/",
+  "candidate_workflow": "login and video upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://odysee.com/",
+  "inventory": {
+    "url": "https://odysee.com/",
+    "inventory": "before.jsonl",
+    "page_id": "62df31a18c5f4a8291a443e517dbc16b",
+    "session_id": "4413bf85ddc34591b0c743df0fd7351e",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

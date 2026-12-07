@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:26+00:00",
+  "requested_url": "https://dashboard.stripe.com/login",
+  "candidate_workflow": "merchant login and invoices",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://dashboard.stripe.com/login",
+  "inventory": {
+    "url": "https://dashboard.stripe.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "47aefd13382a45fc82b34eb93dcee11b",
+    "session_id": "78ece7ba6d0149318189b9e804b6053b",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,12 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:29+00:00",
+  "requested_url": "https://ghost.org/",
+  "candidate_workflow": "account entry and publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scan_error",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://ghost.org/",
+  "error_code": "ACTION_TIMEOUT",
+  "detail": "Discovery timed out."
+}

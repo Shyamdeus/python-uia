@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:05+00:00",
+  "requested_url": "https://www.behance.net/",
+  "candidate_workflow": "login and project upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 400,
+  "controls": 0,
+  "observed_url": "https://www.behance.net/",
+  "inventory": {
+    "url": "https://www.behance.net/",
+    "inventory": "before.jsonl",
+    "page_id": "143f4c488db24693a30a5dc2fa560aa5",
+    "session_id": "99bd71bdfb0d42cd9608d35906b6043c",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

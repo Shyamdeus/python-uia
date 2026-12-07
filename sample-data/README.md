@@ -1,5 +1,7 @@
 # Python UIA on public websites
 
+The expanded [website automation catalog](automation/README.md) covers 148 social, creator, work, and commerce services and includes a local login and media-draft demo.
+
 On **7 December 2026**, Python UIA `0.1.0a2` ran five public-site workflows in headless Chromium. Each workflow opened a fresh anonymous session and used the same Python SDK documented in the repository. The run verified **9 browser actions**, found **2 additional controls**, and returned `AMBIGUOUS_ELEMENT` twice when the recipes deliberately asked it to find a duplicate label. [Batch index](captures/index.json)
 
 | Site | Controls before → after | What Python UIA did | Capture |

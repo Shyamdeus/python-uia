@@ -1,0 +1,1038 @@
+[
+  {
+    "group": "social",
+    "id": "instagram",
+    "name": "Instagram",
+    "url": "https://www.instagram.com/accounts/login/",
+    "workflow": "photo posts, stories"
+  },
+  {
+    "group": "social",
+    "id": "facebook",
+    "name": "Facebook",
+    "url": "https://www.facebook.com/login/",
+    "workflow": "login, posts and photos"
+  },
+  {
+    "group": "social",
+    "id": "threads",
+    "name": "Threads",
+    "url": "https://www.threads.com/login",
+    "workflow": "login, text and photo posts"
+  },
+  {
+    "group": "social",
+    "id": "tiktok",
+    "name": "TikTok",
+    "url": "https://www.tiktok.com/upload",
+    "workflow": "creator video upload"
+  },
+  {
+    "group": "social",
+    "id": "x",
+    "name": "X",
+    "url": "https://x.com/i/flow/login",
+    "workflow": "login, multimedia posts"
+  },
+  {
+    "group": "social",
+    "id": "youtube-studio",
+    "name": "YouTube Studio",
+    "url": "https://studio.youtube.com/",
+    "workflow": "video and Shorts upload"
+  },
+  {
+    "group": "social",
+    "id": "reddit",
+    "name": "Reddit",
+    "url": "https://www.reddit.com/login/",
+    "workflow": "login and community posts"
+  },
+  {
+    "group": "social",
+    "id": "pinterest",
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com/login/",
+    "workflow": "login and image pins"
+  },
+  {
+    "group": "social",
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/login",
+    "workflow": "login and Page posts"
+  },
+  {
+    "group": "social",
+    "id": "snapchat",
+    "name": "Snapchat",
+    "url": "https://accounts.snapchat.com/",
+    "workflow": "login and story workflows"
+  },
+  {
+    "group": "social",
+    "id": "twitch",
+    "name": "Twitch",
+    "url": "https://www.twitch.tv/login",
+    "workflow": "login and creator dashboard"
+  },
+  {
+    "group": "social",
+    "id": "discord",
+    "name": "Discord",
+    "url": "https://discord.com/login",
+    "workflow": "login and community attachments"
+  },
+  {
+    "group": "social",
+    "id": "telegram",
+    "name": "Telegram Web",
+    "url": "https://web.telegram.org/",
+    "workflow": "QR login and media messages"
+  },
+  {
+    "group": "social",
+    "id": "whatsapp",
+    "name": "WhatsApp Web",
+    "url": "https://web.whatsapp.com/",
+    "workflow": "QR login and file sharing"
+  },
+  {
+    "group": "social",
+    "id": "bluesky",
+    "name": "Bluesky",
+    "url": "https://bsky.app/",
+    "workflow": "login and text or image posts"
+  },
+  {
+    "group": "social",
+    "id": "mastodon",
+    "name": "Mastodon.social",
+    "url": "https://mastodon.social/auth/sign_in",
+    "workflow": "login and media posts"
+  },
+  {
+    "group": "social",
+    "id": "tumblr",
+    "name": "Tumblr",
+    "url": "https://www.tumblr.com/login",
+    "workflow": "login and multimedia posts"
+  },
+  {
+    "group": "social",
+    "id": "quora",
+    "name": "Quora",
+    "url": "https://www.quora.com/",
+    "workflow": "login and writing"
+  },
+  {
+    "group": "social",
+    "id": "nextdoor",
+    "name": "Nextdoor",
+    "url": "https://nextdoor.com/login/",
+    "workflow": "login and neighborhood posts"
+  },
+  {
+    "group": "social",
+    "id": "meetup",
+    "name": "Meetup",
+    "url": "https://www.meetup.com/login/",
+    "workflow": "login and event creation"
+  },
+  {
+    "group": "social",
+    "id": "vk",
+    "name": "VK",
+    "url": "https://vk.com/",
+    "workflow": "login and photo sharing"
+  },
+  {
+    "group": "social",
+    "id": "weibo",
+    "name": "Weibo",
+    "url": "https://weibo.com/",
+    "workflow": "login and media publishing"
+  },
+  {
+    "group": "social",
+    "id": "bilibili",
+    "name": "Bilibili",
+    "url": "https://www.bilibili.com/",
+    "workflow": "login and video creation"
+  },
+  {
+    "group": "social",
+    "id": "line",
+    "name": "LINE VOOM",
+    "url": "https://linevoom.line.me/",
+    "workflow": "login and social videos"
+  },
+  {
+    "group": "social",
+    "id": "lemmy",
+    "name": "Lemmy.world",
+    "url": "https://lemmy.world/login",
+    "workflow": "login and community posts"
+  },
+  {
+    "group": "social",
+    "id": "hacker-news",
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/login",
+    "workflow": "login and submission form"
+  },
+  {
+    "group": "social",
+    "id": "product-hunt",
+    "name": "Product Hunt",
+    "url": "https://www.producthunt.com/",
+    "workflow": "login and product launch"
+  },
+  {
+    "group": "social",
+    "id": "goodreads",
+    "name": "Goodreads",
+    "url": "https://www.goodreads.com/",
+    "workflow": "login and book updates"
+  },
+  {
+    "group": "social",
+    "id": "letterboxd",
+    "name": "Letterboxd",
+    "url": "https://letterboxd.com/",
+    "workflow": "login and reviews"
+  },
+  {
+    "group": "social",
+    "id": "strava",
+    "name": "Strava",
+    "url": "https://www.strava.com/login",
+    "workflow": "login and activity posts"
+  },
+  {
+    "group": "media",
+    "id": "vimeo",
+    "name": "Vimeo",
+    "url": "https://vimeo.com/log_in",
+    "workflow": "login and video upload"
+  },
+  {
+    "group": "media",
+    "id": "dailymotion",
+    "name": "Dailymotion",
+    "url": "https://www.dailymotion.com/",
+    "workflow": "login and video upload"
+  },
+  {
+    "group": "media",
+    "id": "rumble",
+    "name": "Rumble",
+    "url": "https://rumble.com/login.php",
+    "workflow": "login and video upload"
+  },
+  {
+    "group": "media",
+    "id": "kick",
+    "name": "Kick",
+    "url": "https://kick.com/",
+    "workflow": "login and creator studio"
+  },
+  {
+    "group": "media",
+    "id": "odysee",
+    "name": "Odysee",
+    "url": "https://odysee.com/",
+    "workflow": "login and video upload"
+  },
+  {
+    "group": "media",
+    "id": "flickr",
+    "name": "Flickr",
+    "url": "https://www.flickr.com/",
+    "workflow": "login and photo upload"
+  },
+  {
+    "group": "media",
+    "id": "500px",
+    "name": "500px",
+    "url": "https://500px.com/",
+    "workflow": "login and photography upload"
+  },
+  {
+    "group": "media",
+    "id": "imgur",
+    "name": "Imgur",
+    "url": "https://imgur.com/upload",
+    "workflow": "image creation and upload"
+  },
+  {
+    "group": "media",
+    "id": "unsplash",
+    "name": "Unsplash",
+    "url": "https://unsplash.com/login",
+    "workflow": "login and photo submission"
+  },
+  {
+    "group": "media",
+    "id": "pexels",
+    "name": "Pexels",
+    "url": "https://www.pexels.com/",
+    "workflow": "login and media submission"
+  },
+  {
+    "group": "media",
+    "id": "pixabay",
+    "name": "Pixabay",
+    "url": "https://pixabay.com/",
+    "workflow": "login and media submission"
+  },
+  {
+    "group": "media",
+    "id": "behance",
+    "name": "Behance",
+    "url": "https://www.behance.net/",
+    "workflow": "login and project upload"
+  },
+  {
+    "group": "media",
+    "id": "dribbble",
+    "name": "Dribbble",
+    "url": "https://dribbble.com/session/new",
+    "workflow": "login and design shots"
+  },
+  {
+    "group": "media",
+    "id": "artstation",
+    "name": "ArtStation",
+    "url": "https://www.artstation.com/",
+    "workflow": "login and portfolio posts"
+  },
+  {
+    "group": "media",
+    "id": "deviantart",
+    "name": "DeviantArt",
+    "url": "https://www.deviantart.com/",
+    "workflow": "login and image submission"
+  },
+  {
+    "group": "media",
+    "id": "soundcloud",
+    "name": "SoundCloud",
+    "url": "https://soundcloud.com/upload",
+    "workflow": "account entry and audio upload"
+  },
+  {
+    "group": "media",
+    "id": "bandcamp",
+    "name": "Bandcamp",
+    "url": "https://bandcamp.com/login",
+    "workflow": "login and music publishing"
+  },
+  {
+    "group": "media",
+    "id": "mixcloud",
+    "name": "Mixcloud",
+    "url": "https://www.mixcloud.com/",
+    "workflow": "login and audio upload"
+  },
+  {
+    "group": "media",
+    "id": "audiomack",
+    "name": "Audiomack",
+    "url": "https://audiomack.com/",
+    "workflow": "login and music upload"
+  },
+  {
+    "group": "media",
+    "id": "spotify-creators",
+    "name": "Spotify for Creators",
+    "url": "https://creators.spotify.com/",
+    "workflow": "sign in and podcast episodes"
+  },
+  {
+    "group": "media",
+    "id": "podbean",
+    "name": "Podbean",
+    "url": "https://www.podbean.com/",
+    "workflow": "login and audio upload"
+  },
+  {
+    "group": "media",
+    "id": "buzzsprout",
+    "name": "Buzzsprout",
+    "url": "https://www.buzzsprout.com/",
+    "workflow": "login and podcast publishing"
+  },
+  {
+    "group": "media",
+    "id": "canva",
+    "name": "Canva",
+    "url": "https://www.canva.com/login/",
+    "workflow": "login, asset upload and design export"
+  },
+  {
+    "group": "media",
+    "id": "adobe-express",
+    "name": "Adobe Express",
+    "url": "https://www.adobe.com/express/",
+    "workflow": "login, media upload and scheduling"
+  },
+  {
+    "group": "media",
+    "id": "capcut",
+    "name": "CapCut",
+    "url": "https://www.capcut.com/",
+    "workflow": "login and video editing"
+  },
+  {
+    "group": "media",
+    "id": "kapwing",
+    "name": "Kapwing",
+    "url": "https://www.kapwing.com/",
+    "workflow": "login, upload and video editing"
+  },
+  {
+    "group": "media",
+    "id": "veed",
+    "name": "VEED",
+    "url": "https://www.veed.io/",
+    "workflow": "login and video upload"
+  },
+  {
+    "group": "media",
+    "id": "descript",
+    "name": "Descript",
+    "url": "https://www.descript.com/",
+    "workflow": "login and media editing"
+  },
+  {
+    "group": "media",
+    "id": "loom",
+    "name": "Loom",
+    "url": "https://www.loom.com/login",
+    "workflow": "login and video sharing"
+  },
+  {
+    "group": "publishing",
+    "id": "meta-business",
+    "name": "Meta Business Suite",
+    "url": "https://business.facebook.com/",
+    "workflow": "Facebook and Instagram post or story entry"
+  },
+  {
+    "group": "publishing",
+    "id": "wordpress",
+    "name": "WordPress.com",
+    "url": "https://wordpress.com/log-in",
+    "workflow": "login, media library and posts"
+  },
+  {
+    "group": "publishing",
+    "id": "blogger",
+    "name": "Blogger",
+    "url": "https://www.blogger.com/",
+    "workflow": "login and blog posts"
+  },
+  {
+    "group": "publishing",
+    "id": "medium",
+    "name": "Medium",
+    "url": "https://medium.com/",
+    "workflow": "login and article drafts"
+  },
+  {
+    "group": "publishing",
+    "id": "substack",
+    "name": "Substack",
+    "url": "https://substack.com/sign-in",
+    "workflow": "login and newsletter posts"
+  },
+  {
+    "group": "publishing",
+    "id": "patreon",
+    "name": "Patreon",
+    "url": "https://www.patreon.com/login",
+    "workflow": "login and creator posts"
+  },
+  {
+    "group": "publishing",
+    "id": "ghost",
+    "name": "Ghost",
+    "url": "https://ghost.org/",
+    "workflow": "account entry and publishing"
+  },
+  {
+    "group": "publishing",
+    "id": "beehiiv",
+    "name": "beehiiv",
+    "url": "https://www.beehiiv.com/",
+    "workflow": "login and newsletter drafts"
+  },
+  {
+    "group": "publishing",
+    "id": "kit",
+    "name": "Kit",
+    "url": "https://app.kit.com/users/login",
+    "workflow": "login and email campaigns"
+  },
+  {
+    "group": "publishing",
+    "id": "mailchimp",
+    "name": "Mailchimp",
+    "url": "https://login.mailchimp.com/",
+    "workflow": "login, media and email campaigns"
+  },
+  {
+    "group": "publishing",
+    "id": "brevo",
+    "name": "Brevo",
+    "url": "https://www.brevo.com/",
+    "workflow": "login and campaign editing"
+  },
+  {
+    "group": "publishing",
+    "id": "buffer",
+    "name": "Buffer",
+    "url": "https://login.buffer.com/login",
+    "workflow": "login and social scheduling"
+  },
+  {
+    "group": "publishing",
+    "id": "hootsuite",
+    "name": "Hootsuite",
+    "url": "https://www.hootsuite.com/",
+    "workflow": "login and scheduled social content"
+  },
+  {
+    "group": "publishing",
+    "id": "later",
+    "name": "Later",
+    "url": "https://later.com/",
+    "workflow": "login, media and post scheduling"
+  },
+  {
+    "group": "publishing",
+    "id": "sprout-social",
+    "name": "Sprout Social",
+    "url": "https://sproutsocial.com/",
+    "workflow": "login and social publishing"
+  },
+  {
+    "group": "publishing",
+    "id": "metricool",
+    "name": "Metricool",
+    "url": "https://metricool.com/",
+    "workflow": "login and post scheduling"
+  },
+  {
+    "group": "publishing",
+    "id": "socialpilot",
+    "name": "SocialPilot",
+    "url": "https://www.socialpilot.co/",
+    "workflow": "login and content scheduling"
+  },
+  {
+    "group": "publishing",
+    "id": "publer",
+    "name": "Publer",
+    "url": "https://publer.com/",
+    "workflow": "login and social publishing"
+  },
+  {
+    "group": "publishing",
+    "id": "planoly",
+    "name": "Planoly",
+    "url": "https://www.planoly.com/",
+    "workflow": "login and media planning"
+  },
+  {
+    "group": "publishing",
+    "id": "linktree",
+    "name": "Linktree",
+    "url": "https://linktr.ee/login",
+    "workflow": "login and page editing"
+  },
+  {
+    "group": "publishing",
+    "id": "wix",
+    "name": "Wix",
+    "url": "https://users.wix.com/signin",
+    "workflow": "login and site publishing"
+  },
+  {
+    "group": "publishing",
+    "id": "squarespace",
+    "name": "Squarespace",
+    "url": "https://account.squarespace.com/",
+    "workflow": "login and CMS"
+  },
+  {
+    "group": "publishing",
+    "id": "webflow",
+    "name": "Webflow",
+    "url": "https://webflow.com/",
+    "workflow": "login, assets and CMS"
+  },
+  {
+    "group": "publishing",
+    "id": "framer",
+    "name": "Framer",
+    "url": "https://www.framer.com/",
+    "workflow": "login and site publishing"
+  },
+  {
+    "group": "publishing",
+    "id": "carrd",
+    "name": "Carrd",
+    "url": "https://carrd.co/",
+    "workflow": "login and page editing"
+  },
+  {
+    "group": "work",
+    "id": "google-drive",
+    "name": "Google Drive",
+    "url": "https://drive.google.com/",
+    "workflow": "login, document and file upload"
+  },
+  {
+    "group": "work",
+    "id": "onedrive",
+    "name": "Microsoft OneDrive",
+    "url": "https://onedrive.live.com/",
+    "workflow": "login, file upload and sharing"
+  },
+  {
+    "group": "work",
+    "id": "dropbox",
+    "name": "Dropbox",
+    "url": "https://www.dropbox.com/login",
+    "workflow": "login, file upload and sharing"
+  },
+  {
+    "group": "work",
+    "id": "box",
+    "name": "Box",
+    "url": "https://account.box.com/login",
+    "workflow": "login, file upload and sharing"
+  },
+  {
+    "group": "work",
+    "id": "wetransfer",
+    "name": "WeTransfer",
+    "url": "https://wetransfer.com/",
+    "workflow": "file selection and transfer setup"
+  },
+  {
+    "group": "work",
+    "id": "icloud",
+    "name": "iCloud",
+    "url": "https://www.icloud.com/",
+    "workflow": "login and file sharing"
+  },
+  {
+    "group": "work",
+    "id": "gmail",
+    "name": "Gmail",
+    "url": "https://mail.google.com/",
+    "workflow": "login and message attachment"
+  },
+  {
+    "group": "work",
+    "id": "outlook",
+    "name": "Outlook",
+    "url": "https://outlook.live.com/",
+    "workflow": "login and message attachment"
+  },
+  {
+    "group": "work",
+    "id": "slack",
+    "name": "Slack",
+    "url": "https://slack.com/signin",
+    "workflow": "workspace login and attachments"
+  },
+  {
+    "group": "work",
+    "id": "teams",
+    "name": "Microsoft Teams",
+    "url": "https://teams.microsoft.com/",
+    "workflow": "login and document sharing"
+  },
+  {
+    "group": "work",
+    "id": "zoom",
+    "name": "Zoom",
+    "url": "https://zoom.us/signin",
+    "workflow": "login and meeting setup"
+  },
+  {
+    "group": "work",
+    "id": "notion",
+    "name": "Notion",
+    "url": "https://www.notion.com/login",
+    "workflow": "login and page publishing"
+  },
+  {
+    "group": "work",
+    "id": "trello",
+    "name": "Trello",
+    "url": "https://trello.com/login",
+    "workflow": "login and cards with attachments"
+  },
+  {
+    "group": "work",
+    "id": "asana",
+    "name": "Asana",
+    "url": "https://app.asana.com/-/login",
+    "workflow": "login and task forms"
+  },
+  {
+    "group": "work",
+    "id": "monday",
+    "name": "monday.com",
+    "url": "https://monday.com/",
+    "workflow": "login and work intake"
+  },
+  {
+    "group": "work",
+    "id": "clickup",
+    "name": "ClickUp",
+    "url": "https://app.clickup.com/login",
+    "workflow": "login and task updates"
+  },
+  {
+    "group": "work",
+    "id": "airtable",
+    "name": "Airtable",
+    "url": "https://airtable.com/login",
+    "workflow": "login and record attachments"
+  },
+  {
+    "group": "work",
+    "id": "figma",
+    "name": "Figma",
+    "url": "https://www.figma.com/login",
+    "workflow": "login and design import"
+  },
+  {
+    "group": "work",
+    "id": "miro",
+    "name": "Miro",
+    "url": "https://miro.com/login/",
+    "workflow": "login and board uploads"
+  },
+  {
+    "group": "work",
+    "id": "tally",
+    "name": "Tally",
+    "url": "https://tally.so/",
+    "workflow": "login and forms with uploads"
+  },
+  {
+    "group": "work",
+    "id": "typeform",
+    "name": "Typeform",
+    "url": "https://www.typeform.com/",
+    "workflow": "login and form authoring"
+  },
+  {
+    "group": "work",
+    "id": "jotform",
+    "name": "Jotform",
+    "url": "https://www.jotform.com/login/",
+    "workflow": "login and forms"
+  },
+  {
+    "group": "work",
+    "id": "github",
+    "name": "GitHub",
+    "url": "https://github.com/login",
+    "workflow": "login and repository file workflows"
+  },
+  {
+    "group": "work",
+    "id": "gitlab",
+    "name": "GitLab",
+    "url": "https://gitlab.com/users/sign_in",
+    "workflow": "login and issue attachments"
+  },
+  {
+    "group": "work",
+    "id": "bitbucket",
+    "name": "Bitbucket",
+    "url": "https://bitbucket.org/",
+    "workflow": "login and repository changes"
+  },
+  {
+    "group": "work",
+    "id": "atlassian",
+    "name": "Atlassian",
+    "url": "https://id.atlassian.com/login",
+    "workflow": "login and issue workflows"
+  },
+  {
+    "group": "work",
+    "id": "linear",
+    "name": "Linear",
+    "url": "https://linear.app/login",
+    "workflow": "login and issue intake"
+  },
+  {
+    "group": "work",
+    "id": "replit",
+    "name": "Replit",
+    "url": "https://replit.com/login",
+    "workflow": "login and project import"
+  },
+  {
+    "group": "commerce",
+    "id": "shopify",
+    "name": "Shopify",
+    "url": "https://accounts.shopify.com/",
+    "workflow": "merchant login and product media"
+  },
+  {
+    "group": "commerce",
+    "id": "etsy",
+    "name": "Etsy",
+    "url": "https://www.etsy.com/sell",
+    "workflow": "seller entry and listing photos"
+  },
+  {
+    "group": "commerce",
+    "id": "ebay",
+    "name": "eBay",
+    "url": "https://www.ebay.com/sl/sell",
+    "workflow": "seller entry and item photos"
+  },
+  {
+    "group": "commerce",
+    "id": "amazon-seller",
+    "name": "Amazon Seller Central",
+    "url": "https://sell.amazon.com/",
+    "workflow": "seller entry and listing assets"
+  },
+  {
+    "group": "commerce",
+    "id": "walmart-marketplace",
+    "name": "Walmart Marketplace",
+    "url": "https://marketplace.walmart.com/",
+    "workflow": "seller entry and listing management"
+  },
+  {
+    "group": "commerce",
+    "id": "gumroad",
+    "name": "Gumroad",
+    "url": "https://gumroad.com/login",
+    "workflow": "login and digital product uploads"
+  },
+  {
+    "group": "commerce",
+    "id": "ko-fi",
+    "name": "Ko-fi",
+    "url": "https://ko-fi.com/",
+    "workflow": "login and creator content"
+  },
+  {
+    "group": "commerce",
+    "id": "buy-me-a-coffee",
+    "name": "Buy Me a Coffee",
+    "url": "https://buymeacoffee.com/",
+    "workflow": "login and creator posts"
+  },
+  {
+    "group": "commerce",
+    "id": "kickstarter",
+    "name": "Kickstarter",
+    "url": "https://www.kickstarter.com/",
+    "workflow": "login and campaign creation"
+  },
+  {
+    "group": "commerce",
+    "id": "indiegogo",
+    "name": "Indiegogo",
+    "url": "https://www.indiegogo.com/",
+    "workflow": "login and campaign creation"
+  },
+  {
+    "group": "commerce",
+    "id": "gofundme",
+    "name": "GoFundMe",
+    "url": "https://www.gofundme.com/",
+    "workflow": "login and campaign images"
+  },
+  {
+    "group": "commerce",
+    "id": "square",
+    "name": "Square",
+    "url": "https://squareup.com/",
+    "workflow": "merchant entry and catalog"
+  },
+  {
+    "group": "commerce",
+    "id": "stripe",
+    "name": "Stripe",
+    "url": "https://dashboard.stripe.com/login",
+    "workflow": "merchant login and invoices"
+  },
+  {
+    "group": "commerce",
+    "id": "paypal",
+    "name": "PayPal",
+    "url": "https://www.paypal.com/signin",
+    "workflow": "login and business workflows"
+  },
+  {
+    "group": "commerce",
+    "id": "wise",
+    "name": "Wise",
+    "url": "https://wise.com/login/",
+    "workflow": "login and document forms"
+  },
+  {
+    "group": "commerce",
+    "id": "bigcommerce",
+    "name": "BigCommerce",
+    "url": "https://www.bigcommerce.com/",
+    "workflow": "merchant login and product editing"
+  },
+  {
+    "group": "commerce",
+    "id": "woocommerce",
+    "name": "WooCommerce",
+    "url": "https://woocommerce.com/",
+    "workflow": "account entry and catalog editing"
+  },
+  {
+    "group": "commerce",
+    "id": "printful",
+    "name": "Printful",
+    "url": "https://www.printful.com/",
+    "workflow": "login and artwork upload"
+  },
+  {
+    "group": "commerce",
+    "id": "redbubble",
+    "name": "Redbubble",
+    "url": "https://www.redbubble.com/",
+    "workflow": "login and artwork listing"
+  },
+  {
+    "group": "commerce",
+    "id": "poshmark",
+    "name": "Poshmark",
+    "url": "https://poshmark.com/login",
+    "workflow": "login and listing photos"
+  },
+  {
+    "group": "commerce",
+    "id": "depop",
+    "name": "Depop",
+    "url": "https://www.depop.com/",
+    "workflow": "login and listing photos"
+  },
+  {
+    "group": "commerce",
+    "id": "vinted",
+    "name": "Vinted",
+    "url": "https://www.vinted.com/",
+    "workflow": "login and item photos"
+  },
+  {
+    "group": "commerce",
+    "id": "mercari",
+    "name": "Mercari",
+    "url": "https://www.mercari.com/",
+    "workflow": "login and item photos"
+  },
+  {
+    "group": "commerce",
+    "id": "airbnb",
+    "name": "Airbnb",
+    "url": "https://www.airbnb.com/host/homes",
+    "workflow": "host entry and listing photos"
+  },
+  {
+    "group": "commerce",
+    "id": "booking-partner",
+    "name": "Booking.com Partner Hub",
+    "url": "https://partner.booking.com/",
+    "workflow": "partner entry and property details"
+  },
+  {
+    "group": "commerce",
+    "id": "zillow",
+    "name": "Zillow",
+    "url": "https://www.zillow.com/rental-manager/",
+    "workflow": "listing entry and photos"
+  },
+  {
+    "group": "commerce",
+    "id": "upwork",
+    "name": "Upwork",
+    "url": "https://www.upwork.com/ab/account-security/login",
+    "workflow": "login and portfolio files"
+  },
+  {
+    "group": "commerce",
+    "id": "fiverr",
+    "name": "Fiverr",
+    "url": "https://www.fiverr.com/",
+    "workflow": "login and listing creation"
+  },
+  {
+    "group": "social",
+    "id": "vsco",
+    "name": "VSCO",
+    "url": "https://www.vsco.co/",
+    "workflow": "login and photography posts"
+  },
+  {
+    "group": "social",
+    "id": "pixelfed",
+    "name": "Pixelfed",
+    "url": "https://pixelfed.social/",
+    "workflow": "login and photo sharing"
+  },
+  {
+    "group": "social",
+    "id": "pixiv",
+    "name": "pixiv",
+    "url": "https://www.pixiv.net/en/",
+    "workflow": "login and artwork uploads"
+  },
+  {
+    "group": "media",
+    "id": "webtoon",
+    "name": "WEBTOON",
+    "url": "https://www.webtoons.com/en/",
+    "workflow": "login and comics publishing"
+  },
+  {
+    "group": "media",
+    "id": "itch-io",
+    "name": "itch.io",
+    "url": "https://itch.io/login",
+    "workflow": "sign in and creator project uploads"
+  },
+  {
+    "group": "commerce",
+    "id": "fourthwall",
+    "name": "Fourthwall",
+    "url": "https://fourthwall.com/",
+    "workflow": "login, product assets and creator storefront"
+  },
+  {
+    "group": "publishing",
+    "id": "beacons",
+    "name": "Beacons",
+    "url": "https://beacons.ai/",
+    "workflow": "login and creator media or storefront links"
+  },
+  {
+    "group": "media",
+    "id": "glass",
+    "name": "Glass",
+    "url": "https://glass.photo/",
+    "workflow": "login and photography posts"
+  }
+]

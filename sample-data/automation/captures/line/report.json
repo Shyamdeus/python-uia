@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:53+00:00",
+  "requested_url": "https://linevoom.line.me/",
+  "candidate_workflow": "login and social videos",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 410,
+  "controls": 0,
+  "observed_url": "https://linevoom.line.me/",
+  "inventory": {
+    "url": "https://linevoom.line.me/",
+    "inventory": "before.jsonl",
+    "page_id": "7445adc4f1cc4e4883d7b93d90468182",
+    "session_id": "6fcfb7a23c6646f2be4b17385df766c1",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

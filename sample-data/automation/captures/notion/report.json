@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:04+00:00",
+  "requested_url": "https://www.notion.com/login",
+  "candidate_workflow": "login and page publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://app.notion.com/login",
+  "inventory": {
+    "url": "https://app.notion.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "ab434b5c3a7149ef8bb519dfe725af51",
+    "session_id": "b3fc1b0a8d804f8e91485b9f018cc713",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

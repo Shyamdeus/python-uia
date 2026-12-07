@@ -1,0 +1,28 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:52+00:00",
+  "requested_url": "https://vk.com/",
+  "candidate_workflow": "login and photo sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 13,
+  "observed_url": "https://vk.ru/",
+  "inventory": {
+    "url": "https://vk.ru/",
+    "inventory": "before.jsonl",
+    "page_id": "7a1b86152123403ca3d73c3d38633de0",
+    "session_id": "2718efb1054246a58922fa23b5b07325",
+    "revision": 1,
+    "controls": 13,
+    "in_viewport": 13,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 2,
+      "link": 8,
+      "searchbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:36+00:00",
+  "requested_url": "https://www.bigcommerce.com/",
+  "candidate_workflow": "merchant login and product editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 15,
+  "observed_url": "https://www.bigcommerce.com/",
+  "inventory": {
+    "url": "https://www.bigcommerce.com/",
+    "inventory": "before.jsonl",
+    "page_id": "dd894f595dd24671bac9d507daf188bd",
+    "session_id": "7f7b977bb8084472a33f627f7b9aec39",
+    "revision": 1,
+    "controls": 15,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 2,
+      "link": 11
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

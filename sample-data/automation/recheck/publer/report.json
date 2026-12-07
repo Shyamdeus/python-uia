@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:13+00:00",
+  "requested_url": "https://publer.com/",
+  "candidate_workflow": "login and social publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 155,
+  "observed_url": "https://publer.com/",
+  "inventory": {
+    "url": "https://publer.com/",
+    "inventory": "before.jsonl",
+    "page_id": "6027eee14a304636a0bf8757a9a4c44d",
+    "session_id": "e239981e12f3488c9815315fa9499974",
+    "revision": 1,
+    "controls": 155,
+    "in_viewport": 21,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 3,
+      "generic": 65,
+      "link": 86,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "7ac88321458f4becb12c3e182486537f",
+        "role": "textbox",
+        "name": "Your email here"
+      }
+    ]
+  }
+}

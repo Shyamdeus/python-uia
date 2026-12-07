@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:56+00:00",
+  "requested_url": "https://news.ycombinator.com/login",
+  "candidate_workflow": "login and submission form",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 7,
+  "observed_url": "https://news.ycombinator.com/login",
+  "inventory": {
+    "url": "https://news.ycombinator.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "856c4e4241cc43828143366b31e108ac",
+    "session_id": "3cb7dab62fa741c38991cade4f4d861c",
+    "revision": 1,
+    "controls": 7,
+    "in_viewport": 7,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "link": 1,
+      "textbox": 4
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "f191323b73ef43de872fa60a6606d4a3",
+        "role": "button",
+        "name": "login"
+      }
+    ]
+  }
+}

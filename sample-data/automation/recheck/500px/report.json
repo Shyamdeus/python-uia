@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:51+00:00",
+  "requested_url": "https://500px.com/",
+  "candidate_workflow": "login and photography upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 23,
+  "observed_url": "https://500px.com/",
+  "inventory": {
+    "url": "https://500px.com/",
+    "inventory": "before.jsonl",
+    "page_id": "29863a3f8e03483fb9ecc68631e945b8",
+    "session_id": "703479b0d4594494bbf1aebb6fa58e46",
+    "revision": 1,
+    "controls": 23,
+    "in_viewport": 23,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 13,
+      "generic": 3,
+      "link": 6,
+      "searchbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "a50ecf68c7754c289338f5eec8609dce",
+        "role": "button",
+        "name": "Log in"
+      }
+    ]
+  }
+}

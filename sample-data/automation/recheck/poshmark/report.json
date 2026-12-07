@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:38+00:00",
+  "requested_url": "https://poshmark.com/login",
+  "candidate_workflow": "login and listing photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 13,
+  "observed_url": "https://poshmark.com/login",
+  "inventory": {
+    "url": "https://poshmark.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "5826d2ec7acd44f9bc3fa56d0389378d",
+    "session_id": "13b70f725f314fc08ba6315bad57f2b7",
+    "revision": 1,
+    "controls": 13,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 2,
+      "link": 7,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "a906549cbad5417eaf340aaac3de69a3",
+        "role": "textbox",
+        "name": "Username or Email"
+      },
+      {
+        "uia_id": "54bcb44be44c4883babb26a243484607",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "d5467d62879c4c45bb492126d19a0950",
+        "role": "button",
+        "name": "Login"
+      }
+    ]
+  }
+}

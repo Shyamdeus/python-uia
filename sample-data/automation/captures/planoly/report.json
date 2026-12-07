@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:42+00:00",
+  "requested_url": "https://www.planoly.com/",
+  "candidate_workflow": "login and media planning",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 62,
+  "observed_url": "https://www.planoly.com/",
+  "inventory": {
+    "url": "https://www.planoly.com/",
+    "inventory": "before.jsonl",
+    "page_id": "c478a8a5d13341978f16e565a268fb3f",
+    "session_id": "1bc586f57f114acdac267bea76bdd087",
+    "revision": 1,
+    "controls": 62,
+    "in_viewport": 15,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 15,
+      "generic": 1,
+      "link": 46
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "8b3588d53df34d9bb0ea8b016f20775d",
+        "role": "button",
+        "name": "Log in"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:49+00:00",
+  "requested_url": "https://www.tumblr.com/login",
+  "candidate_workflow": "login and multimedia posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 18,
+  "observed_url": "https://www.tumblr.com/login",
+  "inventory": {
+    "url": "https://www.tumblr.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "263a9ab6c724423ab525c4e82ca45a4f",
+    "session_id": "73848d46bf154bb98c8458d22ad5c4f9",
+    "revision": 1,
+    "controls": 18,
+    "in_viewport": 17,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "generic": 1,
+      "link": 13,
+      "textbox": 3
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "9572e20e0dfc4d32994ac96a440a79e4",
+        "role": "textbox",
+        "name": "email"
+      },
+      {
+        "uia_id": "ee7cb811e38a4e91820fefb09d241754",
+        "role": "textbox",
+        "name": "password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "422d69bb15e543fbb08e69f22e6f912a",
+        "role": "button",
+        "name": "Log in"
+      }
+    ]
+  }
+}

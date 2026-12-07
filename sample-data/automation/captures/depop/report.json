@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:35+00:00",
+  "requested_url": "https://www.depop.com/",
+  "candidate_workflow": "login and listing photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 3,
+  "observed_url": "https://www.depop.com/",
+  "inventory": {
+    "url": "https://www.depop.com/",
+    "inventory": "before.jsonl",
+    "page_id": "147238f214a44253a3593e0c270b8d32",
+    "session_id": "85d7756051094131a428ee638d734409",
+    "revision": 1,
+    "controls": 3,
+    "in_viewport": 3,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 3
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,26 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:32+00:00",
+  "requested_url": "https://www.printful.com/",
+  "candidate_workflow": "login and artwork upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 50,
+  "observed_url": "https://www.printful.com/",
+  "inventory": {
+    "url": "https://www.printful.com/",
+    "inventory": "before.jsonl",
+    "page_id": "1ed281fad9e24dc8a4fe9667df805e98",
+    "session_id": "bfc2ab8b3425452daa304942240d1fff",
+    "revision": 1,
+    "controls": 50,
+    "in_viewport": 6,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "link": 48
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

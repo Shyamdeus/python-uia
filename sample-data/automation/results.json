@@ -1,0 +1,5141 @@
+{
+  "schema_version": 1,
+  "distinct_services": 148,
+  "total_attempts": 183,
+  "available_inventories": 158,
+  "control_records_in_selected_reports": 4641,
+  "summary": {
+    "scanned": 103,
+    "navigation_error": 2,
+    "http_error": 35,
+    "empty_inventory": 5,
+    "scan_error": 3
+  },
+  "sites": [
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "group": "social",
+      "requested_url": "https://www.instagram.com/accounts/login/",
+      "observed_url": "https://www.instagram.com/accounts/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 21,
+      "signals": [
+        "account_entry",
+        "credential_field",
+        "upload"
+      ],
+      "report": "recheck/instagram/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "photo posts, stories",
+      "attempts": [
+        {
+          "id": "instagram",
+          "name": "Instagram",
+          "group": "social",
+          "requested_url": "https://www.instagram.com/accounts/login/",
+          "observed_url": "https://www.instagram.com/accounts/login/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/instagram/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "instagram",
+          "name": "Instagram",
+          "group": "social",
+          "requested_url": "https://www.instagram.com/accounts/login/",
+          "observed_url": "https://www.instagram.com/accounts/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 21,
+          "signals": [
+            "account_entry",
+            "credential_field",
+            "upload"
+          ],
+          "report": "recheck/instagram/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "group": "social",
+      "requested_url": "https://www.facebook.com/login/",
+      "observed_url": "https://www.facebook.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 37,
+      "signals": [],
+      "report": "captures/facebook/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, posts and photos",
+      "attempts": [
+        {
+          "id": "facebook",
+          "name": "Facebook",
+          "group": "social",
+          "requested_url": "https://www.facebook.com/login/",
+          "observed_url": "https://www.facebook.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 37,
+          "signals": [],
+          "report": "captures/facebook/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "group": "social",
+      "requested_url": "https://www.threads.com/login",
+      "observed_url": "https://www.threads.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/threads/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, text and photo posts",
+      "attempts": [
+        {
+          "id": "threads",
+          "name": "Threads",
+          "group": "social",
+          "requested_url": "https://www.threads.com/login",
+          "observed_url": "https://www.threads.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/threads/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "group": "social",
+      "requested_url": "https://www.tiktok.com/upload",
+      "observed_url": null,
+      "status": "navigation_error",
+      "http_status": null,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/tiktok/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "creator video upload",
+      "attempts": [
+        {
+          "id": "tiktok",
+          "name": "TikTok",
+          "group": "social",
+          "requested_url": "https://www.tiktok.com/upload",
+          "observed_url": null,
+          "status": "navigation_error",
+          "http_status": null,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/tiktok/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "group": "social",
+      "requested_url": "https://x.com/i/flow/login",
+      "observed_url": "https://x.com/i/flow/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/x/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, multimedia posts",
+      "attempts": [
+        {
+          "id": "x",
+          "name": "X",
+          "group": "social",
+          "requested_url": "https://x.com/i/flow/login",
+          "observed_url": "https://x.com/i/flow/login",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/x/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "youtube-studio",
+      "name": "YouTube Studio",
+      "group": "social",
+      "requested_url": "https://studio.youtube.com/",
+      "observed_url": "https://accounts.google.com/v3/signin/identifier",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 9,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "captures/youtube-studio/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "video and Shorts upload",
+      "attempts": [
+        {
+          "id": "youtube-studio",
+          "name": "YouTube Studio",
+          "group": "social",
+          "requested_url": "https://studio.youtube.com/",
+          "observed_url": "https://accounts.google.com/v3/signin/identifier",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 9,
+          "signals": [
+            "credential_field"
+          ],
+          "report": "captures/youtube-studio/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "group": "social",
+      "requested_url": "https://www.reddit.com/login/",
+      "observed_url": "https://www.reddit.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "recheck/reddit/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and community posts",
+      "attempts": [
+        {
+          "id": "reddit",
+          "name": "Reddit",
+          "group": "social",
+          "requested_url": "https://www.reddit.com/login/",
+          "observed_url": "https://www.reddit.com/login/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/reddit/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "reddit",
+          "name": "Reddit",
+          "group": "social",
+          "requested_url": "https://www.reddit.com/login/",
+          "observed_url": "https://www.reddit.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "recheck/reddit/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "group": "social",
+      "requested_url": "https://www.pinterest.com/login/",
+      "observed_url": "https://www.pinterest.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/pinterest/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and image pins",
+      "attempts": [
+        {
+          "id": "pinterest",
+          "name": "Pinterest",
+          "group": "social",
+          "requested_url": "https://www.pinterest.com/login/",
+          "observed_url": "https://www.pinterest.com/login/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/pinterest/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "pinterest",
+          "name": "Pinterest",
+          "group": "social",
+          "requested_url": "https://www.pinterest.com/login/",
+          "observed_url": "https://www.pinterest.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 14,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/pinterest/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "group": "social",
+      "requested_url": "https://www.linkedin.com/login",
+      "observed_url": "https://www.linkedin.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 23,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/linkedin/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and Page posts",
+      "attempts": [
+        {
+          "id": "linkedin",
+          "name": "LinkedIn",
+          "group": "social",
+          "requested_url": "https://www.linkedin.com/login",
+          "observed_url": "https://www.linkedin.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 23,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/linkedin/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "group": "social",
+      "requested_url": "https://accounts.snapchat.com/",
+      "observed_url": "https://accounts.snapchat.com/v2/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/snapchat/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and story workflows",
+      "attempts": [
+        {
+          "id": "snapchat",
+          "name": "Snapchat",
+          "group": "social",
+          "requested_url": "https://accounts.snapchat.com/",
+          "observed_url": "https://accounts.snapchat.com/v2/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/snapchat/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "group": "social",
+      "requested_url": "https://www.twitch.tv/login",
+      "observed_url": "https://www.twitch.tv/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/twitch/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and creator dashboard",
+      "attempts": [
+        {
+          "id": "twitch",
+          "name": "Twitch",
+          "group": "social",
+          "requested_url": "https://www.twitch.tv/login",
+          "observed_url": "https://www.twitch.tv/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/twitch/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "group": "social",
+      "requested_url": "https://discord.com/login",
+      "observed_url": "https://discord.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/discord/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and community attachments",
+      "attempts": [
+        {
+          "id": "discord",
+          "name": "Discord",
+          "group": "social",
+          "requested_url": "https://discord.com/login",
+          "observed_url": "https://discord.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/discord/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Web",
+      "group": "social",
+      "requested_url": "https://web.telegram.org/",
+      "observed_url": "https://web.telegram.org/k/",
+      "status": "empty_inventory",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/telegram/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "QR login and media messages",
+      "attempts": [
+        {
+          "id": "telegram",
+          "name": "Telegram Web",
+          "group": "social",
+          "requested_url": "https://web.telegram.org/",
+          "observed_url": "https://web.telegram.org/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/telegram/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "telegram",
+          "name": "Telegram Web",
+          "group": "social",
+          "requested_url": "https://web.telegram.org/",
+          "observed_url": "https://web.telegram.org/k/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/telegram/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp Web",
+      "group": "social",
+      "requested_url": "https://web.whatsapp.com/",
+      "observed_url": "https://web.whatsapp.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 6,
+      "signals": [],
+      "report": "captures/whatsapp/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "QR login and file sharing",
+      "attempts": [
+        {
+          "id": "whatsapp",
+          "name": "WhatsApp Web",
+          "group": "social",
+          "requested_url": "https://web.whatsapp.com/",
+          "observed_url": "https://web.whatsapp.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 6,
+          "signals": [],
+          "report": "captures/whatsapp/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky",
+      "group": "social",
+      "requested_url": "https://bsky.app/",
+      "observed_url": "https://bsky.app/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/bluesky/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and text or image posts",
+      "attempts": [
+        {
+          "id": "bluesky",
+          "name": "Bluesky",
+          "group": "social",
+          "requested_url": "https://bsky.app/",
+          "observed_url": "https://bsky.app/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/bluesky/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "mastodon",
+      "name": "Mastodon.social",
+      "group": "social",
+      "requested_url": "https://mastodon.social/auth/sign_in",
+      "observed_url": "https://mastodon.social/auth/sign_in",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 7,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/mastodon/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and media posts",
+      "attempts": [
+        {
+          "id": "mastodon",
+          "name": "Mastodon.social",
+          "group": "social",
+          "requested_url": "https://mastodon.social/auth/sign_in",
+          "observed_url": "https://mastodon.social/auth/sign_in",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 7,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/mastodon/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "tumblr",
+      "name": "Tumblr",
+      "group": "social",
+      "requested_url": "https://www.tumblr.com/login",
+      "observed_url": "https://www.tumblr.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 18,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/tumblr/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and multimedia posts",
+      "attempts": [
+        {
+          "id": "tumblr",
+          "name": "Tumblr",
+          "group": "social",
+          "requested_url": "https://www.tumblr.com/login",
+          "observed_url": "https://www.tumblr.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 18,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/tumblr/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "quora",
+      "name": "Quora",
+      "group": "social",
+      "requested_url": "https://www.quora.com/",
+      "observed_url": "https://www.quora.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/quora/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and writing",
+      "attempts": [
+        {
+          "id": "quora",
+          "name": "Quora",
+          "group": "social",
+          "requested_url": "https://www.quora.com/",
+          "observed_url": "https://www.quora.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/quora/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "nextdoor",
+      "name": "Nextdoor",
+      "group": "social",
+      "requested_url": "https://nextdoor.com/login/",
+      "observed_url": "https://nextdoor.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 3,
+      "signals": [],
+      "report": "captures/nextdoor/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and neighborhood posts",
+      "attempts": [
+        {
+          "id": "nextdoor",
+          "name": "Nextdoor",
+          "group": "social",
+          "requested_url": "https://nextdoor.com/login/",
+          "observed_url": "https://nextdoor.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 3,
+          "signals": [],
+          "report": "captures/nextdoor/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "meetup",
+      "name": "Meetup",
+      "group": "social",
+      "requested_url": "https://www.meetup.com/login/",
+      "observed_url": "https://www.meetup.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/meetup/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and event creation",
+      "attempts": [
+        {
+          "id": "meetup",
+          "name": "Meetup",
+          "group": "social",
+          "requested_url": "https://www.meetup.com/login/",
+          "observed_url": "https://www.meetup.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 14,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/meetup/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "vk",
+      "name": "VK",
+      "group": "social",
+      "requested_url": "https://vk.com/",
+      "observed_url": "https://vk.ru/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [],
+      "report": "captures/vk/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and photo sharing",
+      "attempts": [
+        {
+          "id": "vk",
+          "name": "VK",
+          "group": "social",
+          "requested_url": "https://vk.com/",
+          "observed_url": "https://vk.ru/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 13,
+          "signals": [],
+          "report": "captures/vk/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "weibo",
+      "name": "Weibo",
+      "group": "social",
+      "requested_url": "https://weibo.com/",
+      "observed_url": null,
+      "status": "navigation_error",
+      "http_status": null,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/weibo/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and media publishing",
+      "attempts": [
+        {
+          "id": "weibo",
+          "name": "Weibo",
+          "group": "social",
+          "requested_url": "https://weibo.com/",
+          "observed_url": null,
+          "status": "navigation_error",
+          "http_status": null,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/weibo/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "bilibili",
+      "name": "Bilibili",
+      "group": "social",
+      "requested_url": "https://www.bilibili.com/",
+      "observed_url": "https://www.bilibili.com/zh-Hans",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 34,
+      "signals": [],
+      "report": "captures/bilibili/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and video creation",
+      "attempts": [
+        {
+          "id": "bilibili",
+          "name": "Bilibili",
+          "group": "social",
+          "requested_url": "https://www.bilibili.com/",
+          "observed_url": "https://www.bilibili.com/zh-Hans",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 34,
+          "signals": [],
+          "report": "captures/bilibili/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "name": "LINE VOOM",
+      "group": "social",
+      "requested_url": "https://linevoom.line.me/",
+      "observed_url": "https://linevoom.line.me/",
+      "status": "http_error",
+      "http_status": 410,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/line/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and social videos",
+      "attempts": [
+        {
+          "id": "line",
+          "name": "LINE VOOM",
+          "group": "social",
+          "requested_url": "https://linevoom.line.me/",
+          "observed_url": "https://linevoom.line.me/",
+          "status": "http_error",
+          "http_status": 410,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/line/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "lemmy",
+      "name": "Lemmy.world",
+      "group": "social",
+      "requested_url": "https://lemmy.world/login",
+      "observed_url": "https://lemmy.world/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 20,
+      "signals": [
+        "account_entry",
+        "compose_or_publish",
+        "credential_field"
+      ],
+      "report": "captures/lemmy/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and community posts",
+      "attempts": [
+        {
+          "id": "lemmy",
+          "name": "Lemmy.world",
+          "group": "social",
+          "requested_url": "https://lemmy.world/login",
+          "observed_url": "https://lemmy.world/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 20,
+          "signals": [
+            "account_entry",
+            "compose_or_publish",
+            "credential_field"
+          ],
+          "report": "captures/lemmy/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News",
+      "group": "social",
+      "requested_url": "https://news.ycombinator.com/login",
+      "observed_url": "https://news.ycombinator.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 7,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/hacker-news/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and submission form",
+      "attempts": [
+        {
+          "id": "hacker-news",
+          "name": "Hacker News",
+          "group": "social",
+          "requested_url": "https://news.ycombinator.com/login",
+          "observed_url": "https://news.ycombinator.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 7,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/hacker-news/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "product-hunt",
+      "name": "Product Hunt",
+      "group": "social",
+      "requested_url": "https://www.producthunt.com/",
+      "observed_url": "https://www.producthunt.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/product-hunt/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and product launch",
+      "attempts": [
+        {
+          "id": "product-hunt",
+          "name": "Product Hunt",
+          "group": "social",
+          "requested_url": "https://www.producthunt.com/",
+          "observed_url": "https://www.producthunt.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/product-hunt/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "goodreads",
+      "name": "Goodreads",
+      "group": "social",
+      "requested_url": "https://www.goodreads.com/",
+      "observed_url": "https://www.goodreads.com/",
+      "status": "empty_inventory",
+      "http_status": 202,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/goodreads/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and book updates",
+      "attempts": [
+        {
+          "id": "goodreads",
+          "name": "Goodreads",
+          "group": "social",
+          "requested_url": "https://www.goodreads.com/",
+          "observed_url": "https://www.goodreads.com/",
+          "status": "scan_error",
+          "http_status": 202,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/goodreads/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "goodreads",
+          "name": "Goodreads",
+          "group": "social",
+          "requested_url": "https://www.goodreads.com/",
+          "observed_url": "https://www.goodreads.com/",
+          "status": "empty_inventory",
+          "http_status": 202,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/goodreads/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "letterboxd",
+      "name": "Letterboxd",
+      "group": "social",
+      "requested_url": "https://letterboxd.com/",
+      "observed_url": "https://letterboxd.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/letterboxd/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and reviews",
+      "attempts": [
+        {
+          "id": "letterboxd",
+          "name": "Letterboxd",
+          "group": "social",
+          "requested_url": "https://letterboxd.com/",
+          "observed_url": "https://letterboxd.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/letterboxd/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "strava",
+      "name": "Strava",
+      "group": "social",
+      "requested_url": "https://www.strava.com/login",
+      "observed_url": "https://www.strava.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 47,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/strava/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and activity posts",
+      "attempts": [
+        {
+          "id": "strava",
+          "name": "Strava",
+          "group": "social",
+          "requested_url": "https://www.strava.com/login",
+          "observed_url": "https://www.strava.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 47,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/strava/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "group": "media",
+      "requested_url": "https://vimeo.com/log_in",
+      "observed_url": "https://vimeo.com/log_in",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 11,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/vimeo/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and video upload",
+      "attempts": [
+        {
+          "id": "vimeo",
+          "name": "Vimeo",
+          "group": "media",
+          "requested_url": "https://vimeo.com/log_in",
+          "observed_url": "https://vimeo.com/log_in",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/vimeo/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "vimeo",
+          "name": "Vimeo",
+          "group": "media",
+          "requested_url": "https://vimeo.com/log_in",
+          "observed_url": "https://vimeo.com/log_in",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 11,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/vimeo/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "dailymotion",
+      "name": "Dailymotion",
+      "group": "media",
+      "requested_url": "https://www.dailymotion.com/",
+      "observed_url": "https://www.dailymotion.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 139,
+      "signals": [
+        "account_entry",
+        "upload"
+      ],
+      "report": "captures/dailymotion/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and video upload",
+      "attempts": [
+        {
+          "id": "dailymotion",
+          "name": "Dailymotion",
+          "group": "media",
+          "requested_url": "https://www.dailymotion.com/",
+          "observed_url": "https://www.dailymotion.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 139,
+          "signals": [
+            "account_entry",
+            "upload"
+          ],
+          "report": "captures/dailymotion/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "rumble",
+      "name": "Rumble",
+      "group": "media",
+      "requested_url": "https://rumble.com/login.php",
+      "observed_url": "https://auth.rumble.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/rumble/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and video upload",
+      "attempts": [
+        {
+          "id": "rumble",
+          "name": "Rumble",
+          "group": "media",
+          "requested_url": "https://rumble.com/login.php",
+          "observed_url": "https://auth.rumble.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/rumble/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "group": "media",
+      "requested_url": "https://kick.com/",
+      "observed_url": "https://kick.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 73,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/kick/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and creator studio",
+      "attempts": [
+        {
+          "id": "kick",
+          "name": "Kick",
+          "group": "media",
+          "requested_url": "https://kick.com/",
+          "observed_url": "https://kick.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 73,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/kick/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "odysee",
+      "name": "Odysee",
+      "group": "media",
+      "requested_url": "https://odysee.com/",
+      "observed_url": "https://odysee.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/odysee/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and video upload",
+      "attempts": [
+        {
+          "id": "odysee",
+          "name": "Odysee",
+          "group": "media",
+          "requested_url": "https://odysee.com/",
+          "observed_url": "https://odysee.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/odysee/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "flickr",
+      "name": "Flickr",
+      "group": "media",
+      "requested_url": "https://www.flickr.com/",
+      "observed_url": "https://www.flickr.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 49,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/flickr/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and photo upload",
+      "attempts": [
+        {
+          "id": "flickr",
+          "name": "Flickr",
+          "group": "media",
+          "requested_url": "https://www.flickr.com/",
+          "observed_url": "https://www.flickr.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 49,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/flickr/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "500px",
+      "name": "500px",
+      "group": "media",
+      "requested_url": "https://500px.com/",
+      "observed_url": "https://500px.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 23,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "recheck/500px/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and photography upload",
+      "attempts": [
+        {
+          "id": "500px",
+          "name": "500px",
+          "group": "media",
+          "requested_url": "https://500px.com/",
+          "observed_url": "https://500px.com/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/500px/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "500px",
+          "name": "500px",
+          "group": "media",
+          "requested_url": "https://500px.com/",
+          "observed_url": "https://500px.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 23,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "recheck/500px/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "imgur",
+      "name": "Imgur",
+      "group": "media",
+      "requested_url": "https://imgur.com/upload",
+      "observed_url": "https://imgur.com/upload",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/imgur/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "image creation and upload",
+      "attempts": [
+        {
+          "id": "imgur",
+          "name": "Imgur",
+          "group": "media",
+          "requested_url": "https://imgur.com/upload",
+          "observed_url": "https://imgur.com/upload",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/imgur/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "unsplash",
+      "name": "Unsplash",
+      "group": "media",
+      "requested_url": "https://unsplash.com/login",
+      "observed_url": "https://unsplash.com/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/unsplash/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and photo submission",
+      "attempts": [
+        {
+          "id": "unsplash",
+          "name": "Unsplash",
+          "group": "media",
+          "requested_url": "https://unsplash.com/login",
+          "observed_url": "https://unsplash.com/login",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/unsplash/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "pexels",
+      "name": "Pexels",
+      "group": "media",
+      "requested_url": "https://www.pexels.com/",
+      "observed_url": "https://www.pexels.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/pexels/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and media submission",
+      "attempts": [
+        {
+          "id": "pexels",
+          "name": "Pexels",
+          "group": "media",
+          "requested_url": "https://www.pexels.com/",
+          "observed_url": "https://www.pexels.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/pexels/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "pixabay",
+      "name": "Pixabay",
+      "group": "media",
+      "requested_url": "https://pixabay.com/",
+      "observed_url": "https://pixabay.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/pixabay/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and media submission",
+      "attempts": [
+        {
+          "id": "pixabay",
+          "name": "Pixabay",
+          "group": "media",
+          "requested_url": "https://pixabay.com/",
+          "observed_url": "https://pixabay.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/pixabay/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "behance",
+      "name": "Behance",
+      "group": "media",
+      "requested_url": "https://www.behance.net/",
+      "observed_url": "https://www.behance.net/",
+      "status": "http_error",
+      "http_status": 400,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/behance/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and project upload",
+      "attempts": [
+        {
+          "id": "behance",
+          "name": "Behance",
+          "group": "media",
+          "requested_url": "https://www.behance.net/",
+          "observed_url": "https://www.behance.net/",
+          "status": "http_error",
+          "http_status": 400,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/behance/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "dribbble",
+      "name": "Dribbble",
+      "group": "media",
+      "requested_url": "https://dribbble.com/session/new",
+      "observed_url": "https://dribbble.com/session/new",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 8,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "captures/dribbble/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and design shots",
+      "attempts": [
+        {
+          "id": "dribbble",
+          "name": "Dribbble",
+          "group": "media",
+          "requested_url": "https://dribbble.com/session/new",
+          "observed_url": "https://dribbble.com/session/new",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 8,
+          "signals": [
+            "credential_field"
+          ],
+          "report": "captures/dribbble/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "artstation",
+      "name": "ArtStation",
+      "group": "media",
+      "requested_url": "https://www.artstation.com/",
+      "observed_url": "https://www.artstation.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/artstation/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and portfolio posts",
+      "attempts": [
+        {
+          "id": "artstation",
+          "name": "ArtStation",
+          "group": "media",
+          "requested_url": "https://www.artstation.com/",
+          "observed_url": "https://www.artstation.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/artstation/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "deviantart",
+      "name": "DeviantArt",
+      "group": "media",
+      "requested_url": "https://www.deviantart.com/",
+      "observed_url": "https://www.deviantart.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 124,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/deviantart/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and image submission",
+      "attempts": [
+        {
+          "id": "deviantart",
+          "name": "DeviantArt",
+          "group": "media",
+          "requested_url": "https://www.deviantart.com/",
+          "observed_url": "https://www.deviantart.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 124,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/deviantart/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "group": "media",
+      "requested_url": "https://soundcloud.com/upload",
+      "observed_url": "https://soundcloud.com/upload",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 4,
+      "signals": [],
+      "report": "captures/soundcloud/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "account entry and audio upload",
+      "attempts": [
+        {
+          "id": "soundcloud",
+          "name": "SoundCloud",
+          "group": "media",
+          "requested_url": "https://soundcloud.com/upload",
+          "observed_url": "https://soundcloud.com/upload",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 4,
+          "signals": [],
+          "report": "captures/soundcloud/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "bandcamp",
+      "name": "Bandcamp",
+      "group": "media",
+      "requested_url": "https://bandcamp.com/login",
+      "observed_url": "https://bandcamp.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 39,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/bandcamp/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and music publishing",
+      "attempts": [
+        {
+          "id": "bandcamp",
+          "name": "Bandcamp",
+          "group": "media",
+          "requested_url": "https://bandcamp.com/login",
+          "observed_url": "https://bandcamp.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 39,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/bandcamp/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "mixcloud",
+      "name": "Mixcloud",
+      "group": "media",
+      "requested_url": "https://www.mixcloud.com/",
+      "observed_url": "https://www.mixcloud.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/mixcloud/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and audio upload",
+      "attempts": [
+        {
+          "id": "mixcloud",
+          "name": "Mixcloud",
+          "group": "media",
+          "requested_url": "https://www.mixcloud.com/",
+          "observed_url": "https://www.mixcloud.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/mixcloud/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "audiomack",
+      "name": "Audiomack",
+      "group": "media",
+      "requested_url": "https://audiomack.com/",
+      "observed_url": "https://audiomack.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 128,
+      "signals": [
+        "account_entry",
+        "upload"
+      ],
+      "report": "recheck/audiomack/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and music upload",
+      "attempts": [
+        {
+          "id": "audiomack",
+          "name": "Audiomack",
+          "group": "media",
+          "requested_url": "https://audiomack.com/",
+          "observed_url": "https://audiomack.com/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/audiomack/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "audiomack",
+          "name": "Audiomack",
+          "group": "media",
+          "requested_url": "https://audiomack.com/",
+          "observed_url": "https://audiomack.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 128,
+          "signals": [
+            "account_entry",
+            "upload"
+          ],
+          "report": "recheck/audiomack/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "spotify-creators",
+      "name": "Spotify for Creators",
+      "group": "media",
+      "requested_url": "https://creators.spotify.com/",
+      "observed_url": "https://creators.spotify.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 44,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "recheck/spotify-creators/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "sign in and podcast episodes",
+      "attempts": [
+        {
+          "id": "spotify-creators",
+          "name": "Spotify for Creators",
+          "group": "media",
+          "requested_url": "https://creators.spotify.com/",
+          "observed_url": "https://creators.spotify.com/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/spotify-creators/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "spotify-creators",
+          "name": "Spotify for Creators",
+          "group": "media",
+          "requested_url": "https://creators.spotify.com/",
+          "observed_url": "https://creators.spotify.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 44,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "recheck/spotify-creators/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "podbean",
+      "name": "Podbean",
+      "group": "media",
+      "requested_url": "https://www.podbean.com/",
+      "observed_url": "https://www.podbean.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 122,
+      "signals": [
+        "account_entry",
+        "credential_field",
+        "upload"
+      ],
+      "report": "captures/podbean/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and audio upload",
+      "attempts": [
+        {
+          "id": "podbean",
+          "name": "Podbean",
+          "group": "media",
+          "requested_url": "https://www.podbean.com/",
+          "observed_url": "https://www.podbean.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 122,
+          "signals": [
+            "account_entry",
+            "credential_field",
+            "upload"
+          ],
+          "report": "captures/podbean/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "buzzsprout",
+      "name": "Buzzsprout",
+      "group": "media",
+      "requested_url": "https://www.buzzsprout.com/",
+      "observed_url": "https://www.buzzsprout.com/",
+      "status": "scan_error",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/buzzsprout/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and podcast publishing",
+      "attempts": [
+        {
+          "id": "buzzsprout",
+          "name": "Buzzsprout",
+          "group": "media",
+          "requested_url": "https://www.buzzsprout.com/",
+          "observed_url": "https://www.buzzsprout.com/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/buzzsprout/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "buzzsprout",
+          "name": "Buzzsprout",
+          "group": "media",
+          "requested_url": "https://www.buzzsprout.com/",
+          "observed_url": "https://www.buzzsprout.com/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/buzzsprout/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "group": "media",
+      "requested_url": "https://www.canva.com/login/",
+      "observed_url": "https://www.canva.com/login/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/canva/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, asset upload and design export",
+      "attempts": [
+        {
+          "id": "canva",
+          "name": "Canva",
+          "group": "media",
+          "requested_url": "https://www.canva.com/login/",
+          "observed_url": "https://www.canva.com/login/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/canva/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "adobe-express",
+      "name": "Adobe Express",
+      "group": "media",
+      "requested_url": "https://www.adobe.com/express/",
+      "observed_url": "https://www.adobe.com/express/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/adobe-express/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, media upload and scheduling",
+      "attempts": [
+        {
+          "id": "adobe-express",
+          "name": "Adobe Express",
+          "group": "media",
+          "requested_url": "https://www.adobe.com/express/",
+          "observed_url": "https://www.adobe.com/express/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/adobe-express/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "group": "media",
+      "requested_url": "https://www.capcut.com/",
+      "observed_url": "https://www.capcut.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 93,
+      "signals": [],
+      "report": "captures/capcut/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and video editing",
+      "attempts": [
+        {
+          "id": "capcut",
+          "name": "CapCut",
+          "group": "media",
+          "requested_url": "https://www.capcut.com/",
+          "observed_url": "https://www.capcut.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 93,
+          "signals": [],
+          "report": "captures/capcut/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "kapwing",
+      "name": "Kapwing",
+      "group": "media",
+      "requested_url": "https://www.kapwing.com/",
+      "observed_url": "https://www.kapwing.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 106,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/kapwing/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, upload and video editing",
+      "attempts": [
+        {
+          "id": "kapwing",
+          "name": "Kapwing",
+          "group": "media",
+          "requested_url": "https://www.kapwing.com/",
+          "observed_url": "https://www.kapwing.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 106,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/kapwing/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "veed",
+      "name": "VEED",
+      "group": "media",
+      "requested_url": "https://www.veed.io/",
+      "observed_url": "https://www.veed.io/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 131,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "recheck/veed/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and video upload",
+      "attempts": [
+        {
+          "id": "veed",
+          "name": "VEED",
+          "group": "media",
+          "requested_url": "https://www.veed.io/",
+          "observed_url": "https://www.veed.io/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/veed/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "veed",
+          "name": "VEED",
+          "group": "media",
+          "requested_url": "https://www.veed.io/",
+          "observed_url": "https://www.veed.io/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 131,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "recheck/veed/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "group": "media",
+      "requested_url": "https://www.descript.com/",
+      "observed_url": "https://www.descript.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 95,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/descript/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and media editing",
+      "attempts": [
+        {
+          "id": "descript",
+          "name": "Descript",
+          "group": "media",
+          "requested_url": "https://www.descript.com/",
+          "observed_url": "https://www.descript.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 95,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/descript/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "loom",
+      "name": "Loom",
+      "group": "media",
+      "requested_url": "https://www.loom.com/login",
+      "observed_url": "https://www.loom.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 20,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/loom/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and video sharing",
+      "attempts": [
+        {
+          "id": "loom",
+          "name": "Loom",
+          "group": "media",
+          "requested_url": "https://www.loom.com/login",
+          "observed_url": "https://www.loom.com/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/loom/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "loom",
+          "name": "Loom",
+          "group": "media",
+          "requested_url": "https://www.loom.com/login",
+          "observed_url": "https://www.loom.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 20,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/loom/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "meta-business",
+      "name": "Meta Business Suite",
+      "group": "publishing",
+      "requested_url": "https://business.facebook.com/",
+      "observed_url": "https://business.facebook.com/business/loginpage/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 19,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/meta-business/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "Facebook and Instagram post or story entry",
+      "attempts": [
+        {
+          "id": "meta-business",
+          "name": "Meta Business Suite",
+          "group": "publishing",
+          "requested_url": "https://business.facebook.com/",
+          "observed_url": "https://business.facebook.com/business/loginpage/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 19,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/meta-business/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress.com",
+      "group": "publishing",
+      "requested_url": "https://wordpress.com/log-in",
+      "observed_url": "https://wordpress.com/log-in",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/wordpress/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, media library and posts",
+      "attempts": [
+        {
+          "id": "wordpress",
+          "name": "WordPress.com",
+          "group": "publishing",
+          "requested_url": "https://wordpress.com/log-in",
+          "observed_url": "https://wordpress.com/log-in",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/wordpress/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "blogger",
+      "name": "Blogger",
+      "group": "publishing",
+      "requested_url": "https://www.blogger.com/",
+      "observed_url": "https://www.blogger.com/about/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 22,
+      "signals": [
+        "account_entry",
+        "compose_or_publish"
+      ],
+      "report": "captures/blogger/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and blog posts",
+      "attempts": [
+        {
+          "id": "blogger",
+          "name": "Blogger",
+          "group": "publishing",
+          "requested_url": "https://www.blogger.com/",
+          "observed_url": "https://www.blogger.com/about/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 22,
+          "signals": [
+            "account_entry",
+            "compose_or_publish"
+          ],
+          "report": "captures/blogger/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "group": "publishing",
+      "requested_url": "https://medium.com/",
+      "observed_url": "https://medium.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 2,
+      "signals": [],
+      "report": "captures/medium/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and article drafts",
+      "attempts": [
+        {
+          "id": "medium",
+          "name": "Medium",
+          "group": "publishing",
+          "requested_url": "https://medium.com/",
+          "observed_url": "https://medium.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 2,
+          "signals": [],
+          "report": "captures/medium/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "substack",
+      "name": "Substack",
+      "group": "publishing",
+      "requested_url": "https://substack.com/sign-in",
+      "observed_url": "https://substack.com/sign-in",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/substack/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and newsletter posts",
+      "attempts": [
+        {
+          "id": "substack",
+          "name": "Substack",
+          "group": "publishing",
+          "requested_url": "https://substack.com/sign-in",
+          "observed_url": "https://substack.com/sign-in",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 10,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/substack/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "patreon",
+      "name": "Patreon",
+      "group": "publishing",
+      "requested_url": "https://www.patreon.com/login",
+      "observed_url": "https://www.patreon.com/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/patreon/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and creator posts",
+      "attempts": [
+        {
+          "id": "patreon",
+          "name": "Patreon",
+          "group": "publishing",
+          "requested_url": "https://www.patreon.com/login",
+          "observed_url": "https://www.patreon.com/login",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/patreon/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "group": "publishing",
+      "requested_url": "https://ghost.org/",
+      "observed_url": "https://ghost.org/",
+      "status": "scan_error",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/ghost/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "account entry and publishing",
+      "attempts": [
+        {
+          "id": "ghost",
+          "name": "Ghost",
+          "group": "publishing",
+          "requested_url": "https://ghost.org/",
+          "observed_url": "https://ghost.org/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/ghost/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "ghost",
+          "name": "Ghost",
+          "group": "publishing",
+          "requested_url": "https://ghost.org/",
+          "observed_url": "https://ghost.org/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/ghost/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "beehiiv",
+      "name": "beehiiv",
+      "group": "publishing",
+      "requested_url": "https://www.beehiiv.com/",
+      "observed_url": "https://www.beehiiv.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 110,
+      "signals": [
+        "account_entry",
+        "compose_or_publish"
+      ],
+      "report": "captures/beehiiv/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and newsletter drafts",
+      "attempts": [
+        {
+          "id": "beehiiv",
+          "name": "beehiiv",
+          "group": "publishing",
+          "requested_url": "https://www.beehiiv.com/",
+          "observed_url": "https://www.beehiiv.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 110,
+          "signals": [
+            "account_entry",
+            "compose_or_publish"
+          ],
+          "report": "captures/beehiiv/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "kit",
+      "name": "Kit",
+      "group": "publishing",
+      "requested_url": "https://app.kit.com/users/login",
+      "observed_url": "https://app.kit.com/users/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/kit/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and email campaigns",
+      "attempts": [
+        {
+          "id": "kit",
+          "name": "Kit",
+          "group": "publishing",
+          "requested_url": "https://app.kit.com/users/login",
+          "observed_url": "https://app.kit.com/users/login",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/kit/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "kit",
+          "name": "Kit",
+          "group": "publishing",
+          "requested_url": "https://app.kit.com/users/login",
+          "observed_url": "https://app.kit.com/users/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 13,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/kit/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "mailchimp",
+      "name": "Mailchimp",
+      "group": "publishing",
+      "requested_url": "https://login.mailchimp.com/",
+      "observed_url": "https://login.mailchimp.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 11,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/mailchimp/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, media and email campaigns",
+      "attempts": [
+        {
+          "id": "mailchimp",
+          "name": "Mailchimp",
+          "group": "publishing",
+          "requested_url": "https://login.mailchimp.com/",
+          "observed_url": "https://login.mailchimp.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 11,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/mailchimp/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "brevo",
+      "name": "Brevo",
+      "group": "publishing",
+      "requested_url": "https://www.brevo.com/",
+      "observed_url": "https://www.brevo.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 99,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/brevo/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and campaign editing",
+      "attempts": [
+        {
+          "id": "brevo",
+          "name": "Brevo",
+          "group": "publishing",
+          "requested_url": "https://www.brevo.com/",
+          "observed_url": "https://www.brevo.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 99,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/brevo/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "buffer",
+      "name": "Buffer",
+      "group": "publishing",
+      "requested_url": "https://login.buffer.com/login",
+      "observed_url": "https://auth.buffer.com/login/CymKCCSGMqM8k5BhuvRsH7-qXWgz6pWhvSvViYGZuVF",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/buffer/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and social scheduling",
+      "attempts": [
+        {
+          "id": "buffer",
+          "name": "Buffer",
+          "group": "publishing",
+          "requested_url": "https://login.buffer.com/login",
+          "observed_url": "https://auth.buffer.com/login/_VaDgqp4Qb8kqFDoYqLIk7A9rCPPDpJRJd_ZCMGtGSv",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/buffer/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "buffer",
+          "name": "Buffer",
+          "group": "publishing",
+          "requested_url": "https://login.buffer.com/login",
+          "observed_url": "https://auth.buffer.com/login/CymKCCSGMqM8k5BhuvRsH7-qXWgz6pWhvSvViYGZuVF",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 10,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/buffer/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "hootsuite",
+      "name": "Hootsuite",
+      "group": "publishing",
+      "requested_url": "https://www.hootsuite.com/",
+      "observed_url": "https://www.hootsuite.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 102,
+      "signals": [
+        "account_entry",
+        "compose_or_publish"
+      ],
+      "report": "recheck/hootsuite/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and scheduled social content",
+      "attempts": [
+        {
+          "id": "hootsuite",
+          "name": "Hootsuite",
+          "group": "publishing",
+          "requested_url": "https://www.hootsuite.com/",
+          "observed_url": "https://www.hootsuite.com/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/hootsuite/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "hootsuite",
+          "name": "Hootsuite",
+          "group": "publishing",
+          "requested_url": "https://www.hootsuite.com/",
+          "observed_url": "https://www.hootsuite.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 102,
+          "signals": [
+            "account_entry",
+            "compose_or_publish"
+          ],
+          "report": "recheck/hootsuite/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "name": "Later",
+      "group": "publishing",
+      "requested_url": "https://later.com/",
+      "observed_url": "https://later.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 76,
+      "signals": [],
+      "report": "captures/later/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, media and post scheduling",
+      "attempts": [
+        {
+          "id": "later",
+          "name": "Later",
+          "group": "publishing",
+          "requested_url": "https://later.com/",
+          "observed_url": "https://later.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 76,
+          "signals": [],
+          "report": "captures/later/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "sprout-social",
+      "name": "Sprout Social",
+      "group": "publishing",
+      "requested_url": "https://sproutsocial.com/",
+      "observed_url": "https://sproutsocial.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 110,
+      "signals": [
+        "account_entry",
+        "compose_or_publish",
+        "credential_field"
+      ],
+      "report": "captures/sprout-social/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and social publishing",
+      "attempts": [
+        {
+          "id": "sprout-social",
+          "name": "Sprout Social",
+          "group": "publishing",
+          "requested_url": "https://sproutsocial.com/",
+          "observed_url": "https://sproutsocial.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 110,
+          "signals": [
+            "account_entry",
+            "compose_or_publish",
+            "credential_field"
+          ],
+          "report": "captures/sprout-social/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "metricool",
+      "name": "Metricool",
+      "group": "publishing",
+      "requested_url": "https://metricool.com/",
+      "observed_url": "https://metricool.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 82,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/metricool/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and post scheduling",
+      "attempts": [
+        {
+          "id": "metricool",
+          "name": "Metricool",
+          "group": "publishing",
+          "requested_url": "https://metricool.com/",
+          "observed_url": "https://metricool.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 82,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/metricool/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "socialpilot",
+      "name": "SocialPilot",
+      "group": "publishing",
+      "requested_url": "https://www.socialpilot.co/",
+      "observed_url": "https://www.socialpilot.co/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 86,
+      "signals": [
+        "account_entry",
+        "compose_or_publish"
+      ],
+      "report": "captures/socialpilot/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and content scheduling",
+      "attempts": [
+        {
+          "id": "socialpilot",
+          "name": "SocialPilot",
+          "group": "publishing",
+          "requested_url": "https://www.socialpilot.co/",
+          "observed_url": "https://www.socialpilot.co/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 86,
+          "signals": [
+            "account_entry",
+            "compose_or_publish"
+          ],
+          "report": "captures/socialpilot/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "publer",
+      "name": "Publer",
+      "group": "publishing",
+      "requested_url": "https://publer.com/",
+      "observed_url": "https://publer.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 155,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "recheck/publer/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and social publishing",
+      "attempts": [
+        {
+          "id": "publer",
+          "name": "Publer",
+          "group": "publishing",
+          "requested_url": "https://publer.com/",
+          "observed_url": "https://publer.com/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/publer/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "publer",
+          "name": "Publer",
+          "group": "publishing",
+          "requested_url": "https://publer.com/",
+          "observed_url": "https://publer.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 155,
+          "signals": [
+            "credential_field"
+          ],
+          "report": "recheck/publer/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "planoly",
+      "name": "Planoly",
+      "group": "publishing",
+      "requested_url": "https://www.planoly.com/",
+      "observed_url": "https://www.planoly.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 62,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/planoly/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and media planning",
+      "attempts": [
+        {
+          "id": "planoly",
+          "name": "Planoly",
+          "group": "publishing",
+          "requested_url": "https://www.planoly.com/",
+          "observed_url": "https://www.planoly.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 62,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/planoly/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "linktree",
+      "name": "Linktree",
+      "group": "publishing",
+      "requested_url": "https://linktr.ee/login",
+      "observed_url": "https://linktr.ee/universal-login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/linktree/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and page editing",
+      "attempts": [
+        {
+          "id": "linktree",
+          "name": "Linktree",
+          "group": "publishing",
+          "requested_url": "https://linktr.ee/login",
+          "observed_url": "https://linktr.ee/universal-login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/linktree/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "wix",
+      "name": "Wix",
+      "group": "publishing",
+      "requested_url": "https://users.wix.com/signin",
+      "observed_url": "https://users.wix.com/signin",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 16,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/wix/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and site publishing",
+      "attempts": [
+        {
+          "id": "wix",
+          "name": "Wix",
+          "group": "publishing",
+          "requested_url": "https://users.wix.com/signin",
+          "observed_url": "https://users.wix.com/signin",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 16,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/wix/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "squarespace",
+      "name": "Squarespace",
+      "group": "publishing",
+      "requested_url": "https://account.squarespace.com/",
+      "observed_url": "https://login.squarespace.com/api/1/login/oauth/provider/authorize",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 11,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/squarespace/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and CMS",
+      "attempts": [
+        {
+          "id": "squarespace",
+          "name": "Squarespace",
+          "group": "publishing",
+          "requested_url": "https://account.squarespace.com/",
+          "observed_url": "https://login.squarespace.com/api/1/login/oauth/provider/authorize",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/squarespace/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "squarespace",
+          "name": "Squarespace",
+          "group": "publishing",
+          "requested_url": "https://account.squarespace.com/",
+          "observed_url": "https://login.squarespace.com/api/1/login/oauth/provider/authorize",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 11,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/squarespace/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow",
+      "group": "publishing",
+      "requested_url": "https://webflow.com/",
+      "observed_url": "https://webflow.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 129,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/webflow/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, assets and CMS",
+      "attempts": [
+        {
+          "id": "webflow",
+          "name": "Webflow",
+          "group": "publishing",
+          "requested_url": "https://webflow.com/",
+          "observed_url": "https://webflow.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 129,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/webflow/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "framer",
+      "name": "Framer",
+      "group": "publishing",
+      "requested_url": "https://www.framer.com/",
+      "observed_url": "https://www.framer.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 153,
+      "signals": [
+        "account_entry",
+        "compose_or_publish"
+      ],
+      "report": "captures/framer/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and site publishing",
+      "attempts": [
+        {
+          "id": "framer",
+          "name": "Framer",
+          "group": "publishing",
+          "requested_url": "https://www.framer.com/",
+          "observed_url": "https://www.framer.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 153,
+          "signals": [
+            "account_entry",
+            "compose_or_publish"
+          ],
+          "report": "captures/framer/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "carrd",
+      "name": "Carrd",
+      "group": "publishing",
+      "requested_url": "https://carrd.co/",
+      "observed_url": "https://carrd.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 21,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/carrd/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and page editing",
+      "attempts": [
+        {
+          "id": "carrd",
+          "name": "Carrd",
+          "group": "publishing",
+          "requested_url": "https://carrd.co/",
+          "observed_url": "https://carrd.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 21,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/carrd/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "group": "work",
+      "requested_url": "https://drive.google.com/",
+      "observed_url": "https://accounts.google.com/v3/signin/identifier",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 9,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "captures/google-drive/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, document and file upload",
+      "attempts": [
+        {
+          "id": "google-drive",
+          "name": "Google Drive",
+          "group": "work",
+          "requested_url": "https://drive.google.com/",
+          "observed_url": "https://accounts.google.com/v3/signin/identifier",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 9,
+          "signals": [
+            "credential_field"
+          ],
+          "report": "captures/google-drive/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "onedrive",
+      "name": "Microsoft OneDrive",
+      "group": "work",
+      "requested_url": "https://onedrive.live.com/",
+      "observed_url": "https://www.microsoft.com/en-in/microsoft-365/onedrive/online-cloud-storage",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 151,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/onedrive/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login, file upload and sharing",
+      "attempts": [
+        {
+          "id": "onedrive",
+          "name": "Microsoft OneDrive",
+          "group": "work",
+          "requested_url": "https://onedrive.live.com/",
+          "observed_url": "https://www.microsoft.com/en-in/microsoft-365/onedrive/online-cloud-storage",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 151,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/onedrive/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "group": "work",
+      "requested_url": "https://www.dropbox.com/login",
+      "observed_url": "https://www.dropbox.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 70,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "recheck/dropbox/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login, file upload and sharing",
+      "attempts": [
+        {
+          "id": "dropbox",
+          "name": "Dropbox",
+          "group": "work",
+          "requested_url": "https://www.dropbox.com/login",
+          "observed_url": "https://www.dropbox.com/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/dropbox/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "dropbox",
+          "name": "Dropbox",
+          "group": "work",
+          "requested_url": "https://www.dropbox.com/login",
+          "observed_url": "https://www.dropbox.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 70,
+          "signals": [
+            "credential_field"
+          ],
+          "report": "recheck/dropbox/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "group": "work",
+      "requested_url": "https://account.box.com/login",
+      "observed_url": "https://account.box.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/box/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login, file upload and sharing",
+      "attempts": [
+        {
+          "id": "box",
+          "name": "Box",
+          "group": "work",
+          "requested_url": "https://account.box.com/login",
+          "observed_url": "https://account.box.com/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/box/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "box",
+          "name": "Box",
+          "group": "work",
+          "requested_url": "https://account.box.com/login",
+          "observed_url": "https://account.box.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 13,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/box/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "wetransfer",
+      "name": "WeTransfer",
+      "group": "work",
+      "requested_url": "https://wetransfer.com/",
+      "observed_url": "https://wetransfer.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 4,
+      "signals": [],
+      "report": "captures/wetransfer/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "file selection and transfer setup",
+      "attempts": [
+        {
+          "id": "wetransfer",
+          "name": "WeTransfer",
+          "group": "work",
+          "requested_url": "https://wetransfer.com/",
+          "observed_url": "https://wetransfer.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 4,
+          "signals": [],
+          "report": "captures/wetransfer/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "icloud",
+      "name": "iCloud",
+      "group": "work",
+      "requested_url": "https://www.icloud.com/",
+      "observed_url": "https://www.icloud.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 7,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "recheck/icloud/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and file sharing",
+      "attempts": [
+        {
+          "id": "icloud",
+          "name": "iCloud",
+          "group": "work",
+          "requested_url": "https://www.icloud.com/",
+          "observed_url": "https://www.icloud.com/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/icloud/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "icloud",
+          "name": "iCloud",
+          "group": "work",
+          "requested_url": "https://www.icloud.com/",
+          "observed_url": "https://www.icloud.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 7,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "recheck/icloud/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "group": "work",
+      "requested_url": "https://mail.google.com/",
+      "observed_url": "https://accounts.google.com/v3/signin/identifier",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 9,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "captures/gmail/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and message attachment",
+      "attempts": [
+        {
+          "id": "gmail",
+          "name": "Gmail",
+          "group": "work",
+          "requested_url": "https://mail.google.com/",
+          "observed_url": "https://accounts.google.com/v3/signin/identifier",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 9,
+          "signals": [
+            "credential_field"
+          ],
+          "report": "captures/gmail/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "outlook",
+      "name": "Outlook",
+      "group": "work",
+      "requested_url": "https://outlook.live.com/",
+      "observed_url": "https://outlook.live.com/mail/",
+      "status": "scan_error",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/outlook/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and message attachment",
+      "attempts": [
+        {
+          "id": "outlook",
+          "name": "Outlook",
+          "group": "work",
+          "requested_url": "https://outlook.live.com/",
+          "observed_url": "https://outlook.live.com/mail/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/outlook/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "outlook",
+          "name": "Outlook",
+          "group": "work",
+          "requested_url": "https://outlook.live.com/",
+          "observed_url": "https://outlook.live.com/mail/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/outlook/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "group": "work",
+      "requested_url": "https://slack.com/signin",
+      "observed_url": "https://slack.com/signin",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/slack/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "workspace login and attachments",
+      "attempts": [
+        {
+          "id": "slack",
+          "name": "Slack",
+          "group": "work",
+          "requested_url": "https://slack.com/signin",
+          "observed_url": "https://slack.com/signin",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 14,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/slack/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "teams",
+      "name": "Microsoft Teams",
+      "group": "work",
+      "requested_url": "https://teams.microsoft.com/",
+      "observed_url": "https://teams.microsoft.com/v2/",
+      "status": "empty_inventory",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/teams/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and document sharing",
+      "attempts": [
+        {
+          "id": "teams",
+          "name": "Microsoft Teams",
+          "group": "work",
+          "requested_url": "https://teams.microsoft.com/",
+          "observed_url": "https://teams.microsoft.com/v2/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/teams/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "teams",
+          "name": "Microsoft Teams",
+          "group": "work",
+          "requested_url": "https://teams.microsoft.com/",
+          "observed_url": "https://teams.microsoft.com/v2/",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/teams/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "group": "work",
+      "requested_url": "https://zoom.us/signin",
+      "observed_url": "https://zoom.us/signin",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/zoom/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and meeting setup",
+      "attempts": [
+        {
+          "id": "zoom",
+          "name": "Zoom",
+          "group": "work",
+          "requested_url": "https://zoom.us/signin",
+          "observed_url": "https://zoom.us/signin",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/zoom/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "group": "work",
+      "requested_url": "https://www.notion.com/login",
+      "observed_url": "https://app.notion.com/login",
+      "status": "empty_inventory",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/notion/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and page publishing",
+      "attempts": [
+        {
+          "id": "notion",
+          "name": "Notion",
+          "group": "work",
+          "requested_url": "https://www.notion.com/login",
+          "observed_url": "https://app.notion.com/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/notion/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "notion",
+          "name": "Notion",
+          "group": "work",
+          "requested_url": "https://www.notion.com/login",
+          "observed_url": "https://app.notion.com/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/notion/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "trello",
+      "name": "Trello",
+      "group": "work",
+      "requested_url": "https://trello.com/login",
+      "observed_url": "https://id.atlassian.com/login",
+      "status": "empty_inventory",
+      "http_status": 202,
+      "controls": 0,
+      "signals": [],
+      "report": "recheck/trello/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and cards with attachments",
+      "attempts": [
+        {
+          "id": "trello",
+          "name": "Trello",
+          "group": "work",
+          "requested_url": "https://trello.com/login",
+          "observed_url": "https://id.atlassian.com/login",
+          "status": "empty_inventory",
+          "http_status": 202,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/trello/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "trello",
+          "name": "Trello",
+          "group": "work",
+          "requested_url": "https://trello.com/login",
+          "observed_url": "https://id.atlassian.com/login",
+          "status": "empty_inventory",
+          "http_status": 202,
+          "controls": 0,
+          "signals": [],
+          "report": "recheck/trello/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "group": "work",
+      "requested_url": "https://app.asana.com/-/login",
+      "observed_url": "https://app.asana.com/-/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 20,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/asana/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and task forms",
+      "attempts": [
+        {
+          "id": "asana",
+          "name": "Asana",
+          "group": "work",
+          "requested_url": "https://app.asana.com/-/login",
+          "observed_url": "https://app.asana.com/-/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 20,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/asana/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "monday",
+      "name": "monday.com",
+      "group": "work",
+      "requested_url": "https://monday.com/",
+      "observed_url": "https://monday.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 124,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/monday/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and work intake",
+      "attempts": [
+        {
+          "id": "monday",
+          "name": "monday.com",
+          "group": "work",
+          "requested_url": "https://monday.com/",
+          "observed_url": "https://monday.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 124,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/monday/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "clickup",
+      "name": "ClickUp",
+      "group": "work",
+      "requested_url": "https://app.clickup.com/login",
+      "observed_url": "https://app.clickup.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/clickup/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and task updates",
+      "attempts": [
+        {
+          "id": "clickup",
+          "name": "ClickUp",
+          "group": "work",
+          "requested_url": "https://app.clickup.com/login",
+          "observed_url": "https://app.clickup.com/login",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/clickup/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "clickup",
+          "name": "ClickUp",
+          "group": "work",
+          "requested_url": "https://app.clickup.com/login",
+          "observed_url": "https://app.clickup.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 10,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/clickup/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "group": "work",
+      "requested_url": "https://airtable.com/login",
+      "observed_url": "https://airtable.com/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 2,
+      "signals": [],
+      "report": "captures/airtable/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and record attachments",
+      "attempts": [
+        {
+          "id": "airtable",
+          "name": "Airtable",
+          "group": "work",
+          "requested_url": "https://airtable.com/login",
+          "observed_url": "https://airtable.com/login",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 2,
+          "signals": [],
+          "report": "captures/airtable/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "group": "work",
+      "requested_url": "https://www.figma.com/login",
+      "observed_url": "https://www.figma.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/figma/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and design import",
+      "attempts": [
+        {
+          "id": "figma",
+          "name": "Figma",
+          "group": "work",
+          "requested_url": "https://www.figma.com/login",
+          "observed_url": "https://www.figma.com/login",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/figma/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "figma",
+          "name": "Figma",
+          "group": "work",
+          "requested_url": "https://www.figma.com/login",
+          "observed_url": "https://www.figma.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 13,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/figma/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "group": "work",
+      "requested_url": "https://miro.com/login/",
+      "observed_url": "https://miro.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/miro/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and board uploads",
+      "attempts": [
+        {
+          "id": "miro",
+          "name": "Miro",
+          "group": "work",
+          "requested_url": "https://miro.com/login/",
+          "observed_url": "https://miro.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 14,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/miro/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "group": "work",
+      "requested_url": "https://tally.so/",
+      "observed_url": "https://tally.so/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 123,
+      "signals": [
+        "account_entry",
+        "upload"
+      ],
+      "report": "captures/tally/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and forms with uploads",
+      "attempts": [
+        {
+          "id": "tally",
+          "name": "Tally",
+          "group": "work",
+          "requested_url": "https://tally.so/",
+          "observed_url": "https://tally.so/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 123,
+          "signals": [
+            "account_entry",
+            "upload"
+          ],
+          "report": "captures/tally/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "typeform",
+      "name": "Typeform",
+      "group": "work",
+      "requested_url": "https://www.typeform.com/",
+      "observed_url": "https://www.typeform.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 63,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/typeform/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and form authoring",
+      "attempts": [
+        {
+          "id": "typeform",
+          "name": "Typeform",
+          "group": "work",
+          "requested_url": "https://www.typeform.com/",
+          "observed_url": "https://www.typeform.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 63,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/typeform/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "jotform",
+      "name": "Jotform",
+      "group": "work",
+      "requested_url": "https://www.jotform.com/login/",
+      "observed_url": "https://www.jotform.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/jotform/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and forms",
+      "attempts": [
+        {
+          "id": "jotform",
+          "name": "Jotform",
+          "group": "work",
+          "requested_url": "https://www.jotform.com/login/",
+          "observed_url": "https://www.jotform.com/login/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 10,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/jotform/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "group": "work",
+      "requested_url": "https://github.com/login",
+      "observed_url": "https://github.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/github/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and repository file workflows",
+      "attempts": [
+        {
+          "id": "github",
+          "name": "GitHub",
+          "group": "work",
+          "requested_url": "https://github.com/login",
+          "observed_url": "https://github.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 13,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/github/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "group": "work",
+      "requested_url": "https://gitlab.com/users/sign_in",
+      "observed_url": "https://gitlab.com/users/sign_in",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/gitlab/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and issue attachments",
+      "attempts": [
+        {
+          "id": "gitlab",
+          "name": "GitLab",
+          "group": "work",
+          "requested_url": "https://gitlab.com/users/sign_in",
+          "observed_url": "https://gitlab.com/users/sign_in",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/gitlab/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "bitbucket",
+      "name": "Bitbucket",
+      "group": "work",
+      "requested_url": "https://bitbucket.org/",
+      "observed_url": "https://bitbucket.org/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 45,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/bitbucket/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and repository changes",
+      "attempts": [
+        {
+          "id": "bitbucket",
+          "name": "Bitbucket",
+          "group": "work",
+          "requested_url": "https://bitbucket.org/",
+          "observed_url": "https://bitbucket.org/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 45,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/bitbucket/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "group": "work",
+      "requested_url": "https://id.atlassian.com/login",
+      "observed_url": "https://id.atlassian.com/login",
+      "status": "scanned",
+      "http_status": 202,
+      "controls": 1,
+      "signals": [],
+      "report": "recheck/atlassian/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and issue workflows",
+      "attempts": [
+        {
+          "id": "atlassian",
+          "name": "Atlassian",
+          "group": "work",
+          "requested_url": "https://id.atlassian.com/login",
+          "observed_url": "https://id.atlassian.com/login",
+          "status": "empty_inventory",
+          "http_status": 202,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/atlassian/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "atlassian",
+          "name": "Atlassian",
+          "group": "work",
+          "requested_url": "https://id.atlassian.com/login",
+          "observed_url": "https://id.atlassian.com/login",
+          "status": "scanned",
+          "http_status": 202,
+          "controls": 1,
+          "signals": [],
+          "report": "recheck/atlassian/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "group": "work",
+      "requested_url": "https://linear.app/login",
+      "observed_url": "https://linear.app/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "recheck/linear/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and issue intake",
+      "attempts": [
+        {
+          "id": "linear",
+          "name": "Linear",
+          "group": "work",
+          "requested_url": "https://linear.app/login",
+          "observed_url": "https://linear.app/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/linear/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "linear",
+          "name": "Linear",
+          "group": "work",
+          "requested_url": "https://linear.app/login",
+          "observed_url": "https://linear.app/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 1,
+          "signals": [],
+          "report": "recheck/linear/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "group": "work",
+      "requested_url": "https://replit.com/login",
+      "observed_url": "https://replit.com/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 2,
+      "signals": [],
+      "report": "captures/replit/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and project import",
+      "attempts": [
+        {
+          "id": "replit",
+          "name": "Replit",
+          "group": "work",
+          "requested_url": "https://replit.com/login",
+          "observed_url": "https://replit.com/login",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 2,
+          "signals": [],
+          "report": "captures/replit/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "group": "commerce",
+      "requested_url": "https://accounts.shopify.com/",
+      "observed_url": "https://accounts.shopify.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 8,
+      "signals": [],
+      "report": "captures/shopify/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "merchant login and product media",
+      "attempts": [
+        {
+          "id": "shopify",
+          "name": "Shopify",
+          "group": "commerce",
+          "requested_url": "https://accounts.shopify.com/",
+          "observed_url": "https://accounts.shopify.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 8,
+          "signals": [],
+          "report": "captures/shopify/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "group": "commerce",
+      "requested_url": "https://www.etsy.com/sell",
+      "observed_url": "https://www.etsy.com/sell",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/etsy/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "seller entry and listing photos",
+      "attempts": [
+        {
+          "id": "etsy",
+          "name": "Etsy",
+          "group": "commerce",
+          "requested_url": "https://www.etsy.com/sell",
+          "observed_url": "https://www.etsy.com/sell",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/etsy/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "group": "commerce",
+      "requested_url": "https://www.ebay.com/sl/sell",
+      "observed_url": "https://www.ebay.com/splashui/challenge",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 2,
+      "signals": [],
+      "report": "captures/ebay/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "seller entry and item photos",
+      "attempts": [
+        {
+          "id": "ebay",
+          "name": "eBay",
+          "group": "commerce",
+          "requested_url": "https://www.ebay.com/sl/sell",
+          "observed_url": "https://www.ebay.com/splashui/challenge",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 2,
+          "signals": [],
+          "report": "captures/ebay/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "amazon-seller",
+      "name": "Amazon Seller Central",
+      "group": "commerce",
+      "requested_url": "https://sell.amazon.com/",
+      "observed_url": "https://sell.amazon.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 120,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/amazon-seller/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "seller entry and listing assets",
+      "attempts": [
+        {
+          "id": "amazon-seller",
+          "name": "Amazon Seller Central",
+          "group": "commerce",
+          "requested_url": "https://sell.amazon.com/",
+          "observed_url": "https://sell.amazon.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 120,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/amazon-seller/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "walmart-marketplace",
+      "name": "Walmart Marketplace",
+      "group": "commerce",
+      "requested_url": "https://marketplace.walmart.com/",
+      "observed_url": "https://marketplace.walmart.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 32,
+      "signals": [],
+      "report": "captures/walmart-marketplace/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "seller entry and listing management",
+      "attempts": [
+        {
+          "id": "walmart-marketplace",
+          "name": "Walmart Marketplace",
+          "group": "commerce",
+          "requested_url": "https://marketplace.walmart.com/",
+          "observed_url": "https://marketplace.walmart.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 32,
+          "signals": [],
+          "report": "captures/walmart-marketplace/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "group": "commerce",
+      "requested_url": "https://gumroad.com/login",
+      "observed_url": "https://gumroad.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/gumroad/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and digital product uploads",
+      "attempts": [
+        {
+          "id": "gumroad",
+          "name": "Gumroad",
+          "group": "commerce",
+          "requested_url": "https://gumroad.com/login",
+          "observed_url": "https://gumroad.com/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/gumroad/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "gumroad",
+          "name": "Gumroad",
+          "group": "commerce",
+          "requested_url": "https://gumroad.com/login",
+          "observed_url": "https://gumroad.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 14,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/gumroad/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "ko-fi",
+      "name": "Ko-fi",
+      "group": "commerce",
+      "requested_url": "https://ko-fi.com/",
+      "observed_url": "https://ko-fi.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/ko-fi/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and creator content",
+      "attempts": [
+        {
+          "id": "ko-fi",
+          "name": "Ko-fi",
+          "group": "commerce",
+          "requested_url": "https://ko-fi.com/",
+          "observed_url": "https://ko-fi.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/ko-fi/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "buy-me-a-coffee",
+      "name": "Buy Me a Coffee",
+      "group": "commerce",
+      "requested_url": "https://buymeacoffee.com/",
+      "observed_url": "https://buymeacoffee.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/buy-me-a-coffee/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and creator posts",
+      "attempts": [
+        {
+          "id": "buy-me-a-coffee",
+          "name": "Buy Me a Coffee",
+          "group": "commerce",
+          "requested_url": "https://buymeacoffee.com/",
+          "observed_url": "https://buymeacoffee.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 10,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/buy-me-a-coffee/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "kickstarter",
+      "name": "Kickstarter",
+      "group": "commerce",
+      "requested_url": "https://www.kickstarter.com/",
+      "observed_url": "https://www.kickstarter.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/kickstarter/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and campaign creation",
+      "attempts": [
+        {
+          "id": "kickstarter",
+          "name": "Kickstarter",
+          "group": "commerce",
+          "requested_url": "https://www.kickstarter.com/",
+          "observed_url": "https://www.kickstarter.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/kickstarter/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "indiegogo",
+      "name": "Indiegogo",
+      "group": "commerce",
+      "requested_url": "https://www.indiegogo.com/",
+      "observed_url": "https://www.indiegogo.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/indiegogo/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and campaign creation",
+      "attempts": [
+        {
+          "id": "indiegogo",
+          "name": "Indiegogo",
+          "group": "commerce",
+          "requested_url": "https://www.indiegogo.com/",
+          "observed_url": "https://www.indiegogo.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/indiegogo/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "gofundme",
+      "name": "GoFundMe",
+      "group": "commerce",
+      "requested_url": "https://www.gofundme.com/",
+      "observed_url": "https://www.gofundme.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 56,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/gofundme/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and campaign images",
+      "attempts": [
+        {
+          "id": "gofundme",
+          "name": "GoFundMe",
+          "group": "commerce",
+          "requested_url": "https://www.gofundme.com/",
+          "observed_url": "https://www.gofundme.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 56,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/gofundme/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "group": "commerce",
+      "requested_url": "https://squareup.com/",
+      "observed_url": "https://squareup.com/us/en",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 108,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "captures/square/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "merchant entry and catalog",
+      "attempts": [
+        {
+          "id": "square",
+          "name": "Square",
+          "group": "commerce",
+          "requested_url": "https://squareup.com/",
+          "observed_url": "https://squareup.com/us/en",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 108,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "captures/square/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "group": "commerce",
+      "requested_url": "https://dashboard.stripe.com/login",
+      "observed_url": "https://dashboard.stripe.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [],
+      "report": "recheck/stripe/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "merchant login and invoices",
+      "attempts": [
+        {
+          "id": "stripe",
+          "name": "Stripe",
+          "group": "commerce",
+          "requested_url": "https://dashboard.stripe.com/login",
+          "observed_url": "https://dashboard.stripe.com/login",
+          "status": "empty_inventory",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/stripe/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "stripe",
+          "name": "Stripe",
+          "group": "commerce",
+          "requested_url": "https://dashboard.stripe.com/login",
+          "observed_url": "https://dashboard.stripe.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 10,
+          "signals": [],
+          "report": "recheck/stripe/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "group": "commerce",
+      "requested_url": "https://www.paypal.com/signin",
+      "observed_url": "https://www.paypal.com/signin",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 1,
+      "signals": [],
+      "report": "captures/paypal/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and business workflows",
+      "attempts": [
+        {
+          "id": "paypal",
+          "name": "PayPal",
+          "group": "commerce",
+          "requested_url": "https://www.paypal.com/signin",
+          "observed_url": "https://www.paypal.com/signin",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 1,
+          "signals": [],
+          "report": "captures/paypal/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "wise",
+      "name": "Wise",
+      "group": "commerce",
+      "requested_url": "https://wise.com/login/",
+      "observed_url": "https://wise.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 3,
+      "signals": [],
+      "report": "captures/wise/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and document forms",
+      "attempts": [
+        {
+          "id": "wise",
+          "name": "Wise",
+          "group": "commerce",
+          "requested_url": "https://wise.com/login/",
+          "observed_url": "https://wise.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 3,
+          "signals": [],
+          "report": "captures/wise/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "bigcommerce",
+      "name": "BigCommerce",
+      "group": "commerce",
+      "requested_url": "https://www.bigcommerce.com/",
+      "observed_url": "https://www.bigcommerce.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 15,
+      "signals": [],
+      "report": "recheck/bigcommerce/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "merchant login and product editing",
+      "attempts": [
+        {
+          "id": "bigcommerce",
+          "name": "BigCommerce",
+          "group": "commerce",
+          "requested_url": "https://www.bigcommerce.com/",
+          "observed_url": "https://www.bigcommerce.com/",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/bigcommerce/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "bigcommerce",
+          "name": "BigCommerce",
+          "group": "commerce",
+          "requested_url": "https://www.bigcommerce.com/",
+          "observed_url": "https://www.bigcommerce.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 15,
+          "signals": [],
+          "report": "recheck/bigcommerce/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce",
+      "group": "commerce",
+      "requested_url": "https://woocommerce.com/",
+      "observed_url": "https://woocommerce.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 92,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/woocommerce/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "account entry and catalog editing",
+      "attempts": [
+        {
+          "id": "woocommerce",
+          "name": "WooCommerce",
+          "group": "commerce",
+          "requested_url": "https://woocommerce.com/",
+          "observed_url": "https://woocommerce.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 92,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/woocommerce/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "printful",
+      "name": "Printful",
+      "group": "commerce",
+      "requested_url": "https://www.printful.com/",
+      "observed_url": "https://www.printful.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 50,
+      "signals": [],
+      "report": "captures/printful/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and artwork upload",
+      "attempts": [
+        {
+          "id": "printful",
+          "name": "Printful",
+          "group": "commerce",
+          "requested_url": "https://www.printful.com/",
+          "observed_url": "https://www.printful.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 50,
+          "signals": [],
+          "report": "captures/printful/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "redbubble",
+      "name": "Redbubble",
+      "group": "commerce",
+      "requested_url": "https://www.redbubble.com/",
+      "observed_url": "https://www.redbubble.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/redbubble/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and artwork listing",
+      "attempts": [
+        {
+          "id": "redbubble",
+          "name": "Redbubble",
+          "group": "commerce",
+          "requested_url": "https://www.redbubble.com/",
+          "observed_url": "https://www.redbubble.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/redbubble/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "poshmark",
+      "name": "Poshmark",
+      "group": "commerce",
+      "requested_url": "https://poshmark.com/login",
+      "observed_url": "https://poshmark.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "recheck/poshmark/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and listing photos",
+      "attempts": [
+        {
+          "id": "poshmark",
+          "name": "Poshmark",
+          "group": "commerce",
+          "requested_url": "https://poshmark.com/login",
+          "observed_url": "https://poshmark.com/login",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/poshmark/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "poshmark",
+          "name": "Poshmark",
+          "group": "commerce",
+          "requested_url": "https://poshmark.com/login",
+          "observed_url": "https://poshmark.com/login",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 13,
+          "signals": [
+            "account_entry",
+            "credential_field"
+          ],
+          "report": "recheck/poshmark/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "depop",
+      "name": "Depop",
+      "group": "commerce",
+      "requested_url": "https://www.depop.com/",
+      "observed_url": "https://www.depop.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 3,
+      "signals": [],
+      "report": "captures/depop/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and listing photos",
+      "attempts": [
+        {
+          "id": "depop",
+          "name": "Depop",
+          "group": "commerce",
+          "requested_url": "https://www.depop.com/",
+          "observed_url": "https://www.depop.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 3,
+          "signals": [],
+          "report": "captures/depop/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "vinted",
+      "name": "Vinted",
+      "group": "commerce",
+      "requested_url": "https://www.vinted.com/",
+      "observed_url": "https://www.vinted.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 152,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "captures/vinted/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and item photos",
+      "attempts": [
+        {
+          "id": "vinted",
+          "name": "Vinted",
+          "group": "commerce",
+          "requested_url": "https://www.vinted.com/",
+          "observed_url": "https://www.vinted.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 152,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "captures/vinted/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "mercari",
+      "name": "Mercari",
+      "group": "commerce",
+      "requested_url": "https://www.mercari.com/",
+      "observed_url": "https://www.mercari.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/mercari/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and item photos",
+      "attempts": [
+        {
+          "id": "mercari",
+          "name": "Mercari",
+          "group": "commerce",
+          "requested_url": "https://www.mercari.com/",
+          "observed_url": "https://www.mercari.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/mercari/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "group": "commerce",
+      "requested_url": "https://www.airbnb.com/host/homes",
+      "observed_url": "https://www.airbnb.co.in/host/homes",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 47,
+      "signals": [],
+      "report": "recheck/airbnb/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "host entry and listing photos",
+      "attempts": [
+        {
+          "id": "airbnb",
+          "name": "Airbnb",
+          "group": "commerce",
+          "requested_url": "https://www.airbnb.com/host/homes",
+          "observed_url": "https://www.airbnb.com/host/homes",
+          "status": "scan_error",
+          "http_status": 200,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/airbnb/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "airbnb",
+          "name": "Airbnb",
+          "group": "commerce",
+          "requested_url": "https://www.airbnb.com/host/homes",
+          "observed_url": "https://www.airbnb.co.in/host/homes",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 47,
+          "signals": [],
+          "report": "recheck/airbnb/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "booking-partner",
+      "name": "Booking.com Partner Hub",
+      "group": "commerce",
+      "requested_url": "https://partner.booking.com/",
+      "observed_url": "https://partner.booking.com/",
+      "status": "scanned",
+      "http_status": 202,
+      "controls": 3,
+      "signals": [],
+      "report": "recheck/booking-partner/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "partner entry and property details",
+      "attempts": [
+        {
+          "id": "booking-partner",
+          "name": "Booking.com Partner Hub",
+          "group": "commerce",
+          "requested_url": "https://partner.booking.com/",
+          "observed_url": "https://partner.booking.com/",
+          "status": "scan_error",
+          "http_status": 202,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/booking-partner/report.json",
+          "python_uia": "0.1.0a2"
+        },
+        {
+          "id": "booking-partner",
+          "name": "Booking.com Partner Hub",
+          "group": "commerce",
+          "requested_url": "https://partner.booking.com/",
+          "observed_url": "https://partner.booking.com/",
+          "status": "scanned",
+          "http_status": 202,
+          "controls": 3,
+          "signals": [],
+          "report": "recheck/booking-partner/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "zillow",
+      "name": "Zillow",
+      "group": "commerce",
+      "requested_url": "https://www.zillow.com/rental-manager/",
+      "observed_url": "https://www.zillow.com/rental-manager/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/zillow/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "listing entry and photos",
+      "attempts": [
+        {
+          "id": "zillow",
+          "name": "Zillow",
+          "group": "commerce",
+          "requested_url": "https://www.zillow.com/rental-manager/",
+          "observed_url": "https://www.zillow.com/rental-manager/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/zillow/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "upwork",
+      "name": "Upwork",
+      "group": "commerce",
+      "requested_url": "https://www.upwork.com/ab/account-security/login",
+      "observed_url": "https://www.upwork.com/ab/account-security/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 2,
+      "signals": [],
+      "report": "captures/upwork/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and portfolio files",
+      "attempts": [
+        {
+          "id": "upwork",
+          "name": "Upwork",
+          "group": "commerce",
+          "requested_url": "https://www.upwork.com/ab/account-security/login",
+          "observed_url": "https://www.upwork.com/ab/account-security/login",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 2,
+          "signals": [],
+          "report": "captures/upwork/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "fiverr",
+      "name": "Fiverr",
+      "group": "commerce",
+      "requested_url": "https://www.fiverr.com/",
+      "observed_url": "https://www.fiverr.com/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "captures/fiverr/report.json",
+      "python_uia": "0.1.0a2",
+      "candidate_workflow": "login and listing creation",
+      "attempts": [
+        {
+          "id": "fiverr",
+          "name": "Fiverr",
+          "group": "commerce",
+          "requested_url": "https://www.fiverr.com/",
+          "observed_url": "https://www.fiverr.com/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "captures/fiverr/report.json",
+          "python_uia": "0.1.0a2"
+        }
+      ]
+    },
+    {
+      "id": "vsco",
+      "name": "VSCO",
+      "group": "social",
+      "requested_url": "https://www.vsco.co/",
+      "observed_url": "https://www.vsco.co/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 158,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "additional/vsco/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and photography posts",
+      "attempts": [
+        {
+          "id": "vsco",
+          "name": "VSCO",
+          "group": "social",
+          "requested_url": "https://www.vsco.co/",
+          "observed_url": "https://www.vsco.co/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 158,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "additional/vsco/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "pixelfed",
+      "name": "Pixelfed",
+      "group": "social",
+      "requested_url": "https://pixelfed.social/",
+      "observed_url": "https://pixelfed.social/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 21,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "additional/pixelfed/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and photo sharing",
+      "attempts": [
+        {
+          "id": "pixelfed",
+          "name": "Pixelfed",
+          "group": "social",
+          "requested_url": "https://pixelfed.social/",
+          "observed_url": "https://pixelfed.social/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 21,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "additional/pixelfed/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "pixiv",
+      "name": "pixiv",
+      "group": "social",
+      "requested_url": "https://www.pixiv.net/en/",
+      "observed_url": "https://www.pixiv.net/en/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "additional/pixiv/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and artwork uploads",
+      "attempts": [
+        {
+          "id": "pixiv",
+          "name": "pixiv",
+          "group": "social",
+          "requested_url": "https://www.pixiv.net/en/",
+          "observed_url": "https://www.pixiv.net/en/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "additional/pixiv/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "webtoon",
+      "name": "WEBTOON",
+      "group": "media",
+      "requested_url": "https://www.webtoons.com/en/",
+      "observed_url": "https://www.webtoons.com/en/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 88,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "additional/webtoon/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and comics publishing",
+      "attempts": [
+        {
+          "id": "webtoon",
+          "name": "WEBTOON",
+          "group": "media",
+          "requested_url": "https://www.webtoons.com/en/",
+          "observed_url": "https://www.webtoons.com/en/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 88,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "additional/webtoon/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "itch-io",
+      "name": "itch.io",
+      "group": "media",
+      "requested_url": "https://itch.io/login",
+      "observed_url": "https://itch.io/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "additional/itch-io/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "sign in and creator project uploads",
+      "attempts": [
+        {
+          "id": "itch-io",
+          "name": "itch.io",
+          "group": "media",
+          "requested_url": "https://itch.io/login",
+          "observed_url": "https://itch.io/login",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "additional/itch-io/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "fourthwall",
+      "name": "Fourthwall",
+      "group": "commerce",
+      "requested_url": "https://fourthwall.com/",
+      "observed_url": "https://fourthwall.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 120,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "additional/fourthwall/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login, product assets and creator storefront",
+      "attempts": [
+        {
+          "id": "fourthwall",
+          "name": "Fourthwall",
+          "group": "commerce",
+          "requested_url": "https://fourthwall.com/",
+          "observed_url": "https://fourthwall.com/",
+          "status": "scanned",
+          "http_status": 200,
+          "controls": 120,
+          "signals": [
+            "account_entry"
+          ],
+          "report": "additional/fourthwall/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "beacons",
+      "name": "Beacons",
+      "group": "publishing",
+      "requested_url": "https://beacons.ai/",
+      "observed_url": "https://beacons.ai/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 2,
+      "signals": [],
+      "report": "additional/beacons/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and creator media or storefront links",
+      "attempts": [
+        {
+          "id": "beacons",
+          "name": "Beacons",
+          "group": "publishing",
+          "requested_url": "https://beacons.ai/",
+          "observed_url": "https://beacons.ai/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 2,
+          "signals": [],
+          "report": "additional/beacons/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "group": "media",
+      "requested_url": "https://glass.photo/",
+      "observed_url": "https://glass.photo/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "additional/glass/report.json",
+      "python_uia": "0.1.0a3",
+      "candidate_workflow": "login and photography posts",
+      "attempts": [
+        {
+          "id": "glass",
+          "name": "Glass",
+          "group": "media",
+          "requested_url": "https://glass.photo/",
+          "observed_url": "https://glass.photo/",
+          "status": "http_error",
+          "http_status": 403,
+          "controls": 0,
+          "signals": [],
+          "report": "additional/glass/report.json",
+          "python_uia": "0.1.0a3"
+        }
+      ]
+    }
+  ]
+}

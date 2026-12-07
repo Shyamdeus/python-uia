@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:25+00:00",
+  "requested_url": "https://www.indiegogo.com/",
+  "candidate_workflow": "login and campaign creation",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.indiegogo.com/",
+  "inventory": {
+    "url": "https://www.indiegogo.com/",
+    "inventory": "before.jsonl",
+    "page_id": "f318221f43a54451b2ae9c1d3c5f10b7",
+    "session_id": "ee5348e3df354e9eba51748b1cd1668b",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

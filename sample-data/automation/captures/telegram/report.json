@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:44+00:00",
+  "requested_url": "https://web.telegram.org/",
+  "candidate_workflow": "QR login and media messages",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://web.telegram.org/",
+  "inventory": {
+    "url": "https://web.telegram.org/",
+    "inventory": "before.jsonl",
+    "page_id": "11d07c1f08064ede9047533acb3ec432",
+    "session_id": "dafafa7f47b440f2a6a1b905954f6d5c",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

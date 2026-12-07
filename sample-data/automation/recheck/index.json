@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-07T09:20:45+00:00",
+  "finished_at_utc": "2026-12-07T09:21:44+00:00",
+  "python_uia": "0.1.0a3",
+  "playwright": "1.65.3",
+  "chromium": "159.0.8154.6",
+  "mode": "headless, one fresh anonymous context per entry page",
+  "settle_ms": 1600,
+  "summary": {
+    "scanned": 27,
+    "empty_inventory": 5,
+    "scan_error": 3
+  },
+  "sites": [
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "group": "social",
+      "requested_url": "https://www.instagram.com/accounts/login/",
+      "observed_url": "https://www.instagram.com/accounts/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 21,
+      "signals": [
+        "account_entry",
+        "credential_field",
+        "upload"
+      ],
+      "report": "instagram/report.json"
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "group": "social",
+      "requested_url": "https://www.reddit.com/login/",
+      "observed_url": "https://www.reddit.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "reddit/report.json"
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "group": "social",
+      "requested_url": "https://www.pinterest.com/login/",
+      "observed_url": "https://www.pinterest.com/login/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "pinterest/report.json"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Web",
+      "group": "social",
+      "requested_url": "https://web.telegram.org/",
+      "observed_url": "https://web.telegram.org/k/",
+      "status": "empty_inventory",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "telegram/report.json"
+    },
+    {
+      "id": "goodreads",
+      "name": "Goodreads",
+      "group": "social",
+      "requested_url": "https://www.goodreads.com/",
+      "observed_url": "https://www.goodreads.com/",
+      "status": "empty_inventory",
+      "http_status": 202,
+      "controls": 0,
+      "signals": [],
+      "report": "goodreads/report.json"
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "group": "media",
+      "requested_url": "https://vimeo.com/log_in",
+      "observed_url": "https://vimeo.com/log_in",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 11,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "vimeo/report.json"
+    },
+    {
+      "id": "500px",
+      "name": "500px",
+      "group": "media",
+      "requested_url": "https://500px.com/",
+      "observed_url": "https://500px.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 23,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "500px/report.json"
+    },
+    {
+      "id": "audiomack",
+      "name": "Audiomack",
+      "group": "media",
+      "requested_url": "https://audiomack.com/",
+      "observed_url": "https://audiomack.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 128,
+      "signals": [
+        "account_entry",
+        "upload"
+      ],
+      "report": "audiomack/report.json"
+    },
+    {
+      "id": "spotify-creators",
+      "name": "Spotify for Creators",
+      "group": "media",
+      "requested_url": "https://creators.spotify.com/",
+      "observed_url": "https://creators.spotify.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 44,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "spotify-creators/report.json"
+    },
+    {
+      "id": "buzzsprout",
+      "name": "Buzzsprout",
+      "group": "media",
+      "requested_url": "https://www.buzzsprout.com/",
+      "observed_url": "https://www.buzzsprout.com/",
+      "status": "scan_error",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "buzzsprout/report.json"
+    },
+    {
+      "id": "veed",
+      "name": "VEED",
+      "group": "media",
+      "requested_url": "https://www.veed.io/",
+      "observed_url": "https://www.veed.io/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 131,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "veed/report.json"
+    },
+    {
+      "id": "loom",
+      "name": "Loom",
+      "group": "media",
+      "requested_url": "https://www.loom.com/login",
+      "observed_url": "https://www.loom.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 20,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "loom/report.json"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "group": "publishing",
+      "requested_url": "https://ghost.org/",
+      "observed_url": "https://ghost.org/",
+      "status": "scan_error",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "ghost/report.json"
+    },
+    {
+      "id": "kit",
+      "name": "Kit",
+      "group": "publishing",
+      "requested_url": "https://app.kit.com/users/login",
+      "observed_url": "https://app.kit.com/users/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "kit/report.json"
+    },
+    {
+      "id": "buffer",
+      "name": "Buffer",
+      "group": "publishing",
+      "requested_url": "https://login.buffer.com/login",
+      "observed_url": "https://auth.buffer.com/login/CymKCCSGMqM8k5BhuvRsH7-qXWgz6pWhvSvViYGZuVF",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "buffer/report.json"
+    },
+    {
+      "id": "hootsuite",
+      "name": "Hootsuite",
+      "group": "publishing",
+      "requested_url": "https://www.hootsuite.com/",
+      "observed_url": "https://www.hootsuite.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 102,
+      "signals": [
+        "account_entry",
+        "compose_or_publish"
+      ],
+      "report": "hootsuite/report.json"
+    },
+    {
+      "id": "publer",
+      "name": "Publer",
+      "group": "publishing",
+      "requested_url": "https://publer.com/",
+      "observed_url": "https://publer.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 155,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "publer/report.json"
+    },
+    {
+      "id": "squarespace",
+      "name": "Squarespace",
+      "group": "publishing",
+      "requested_url": "https://account.squarespace.com/",
+      "observed_url": "https://login.squarespace.com/api/1/login/oauth/provider/authorize",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 11,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "squarespace/report.json"
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "group": "work",
+      "requested_url": "https://www.dropbox.com/login",
+      "observed_url": "https://www.dropbox.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 70,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "dropbox/report.json"
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "group": "work",
+      "requested_url": "https://account.box.com/login",
+      "observed_url": "https://account.box.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "box/report.json"
+    },
+    {
+      "id": "icloud",
+      "name": "iCloud",
+      "group": "work",
+      "requested_url": "https://www.icloud.com/",
+      "observed_url": "https://www.icloud.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 7,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "icloud/report.json"
+    },
+    {
+      "id": "outlook",
+      "name": "Outlook",
+      "group": "work",
+      "requested_url": "https://outlook.live.com/",
+      "observed_url": "https://outlook.live.com/mail/",
+      "status": "scan_error",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "outlook/report.json"
+    },
+    {
+      "id": "teams",
+      "name": "Microsoft Teams",
+      "group": "work",
+      "requested_url": "https://teams.microsoft.com/",
+      "observed_url": "https://teams.microsoft.com/v2/",
+      "status": "empty_inventory",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "teams/report.json"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "group": "work",
+      "requested_url": "https://www.notion.com/login",
+      "observed_url": "https://app.notion.com/login",
+      "status": "empty_inventory",
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "notion/report.json"
+    },
+    {
+      "id": "trello",
+      "name": "Trello",
+      "group": "work",
+      "requested_url": "https://trello.com/login",
+      "observed_url": "https://id.atlassian.com/login",
+      "status": "empty_inventory",
+      "http_status": 202,
+      "controls": 0,
+      "signals": [],
+      "report": "trello/report.json"
+    },
+    {
+      "id": "clickup",
+      "name": "ClickUp",
+      "group": "work",
+      "requested_url": "https://app.clickup.com/login",
+      "observed_url": "https://app.clickup.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "clickup/report.json"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "group": "work",
+      "requested_url": "https://www.figma.com/login",
+      "observed_url": "https://www.figma.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "figma/report.json"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "group": "work",
+      "requested_url": "https://id.atlassian.com/login",
+      "observed_url": "https://id.atlassian.com/login",
+      "status": "scanned",
+      "http_status": 202,
+      "controls": 1,
+      "signals": [],
+      "report": "atlassian/report.json"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "group": "work",
+      "requested_url": "https://linear.app/login",
+      "observed_url": "https://linear.app/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "linear/report.json"
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "group": "commerce",
+      "requested_url": "https://gumroad.com/login",
+      "observed_url": "https://gumroad.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "gumroad/report.json"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "group": "commerce",
+      "requested_url": "https://dashboard.stripe.com/login",
+      "observed_url": "https://dashboard.stripe.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 10,
+      "signals": [],
+      "report": "stripe/report.json"
+    },
+    {
+      "id": "bigcommerce",
+      "name": "BigCommerce",
+      "group": "commerce",
+      "requested_url": "https://www.bigcommerce.com/",
+      "observed_url": "https://www.bigcommerce.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 15,
+      "signals": [],
+      "report": "bigcommerce/report.json"
+    },
+    {
+      "id": "poshmark",
+      "name": "Poshmark",
+      "group": "commerce",
+      "requested_url": "https://poshmark.com/login",
+      "observed_url": "https://poshmark.com/login",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "poshmark/report.json"
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "group": "commerce",
+      "requested_url": "https://www.airbnb.com/host/homes",
+      "observed_url": "https://www.airbnb.co.in/host/homes",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 47,
+      "signals": [],
+      "report": "airbnb/report.json"
+    },
+    {
+      "id": "booking-partner",
+      "name": "Booking.com Partner Hub",
+      "group": "commerce",
+      "requested_url": "https://partner.booking.com/",
+      "observed_url": "https://partner.booking.com/",
+      "status": "scanned",
+      "http_status": 202,
+      "controls": 3,
+      "signals": [],
+      "report": "booking-partner/report.json"
+    }
+  ]
+}

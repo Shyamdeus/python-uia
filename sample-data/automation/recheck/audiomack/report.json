@@ -1,0 +1,58 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:51+00:00",
+  "requested_url": "https://audiomack.com/",
+  "candidate_workflow": "login and music upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 128,
+  "observed_url": "https://audiomack.com/",
+  "inventory": {
+    "url": "https://audiomack.com/",
+    "inventory": "before.jsonl",
+    "page_id": "8a1e7de6a0aa412b90982f71847e7aad",
+    "session_id": "0e028a361eea441da57698b430197692",
+    "revision": 1,
+    "controls": 128,
+    "in_viewport": 33,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 23,
+      "generic": 23,
+      "link": 81,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "19d70a0a86364f1bbd2004de564b2923",
+        "role": "generic",
+        "name": "Get Plus +Sign Up|Sign InUploadBROWSEDiscoverChartsBrowseFeedMy LibraryORIGINALSAudiomack WorldAudiomack StudiosArtist GuideUnlock all music for unlimited streamingPlus more special features like HiFi playback, unrestricted offline download"
+      },
+      {
+        "uia_id": "e45fd4161b3a448998a39f8c3b69744a",
+        "role": "button",
+        "name": "Sign In"
+      }
+    ],
+    "upload": [
+      {
+        "uia_id": "19d70a0a86364f1bbd2004de564b2923",
+        "role": "generic",
+        "name": "Get Plus +Sign Up|Sign InUploadBROWSEDiscoverChartsBrowseFeedMy LibraryORIGINALSAudiomack WorldAudiomack StudiosArtist GuideUnlock all music for unlimited streamingPlus more special features like HiFi playback, unrestricted offline download"
+      },
+      {
+        "uia_id": "f77be98942194822b4bdeb075c05cd2d",
+        "role": "link",
+        "name": "Upload"
+      },
+      {
+        "uia_id": "3d7471e7c9654a3687ea18eefa70384d",
+        "role": "link",
+        "name": "Upload your music for FREE"
+      }
+    ]
+  }
+}

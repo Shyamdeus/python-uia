@@ -1,0 +1,92 @@
+{
+  "captured_at_utc": "2026-12-07T09:22:06+00:00",
+  "python_uia": "0.1.0a3",
+  "browser": "159.0.8154.6",
+  "mode": "loopback demo with a synthetic account and generated PNG",
+  "verified_actions": 13,
+  "steps": {
+    "fill_login_email": {
+      "status": "verified",
+      "evidence": [
+        "field_value"
+      ]
+    },
+    "fill_login_password": {
+      "status": "verified",
+      "evidence": [
+        "field_value"
+      ]
+    },
+    "login": {
+      "status": "verified",
+      "evidence": [
+        "visible_text",
+        "url"
+      ]
+    },
+    "open_post_composer": {
+      "status": "verified",
+      "evidence": [
+        "visible_text"
+      ]
+    },
+    "fill_post_caption": {
+      "status": "verified",
+      "evidence": [
+        "field_value"
+      ]
+    },
+    "attach_post_media": {
+      "status": "verified",
+      "evidence": [
+        "selected_files",
+        "visible_text"
+      ]
+    },
+    "save_post_draft": {
+      "status": "verified",
+      "evidence": [
+        "visible_text"
+      ],
+      "server_received_image_bytes": 75
+    },
+    "return_after_post": {
+      "status": "verified",
+      "evidence": [
+        "visible_text"
+      ]
+    },
+    "open_story_composer": {
+      "status": "verified",
+      "evidence": [
+        "visible_text"
+      ]
+    },
+    "fill_story_caption": {
+      "status": "verified",
+      "evidence": [
+        "field_value"
+      ]
+    },
+    "attach_story_media": {
+      "status": "verified",
+      "evidence": [
+        "selected_files",
+        "visible_text"
+      ]
+    },
+    "save_story_draft": {
+      "status": "verified",
+      "evidence": [
+        "visible_text"
+      ],
+      "server_received_image_bytes": 75
+    },
+    "return_after_story": {
+      "status": "verified",
+      "evidence": [
+        "visible_text"
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:01+00:00",
+  "requested_url": "https://www.flickr.com/",
+  "candidate_workflow": "login and photo upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 49,
+  "observed_url": "https://www.flickr.com/",
+  "inventory": {
+    "url": "https://www.flickr.com/",
+    "inventory": "before.jsonl",
+    "page_id": "126d3655aedb41c086219b0c18aaabcf",
+    "session_id": "52891a1713d643e9b5a81e356275ccd6",
+    "revision": 1,
+    "controls": 49,
+    "in_viewport": 17,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 4,
+      "combobox": 1,
+      "link": 41,
+      "textbox": 3
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "988f0876f763479099ee9035e100be97",
+        "role": "textbox",
+        "name": "Enter your email address"
+      },
+      {
+        "uia_id": "f8fb327eb642440fbd78642be6f81e54",
+        "role": "textbox",
+        "name": "Enter your email address"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "a6d9a98aeb1b4cedb37e02d8dccd291d",
+        "role": "link",
+        "name": "Login"
+      }
+    ]
+  }
+}

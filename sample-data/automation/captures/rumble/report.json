@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:59+00:00",
+  "requested_url": "https://rumble.com/login.php",
+  "candidate_workflow": "login and video upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://auth.rumble.com/",
+  "inventory": {
+    "url": "https://auth.rumble.com/",
+    "inventory": "before.jsonl",
+    "page_id": "a0538b038c074d7bb47b1295825a0d1c",
+    "session_id": "ba9569d50cd943faafe8171b7cfd0779",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

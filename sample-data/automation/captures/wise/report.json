@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:27+00:00",
+  "requested_url": "https://wise.com/login/",
+  "candidate_workflow": "login and document forms",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 3,
+  "observed_url": "https://wise.com/login",
+  "inventory": {
+    "url": "https://wise.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "20bf6d3f38f54d68bb4097a980d5ca5a",
+    "session_id": "19002a5513824061b81eb34317fd9744",
+    "revision": 1,
+    "controls": 3,
+    "in_viewport": 2,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "generic": 1,
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

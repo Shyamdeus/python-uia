@@ -1,0 +1,33 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:48+00:00",
+  "requested_url": "https://carrd.co/",
+  "candidate_workflow": "login and page editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 21,
+  "observed_url": "https://carrd.com/",
+  "inventory": {
+    "url": "https://carrd.com/",
+    "inventory": "before.jsonl",
+    "page_id": "be0d2ad7ed7d4f678bc1d36290d17628",
+    "session_id": "e24bae6a27e94c128571d6d68c8a60f4",
+    "revision": 1,
+    "controls": 21,
+    "in_viewport": 4,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 21
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "3597463760634c62a6cb19bf32d01007",
+        "role": "link",
+        "name": "Log In"
+      }
+    ]
+  }
+}

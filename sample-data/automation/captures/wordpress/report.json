@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:28+00:00",
+  "requested_url": "https://wordpress.com/log-in",
+  "candidate_workflow": "login, media library and posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://wordpress.com/log-in",
+  "inventory": {
+    "url": "https://wordpress.com/log-in",
+    "inventory": "before.jsonl",
+    "page_id": "80700dffe5e5473c82ff210bdf4ac970",
+    "session_id": "aa38fe0095504d9ea84b8d35a7a4a7fc",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

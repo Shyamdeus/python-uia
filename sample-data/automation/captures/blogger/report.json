@@ -1,0 +1,47 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:28+00:00",
+  "requested_url": "https://www.blogger.com/",
+  "candidate_workflow": "login and blog posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 22,
+  "observed_url": "https://www.blogger.com/about/",
+  "inventory": {
+    "url": "https://www.blogger.com/about/",
+    "inventory": "before.jsonl",
+    "page_id": "fe2cfe16ceb74cdcb6f0edc2ed712257",
+    "session_id": "be80758699204daea1873678cbbca884",
+    "revision": 1,
+    "controls": 22,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "combobox": 1,
+      "generic": 7,
+      "link": 14
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "70c870f4894442e7a8c4c22563323b4c",
+        "role": "link",
+        "name": "Sign in"
+      }
+    ],
+    "compose_or_publish": [
+      {
+        "uia_id": "4a0e93ccf3a048409e8e1b577d11776a",
+        "role": "generic",
+        "name": "Publish your passions, your way Create a unique and beautiful blog easily. Create your blog"
+      },
+      {
+        "uia_id": "72d3edef09aa4659bc28c4afa4a28aff",
+        "role": "generic",
+        "name": "Join millions of others Whether sharing your expertise, breaking news, or whatever’s on your mind, you’re in good company on Blogger. Sign up to discover why millions of people have published their passions here. Create your blog"
+      }
+    ]
+  }
+}

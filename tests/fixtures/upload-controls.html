@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Upload controls</title>
+<label>Attach documents <input type="file" multiple></label>
+<button type="button" id="add-photo">Add photo</button>
+<input type="file" id="private-field" hidden>
+<p role="status"></p>
+<script>
+    const picker = document.getElementById("private-field");
+    document.getElementById("add-photo").onclick = () => picker.click();
+    document.addEventListener("change", (event) => {
+        document.querySelector('[role="status"]').textContent =
+            "Files attached: " + Array.from(event.target.files, (file) => file.name).join(", ");
+    });
+</script>

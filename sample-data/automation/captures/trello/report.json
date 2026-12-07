@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:05+00:00",
+  "requested_url": "https://trello.com/login",
+  "candidate_workflow": "login and cards with attachments",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 202,
+  "controls": 0,
+  "observed_url": "https://id.atlassian.com/login",
+  "inventory": {
+    "url": "https://id.atlassian.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "5eeeebcf7fce41ccabddd4531e26d714",
+    "session_id": "7e02996f4f864e0d87ba2bad4868ee9e",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

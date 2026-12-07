@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:28+00:00",
+  "requested_url": "https://app.clickup.com/login",
+  "candidate_workflow": "login and task updates",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 10,
+  "observed_url": "https://app.clickup.com/login",
+  "inventory": {
+    "url": "https://app.clickup.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "d2058cc2683b479da60387f4a8b5de01",
+    "session_id": "c31ce19d00444bd5a49640131372237a",
+    "revision": 1,
+    "controls": 10,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 3,
+      "generic": 1,
+      "link": 4,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "82b47944e873435e977ece9c8d31b24f",
+        "role": "textbox",
+        "name": "Work email"
+      },
+      {
+        "uia_id": "8e3e205ebbbd406f87afce33fcbb7729",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "e45c3c3687ed4e2cb03320fe5d654de2",
+        "role": "generic",
+        "name": "Sign in with Google Button"
+      }
+    ]
+  }
+}

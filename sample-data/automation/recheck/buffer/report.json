@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:08+00:00",
+  "requested_url": "https://login.buffer.com/login",
+  "candidate_workflow": "login and social scheduling",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 10,
+  "observed_url": "https://auth.buffer.com/login/CymKCCSGMqM8k5BhuvRsH7-qXWgz6pWhvSvViYGZuVF",
+  "inventory": {
+    "url": "https://auth.buffer.com/login/CymKCCSGMqM8k5BhuvRsH7-qXWgz6pWhvSvViYGZuVF",
+    "inventory": "before.jsonl",
+    "page_id": "f2332948885b43dd89468197c132a719",
+    "session_id": "02113e399d0f4b0eb7949426378aa147",
+    "revision": 1,
+    "controls": 10,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 1,
+      "link": 5,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "82fa10fe0d3d4378b7593ebddb6220fe",
+        "role": "textbox",
+        "name": "Email"
+      },
+      {
+        "uia_id": "da3c39cbbfed4218b0296998e3e5e64f",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "e0b32631030e42c08ecc810ea41bba73",
+        "role": "generic",
+        "name": "Log in to BufferNew to Buffer? Create an accountEmailPasswordShow passwordForgot Password?ContinueTerms of ServicePrivacy PolicySecurityNewIntroducing InsightsImpressions33,500Followers120kYour weekly takeawayRepost your popular post to inc"
+      }
+    ]
+  }
+}

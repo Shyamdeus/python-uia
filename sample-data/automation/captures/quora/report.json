@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:49+00:00",
+  "requested_url": "https://www.quora.com/",
+  "candidate_workflow": "login and writing",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.quora.com/",
+  "inventory": {
+    "url": "https://www.quora.com/",
+    "inventory": "before.jsonl",
+    "page_id": "bfd1e4c50fd143e78eab1bf974a19989",
+    "session_id": "776851827ba24e4a902d4710ff48191a",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

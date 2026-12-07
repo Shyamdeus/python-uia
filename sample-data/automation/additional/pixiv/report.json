@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:23:10+00:00",
+  "requested_url": "https://www.pixiv.net/en/",
+  "candidate_workflow": "login and artwork uploads",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.pixiv.net/en/",
+  "inventory": {
+    "url": "https://www.pixiv.net/en/",
+    "inventory": "before.jsonl",
+    "page_id": "c6df962c3cdc4ea09a1fc8664eaaa9f5",
+    "session_id": "abe251e0795e46e4936bc66065950977",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

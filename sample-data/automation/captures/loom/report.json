@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:20+00:00",
+  "requested_url": "https://www.loom.com/login",
+  "candidate_workflow": "login and video sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://www.loom.com/login",
+  "inventory": {
+    "url": "https://www.loom.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "b60968261b624f12a6393df5d5f848fd",
+    "session_id": "eb250533c2294bcf8f8a21994661777d",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

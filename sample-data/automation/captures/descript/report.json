@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:17+00:00",
+  "requested_url": "https://www.descript.com/",
+  "candidate_workflow": "login and media editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 95,
+  "observed_url": "https://www.descript.com/",
+  "inventory": {
+    "url": "https://www.descript.com/",
+    "inventory": "before.jsonl",
+    "page_id": "71054027c46b4b7287f11c3339afd437",
+    "session_id": "9b43e0bd6f0f45d48cf39c160cf9f24d",
+    "revision": 1,
+    "controls": 95,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 21,
+      "generic": 1,
+      "link": 73
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "2bdbd9171ec848a6beb8add775e8f25b",
+        "role": "link",
+        "name": "Sign in"
+      }
+    ]
+  }
+}

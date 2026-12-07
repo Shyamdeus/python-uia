@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:17+00:00",
+  "requested_url": "https://gitlab.com/users/sign_in",
+  "candidate_workflow": "login and issue attachments",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://gitlab.com/users/sign_in",
+  "inventory": {
+    "url": "https://gitlab.com/users/sign_in",
+    "inventory": "before.jsonl",
+    "page_id": "587672a435b6490c85311ad28bad6d51",
+    "session_id": "9a99866eefe94d269311f8aa42494fe2",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

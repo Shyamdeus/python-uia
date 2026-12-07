@@ -1,0 +1,37 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:35+00:00",
+  "requested_url": "https://www.vinted.com/",
+  "candidate_workflow": "login and item photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 152,
+  "observed_url": "https://www.vinted.com/",
+  "inventory": {
+    "url": "https://www.vinted.com/",
+    "inventory": "before.jsonl",
+    "page_id": "db03256c9e5e4c0f8a039b6984ed9ea9",
+    "session_id": "648a42f5b6bc4da5ad2215ac0602ae0f",
+    "revision": 1,
+    "controls": 152,
+    "in_viewport": 36,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 55,
+      "generic": 1,
+      "link": 94,
+      "presentation": 1,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "d382e12eeb0949ba9d75f1c3a94cd33f",
+        "role": "link",
+        "name": "Sign up | Log in"
+      }
+    ]
+  }
+}

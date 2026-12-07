@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:28+00:00",
+  "requested_url": "https://substack.com/sign-in",
+  "candidate_workflow": "login and newsletter posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 10,
+  "observed_url": "https://substack.com/sign-in",
+  "inventory": {
+    "url": "https://substack.com/sign-in",
+    "inventory": "before.jsonl",
+    "page_id": "000a08d6f46048cb832d18fe4d681898",
+    "session_id": "9b616c79f8d6435b80d06dbe189eb06f",
+    "revision": 1,
+    "controls": 10,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 2,
+      "link": 5,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "81d7d4f7a99948c5b3e4ab568341eedc",
+        "role": "textbox",
+        "name": "Email"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "83ede41ba9ca4619b8a0da936123e16b",
+        "role": "generic",
+        "name": "Substack logoSign in to SubstackSign in with passwordContinue First time here? Create an accountStay signed inDownload the Substack app for Android or iOS"
+      },
+      {
+        "uia_id": "1c6542076afa4156b797819aa80de83e",
+        "role": "link",
+        "name": "Sign in with password"
+      }
+    ]
+  }
+}

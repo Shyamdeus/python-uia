@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:32+00:00",
+  "requested_url": "https://login.buffer.com/login",
+  "candidate_workflow": "login and social scheduling",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://auth.buffer.com/login/_VaDgqp4Qb8kqFDoYqLIk7A9rCPPDpJRJd_ZCMGtGSv",
+  "inventory": {
+    "url": "https://auth.buffer.com/login/_VaDgqp4Qb8kqFDoYqLIk7A9rCPPDpJRJd_ZCMGtGSv",
+    "inventory": "before.jsonl",
+    "page_id": "d6e6ff15032248928a3455d3765091d8",
+    "session_id": "54e3cbcf440645cfa3d60fd75ee0ee57",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,43 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:49+00:00",
+  "requested_url": "https://vimeo.com/log_in",
+  "candidate_workflow": "login and video upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 11,
+  "observed_url": "https://vimeo.com/log_in",
+  "inventory": {
+    "url": "https://vimeo.com/log_in",
+    "inventory": "before.jsonl",
+    "page_id": "ae54a0d9e4914a3a937bfaeea3c8ba1c",
+    "session_id": "ff004675a8444b72b9bc576c29406bd4",
+    "revision": 1,
+    "controls": 11,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 4,
+      "generic": 3,
+      "link": 3,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "fcc9fa1257ca421b879b2ba84d0a5a17",
+        "role": "textbox",
+        "name": "Enter email"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "304ad8f77e0b4af7bfb9de04bba3e72e",
+        "role": "generic",
+        "name": "Log in to Vimeo"
+      }
+    ]
+  }
+}

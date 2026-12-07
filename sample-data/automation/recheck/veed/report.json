@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:56+00:00",
+  "requested_url": "https://www.veed.io/",
+  "candidate_workflow": "login and video upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 131,
+  "observed_url": "https://www.veed.io/",
+  "inventory": {
+    "url": "https://www.veed.io/",
+    "inventory": "before.jsonl",
+    "page_id": "e18b8c1f2edd4419973e000a10ff77ee",
+    "session_id": "425f3bb6e85640e498907a346b32fbdb",
+    "revision": 1,
+    "controls": 131,
+    "in_viewport": 25,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 15,
+      "generic": 9,
+      "link": 106,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "1c5e2e5e12384cf6b46a0a94e9a96067",
+        "role": "link",
+        "name": "Login"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:23+00:00",
+  "requested_url": "https://ko-fi.com/",
+  "candidate_workflow": "login and creator content",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://ko-fi.com/",
+  "inventory": {
+    "url": "https://ko-fi.com/",
+    "inventory": "before.jsonl",
+    "page_id": "40f7fda5ddd647a1af9edbcdd05b15d2",
+    "session_id": "e0cb194ddb9f41f6964b81125c610f32",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:06+00:00",
+  "requested_url": "https://dribbble.com/session/new",
+  "candidate_workflow": "login and design shots",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 8,
+  "observed_url": "https://dribbble.com/session/new",
+  "inventory": {
+    "url": "https://dribbble.com/session/new",
+    "inventory": "before.jsonl",
+    "page_id": "f94c9888399e414fb163b7f3ab5804d1",
+    "session_id": "020903c0b3604791be88c62d5e5f192d",
+    "revision": 1,
+    "controls": 8,
+    "in_viewport": 8,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 1,
+      "link": 4,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "c4216ecebb984d65a6f0296d505f0b30",
+        "role": "textbox",
+        "name": "Email address or username"
+      }
+    ]
+  }
+}

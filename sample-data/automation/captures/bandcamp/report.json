@@ -1,0 +1,47 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:07+00:00",
+  "requested_url": "https://bandcamp.com/login",
+  "candidate_workflow": "login and music publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 39,
+  "observed_url": "https://bandcamp.com/login",
+  "inventory": {
+    "url": "https://bandcamp.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "6cbfe23eeafd4f75a435cc99f8a0b7c0",
+    "session_id": "79cc39d8055b407fa26f8efe659c1ed9",
+    "revision": 1,
+    "controls": 39,
+    "in_viewport": 16,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 6,
+      "link": 31,
+      "textbox": 2
+    },
+    "skipped_frames": 1
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "f802f3875e124f399e2d1e61d3e3e922",
+        "role": "textbox",
+        "name": "Username / email"
+      },
+      {
+        "uia_id": "51a6055798db45b5805b236a41e4ee4e",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "928767ddd5e84530a524dcaed92dfca4",
+        "role": "button",
+        "name": "Log in"
+      }
+    ]
+  }
+}

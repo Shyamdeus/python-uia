@@ -1,0 +1,52 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:52+00:00",
+  "requested_url": "https://www.meetup.com/login/",
+  "candidate_workflow": "login and event creation",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 14,
+  "observed_url": "https://www.meetup.com/login/",
+  "inventory": {
+    "url": "https://www.meetup.com/login/",
+    "inventory": "before.jsonl",
+    "page_id": "87e7e43c00d9482a883024190091acea",
+    "session_id": "3e9f677229ab44b9915f8cb7990cbb43",
+    "revision": 1,
+    "controls": 14,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 4,
+      "checkbox": 1,
+      "generic": 2,
+      "link": 5,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "c84b8dc3e756480d937271d7792a7916",
+        "role": "generic",
+        "name": "You are on login viewmeetupLogoSymbol icon Log ingoogle icon Log in with Googleapple icon Log in with Applefacebook icon Log in with FacebookorEmailPasswordKeep me logged inLog inForgot password?Issues with login? Get helpDo not have an acc"
+      },
+      {
+        "uia_id": "9c0f3b4e11d14d968d0c47ce4777b86c",
+        "role": "button",
+        "name": "google icon Log in with Google"
+      },
+      {
+        "uia_id": "fb09f9b583d8421687fdc4b0b11a5412",
+        "role": "button",
+        "name": "apple icon Log in with Apple"
+      },
+      {
+        "uia_id": "b82600be4d6d4e039085737eceb70478",
+        "role": "button",
+        "name": "facebook icon Log in with Facebook"
+      }
+    ]
+  }
+}

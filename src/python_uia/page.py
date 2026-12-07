@@ -1,6 +1,8 @@
 import asyncio
 from collections.abc import AsyncIterator
 from contextlib import suppress
+from dataclasses import dataclass
+from pathlib import Path
 from time import monotonic
 from typing import Literal
 from urllib.parse import urlsplit
@@ -21,6 +23,15 @@ from .models import (
     VisibleControl,
 )
 from .registry import Registry
+
+
+@dataclass(frozen=True)
+class LocalFile:
+    path: Path
+    size: int
+
+
+ActionValue = str | bool | tuple[LocalFile, ...] | None
 
 
 class UIAPage:
@@ -200,11 +211,27 @@ class UIAPage:
     ) -> ActionResult:
         return await self._act(Capability.PRESS, uia_id, key, expect=expect)
 
+    async def upload(
+        self, uia_id: str, *files: str | Path, expect: Expectation | None = None
+    ) -> ActionResult:
+        if not files:
+            raise ValueError("Provide at least one file to attach.")
+        resolved = []
+        try:
+            for file in files:
+                path = Path(file).resolve(strict=True)
+                if not path.is_file():
+                    raise ValueError("Choose regular files to attach.")
+                resolved.append(LocalFile(path, path.stat().st_size))
+        except OSError as exc:
+            raise ValueError("Each attachment must be an existing regular file.") from exc
+        return await self._act(Capability.UPLOAD, uia_id, tuple(resolved), expect=expect)
+
     async def _act(
         self,
         action: Capability,
         uia_id: str,
-        value: str | bool | None = None,
+        value: ActionValue = None,
         *,
         expect: Expectation | None,
     ) -> ActionResult:
@@ -222,17 +249,26 @@ class UIAPage:
                 async with self._operation:
                     self._ensure_open()
                     element, target = await self._registry.resolve(uia_id)
+                    file_input = None
                     try:
-                        if action not in element.capabilities:
+                        direct_upload = Capability.UPLOAD in element.capabilities
+                        chooser_button = action == Capability.UPLOAD and element.role == "button"
+                        if action not in element.capabilities and not chooser_button:
                             raise UIAError(
                                 ErrorCode.UNSUPPORTED_ACTION,
                                 "The control does not support this action.",
                             )
                         attempted = True
                         browser_timeout = max(1.0, (deadline - monotonic()) * 1000)
-                        await self._perform(target, action, value, browser_timeout)
+                        if action == Capability.UPLOAD:
+                            assert isinstance(value, tuple)
+                            file_input = await self._attach_files(
+                                target, value, browser_timeout, direct_upload=direct_upload
+                            )
+                        else:
+                            await self._perform(target, action, value, browser_timeout)
                         verifying = True
-                        observed = await self._readback(target, action, value)
+                        observed = await self._readback(file_input or target, action, value)
                         if observed:
                             evidence.append(observed)
                         if expect is not None:
@@ -245,6 +281,9 @@ class UIAPage:
                                 evidence.append("visible_control")
                         status = "verified" if evidence else "executed"
                     finally:
+                        if file_input is not None and file_input is not target:
+                            with suppress(Error):
+                                await file_input.dispose()
                         with suppress(Error):
                             await target.dispose()
         except UIAError as exc:
@@ -268,9 +307,33 @@ class UIAPage:
             duration_ms=(monotonic() - started) * 1000,
         )
 
+    async def _attach_files(
+        self,
+        target: ElementHandle,
+        files: tuple[LocalFile, ...],
+        timeout: float,
+        *,
+        direct_upload: bool,
+    ) -> ElementHandle:
+        paths = [file.path for file in files]
+        if direct_upload:
+            await target.set_input_files(paths, timeout=timeout)
+            return target
+        async with self._page.expect_file_chooser(timeout=timeout) as opened:
+            await target.click(timeout=timeout)
+        chooser = await opened.value
+        file_input = chooser.element
+        try:
+            await chooser.set_files(paths, timeout=timeout)
+        except BaseException:
+            with suppress(Error):
+                await file_input.dispose()
+            raise
+        return file_input
+
     @staticmethod
     async def _perform(
-        target: ElementHandle, action: Capability, value: str | bool | None, timeout: float
+        target: ElementHandle, action: Capability, value: ActionValue, timeout: float
     ) -> None:
         match action:
             case Capability.CLICK:
@@ -286,7 +349,7 @@ class UIAPage:
 
     @staticmethod
     async def _readback(
-        target: ElementHandle, action: Capability, value: str | bool | None
+        target: ElementHandle, action: Capability, value: ActionValue
     ) -> str | None:
         match action:
             case Capability.FILL:
@@ -306,6 +369,16 @@ class UIAPage:
                     "(el, checked) => el.isConnected && el.checked === checked", value
                 )
                 evidence = "checked_state"
+            case Capability.UPLOAD:
+                assert isinstance(value, tuple)
+                expected = [{"name": file.path.name, "size": file.size} for file in value]
+                matches = await target.evaluate(
+                    """(el, wanted) => el.isConnected && el.files?.length === wanted.length &&
+                    [...el.files].every((file, i) => file.name === wanted[i].name &&
+                        file.size === wanted[i].size)""",
+                    expected,
+                )
+                evidence = "selected_files"
             case _:
                 return None
         if not matches:

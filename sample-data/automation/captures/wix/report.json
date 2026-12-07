@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:46+00:00",
+  "requested_url": "https://users.wix.com/signin",
+  "candidate_workflow": "login and site publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 16,
+  "observed_url": "https://users.wix.com/signin",
+  "inventory": {
+    "url": "https://users.wix.com/signin",
+    "inventory": "before.jsonl",
+    "page_id": "1b0daa5dde6d4b099aaf2c0930752071",
+    "session_id": "d3b9e56665804c7fa660dc0d12b97f29",
+    "revision": 1,
+    "controls": 16,
+    "in_viewport": 12,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "generic": 1,
+      "link": 9,
+      "textbox": 1
+    },
+    "skipped_frames": 1
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "e7344b0751824377a9fb66c418c606a4",
+        "role": "textbox",
+        "name": "Signup or login with email"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "edbb531f96eb47dca0fb164380c7bedc",
+        "role": "generic",
+        "name": "Log inDon't have an account? Sign UpEmailForgot Email?Continue with EmailorContinue with GoogleContinue with FacebookContinue with AppleContinue with SSOTerms of UsePrivacy PolicyThis site is protected by reCAPTCHA Enterprise. Google's Priv"
+      },
+      {
+        "uia_id": "e7344b0751824377a9fb66c418c606a4",
+        "role": "textbox",
+        "name": "Signup or login with email"
+      }
+    ]
+  }
+}

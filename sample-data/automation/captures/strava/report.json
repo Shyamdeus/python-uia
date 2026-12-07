@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:58+00:00",
+  "requested_url": "https://www.strava.com/login",
+  "candidate_workflow": "login and activity posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 47,
+  "observed_url": "https://www.strava.com/login",
+  "inventory": {
+    "url": "https://www.strava.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "63a1406230c445ae8c8cc68c8e2684be",
+    "session_id": "bcc5e149c01d4ff79629343a079b0255",
+    "revision": 1,
+    "controls": 47,
+    "in_viewport": 18,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 9,
+      "generic": 1,
+      "link": 36,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "058de6cc339542b78b8d2fdffea06cba",
+        "role": "textbox",
+        "name": "Email"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "f9e13b705b7948ad94e297a2818b9592",
+        "role": "button",
+        "name": "Sign In With Google"
+      },
+      {
+        "uia_id": "e6924f101441441085ea73b7281217b8",
+        "role": "button",
+        "name": "Sign In With Apple"
+      }
+    ]
+  }
+}

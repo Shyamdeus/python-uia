@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:02+00:00",
+  "requested_url": "https://500px.com/",
+  "candidate_workflow": "login and photography upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://500px.com/",
+  "inventory": {
+    "url": "https://500px.com/",
+    "inventory": "before.jsonl",
+    "page_id": "370d7d4cbc404f0dbc52b31f691d595f",
+    "session_id": "c38254b10f6740a5ae93d7eccc43e34f",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

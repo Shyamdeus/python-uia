@@ -1,0 +1,47 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:53+00:00",
+  "requested_url": "https://onedrive.live.com/",
+  "candidate_workflow": "login, file upload and sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 151,
+  "observed_url": "https://www.microsoft.com/en-in/microsoft-365/onedrive/online-cloud-storage",
+  "inventory": {
+    "url": "https://www.microsoft.com/en-in/microsoft-365/onedrive/online-cloud-storage",
+    "inventory": "before.jsonl",
+    "page_id": "92c8bf99a6ad4d55bb341419a90d0784",
+    "session_id": "bb253193105a47e6b78cdef4b318b568",
+    "revision": 1,
+    "controls": 151,
+    "in_viewport": 19,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 47,
+      "generic": 3,
+      "link": 95,
+      "tab": 4,
+      "tabpanel": 2
+    },
+    "skipped_frames": 1
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "71177919c446413ba7a2c358b3e102e1",
+        "role": "link",
+        "name": "Sign in"
+      },
+      {
+        "uia_id": "f67dab7a34754e8b8a3062f3499ee3c2",
+        "role": "link",
+        "name": "Sign in - Login to OneDrive with your Microsoft or Office 365 account"
+      },
+      {
+        "uia_id": "8db811410cdb45d291962e64596b18ac",
+        "role": "link",
+        "name": "Sign in: Login to OneDrive with your Microsoft or Office 365 account."
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:22+00:00",
+  "requested_url": "https://sell.amazon.com/",
+  "candidate_workflow": "seller entry and listing assets",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 120,
+  "observed_url": "https://sell.amazon.com/",
+  "inventory": {
+    "url": "https://sell.amazon.com/",
+    "inventory": "before.jsonl",
+    "page_id": "1c95ddc72fd14f89b6398b1bc1897a3c",
+    "session_id": "8eb291edb40340bcbdc4bf7a5cc73245",
+    "revision": 1,
+    "controls": 120,
+    "in_viewport": 59,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 4,
+      "generic": 7,
+      "link": 108,
+      "searchbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "091d85b1b6c741fca415397cfbf65abc",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

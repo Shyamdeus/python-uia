@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-07T09:23:09+00:00",
+  "finished_at_utc": "2026-12-07T09:23:17+00:00",
+  "python_uia": "0.1.0a3",
+  "playwright": "1.65.3",
+  "chromium": "159.0.8154.6",
+  "mode": "headless, one fresh anonymous context per entry page",
+  "settle_ms": 1600,
+  "summary": {
+    "scanned": 4,
+    "http_error": 4
+  },
+  "sites": [
+    {
+      "id": "vsco",
+      "name": "VSCO",
+      "group": "social",
+      "requested_url": "https://www.vsco.co/",
+      "observed_url": "https://www.vsco.co/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 158,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "vsco/report.json"
+    },
+    {
+      "id": "pixelfed",
+      "name": "Pixelfed",
+      "group": "social",
+      "requested_url": "https://pixelfed.social/",
+      "observed_url": "https://pixelfed.social/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 21,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "pixelfed/report.json"
+    },
+    {
+      "id": "pixiv",
+      "name": "pixiv",
+      "group": "social",
+      "requested_url": "https://www.pixiv.net/en/",
+      "observed_url": "https://www.pixiv.net/en/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "pixiv/report.json"
+    },
+    {
+      "id": "webtoon",
+      "name": "WEBTOON",
+      "group": "media",
+      "requested_url": "https://www.webtoons.com/en/",
+      "observed_url": "https://www.webtoons.com/en/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 88,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "webtoon/report.json"
+    },
+    {
+      "id": "itch-io",
+      "name": "itch.io",
+      "group": "media",
+      "requested_url": "https://itch.io/login",
+      "observed_url": "https://itch.io/login",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "itch-io/report.json"
+    },
+    {
+      "id": "fourthwall",
+      "name": "Fourthwall",
+      "group": "commerce",
+      "requested_url": "https://fourthwall.com/",
+      "observed_url": "https://fourthwall.com/",
+      "status": "scanned",
+      "http_status": 200,
+      "controls": 120,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "fourthwall/report.json"
+    },
+    {
+      "id": "beacons",
+      "name": "Beacons",
+      "group": "publishing",
+      "requested_url": "https://beacons.ai/",
+      "observed_url": "https://beacons.ai/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 2,
+      "signals": [],
+      "report": "beacons/report.json"
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "group": "media",
+      "requested_url": "https://glass.photo/",
+      "observed_url": "https://glass.photo/",
+      "status": "http_error",
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "glass/report.json"
+    }
+  ]
+}

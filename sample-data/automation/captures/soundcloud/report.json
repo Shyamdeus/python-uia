@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:07+00:00",
+  "requested_url": "https://soundcloud.com/upload",
+  "candidate_workflow": "account entry and audio upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 4,
+  "observed_url": "https://soundcloud.com/upload",
+  "inventory": {
+    "url": "https://soundcloud.com/upload",
+    "inventory": "before.jsonl",
+    "page_id": "823f2bd1a68b4916991afd9d28784dd0",
+    "session_id": "271a6abe39f44e1fa7bd425aa3de86c6",
+    "revision": 1,
+    "controls": 4,
+    "in_viewport": 4,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 4
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,53 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:39+00:00",
+  "requested_url": "https://sproutsocial.com/",
+  "candidate_workflow": "login and social publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 110,
+  "observed_url": "https://sproutsocial.com/",
+  "inventory": {
+    "url": "https://sproutsocial.com/",
+    "inventory": "before.jsonl",
+    "page_id": "da9b7949e8704ce8ba4b79135419c9d8",
+    "session_id": "e3448304e09e40d5b40597355ce7b53e",
+    "revision": 1,
+    "controls": 110,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 18,
+      "generic": 1,
+      "link": 84,
+      "tab": 4,
+      "tablist": 1,
+      "tabpanel": 1,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "2029fce1fabc44588a7c870b752e6dc6",
+        "role": "textbox",
+        "name": "Email address"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "34debd47567e4cb08db0fdea4ee31382",
+        "role": "button",
+        "name": "Log in"
+      }
+    ],
+    "compose_or_publish": [
+      {
+        "uia_id": "ffa0abbd18a24485867c9423182a25b2",
+        "role": "link",
+        "name": "Publishing"
+      }
+    ]
+  }
+}

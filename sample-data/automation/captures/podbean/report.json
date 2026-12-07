@@ -1,0 +1,52 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:09+00:00",
+  "requested_url": "https://www.podbean.com/",
+  "candidate_workflow": "login and audio upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 122,
+  "observed_url": "https://www.podbean.com/",
+  "inventory": {
+    "url": "https://www.podbean.com/",
+    "inventory": "before.jsonl",
+    "page_id": "731559108c96470faf86b2c53b077baf",
+    "session_id": "f2e1e5185eb54f2bba76a51e79abd5ea",
+    "revision": 1,
+    "controls": 122,
+    "in_viewport": 13,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 18,
+      "generic": 2,
+      "link": 81,
+      "tab": 18,
+      "tabpanel": 1,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "f014f3f4bfdd48c2b481cb20150340d1",
+        "role": "textbox",
+        "name": "Enter your email address"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "748c3541db0a49589bdcf7dd76e76710",
+        "role": "link",
+        "name": "Log in"
+      }
+    ],
+    "upload": [
+      {
+        "uia_id": "fb7115282f214c38bbfc3108428088aa",
+        "role": "tabpanel",
+        "name": "Podbean makes it easy to have a successful podcast. They supply all the tools you need. With their unlimited plan I don't have to worry about the length of my podcast or how frequently I upload. Whenever I make content it goes up right away"
+      }
+    ]
+  }
+}

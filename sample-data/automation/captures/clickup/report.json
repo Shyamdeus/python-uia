@@ -1,0 +1,12 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:09+00:00",
+  "requested_url": "https://app.clickup.com/login",
+  "candidate_workflow": "login and task updates",
+  "mode": "anonymous entry-page discovery",
+  "status": "scan_error",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://app.clickup.com/login",
+  "error_code": "SCAN_FAILED",
+  "detail": "Could not scan the main document."
+}

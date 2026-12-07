@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:40+00:00",
+  "requested_url": "https://www.fiverr.com/",
+  "candidate_workflow": "login and listing creation",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.fiverr.com/",
+  "inventory": {
+    "url": "https://www.fiverr.com/",
+    "inventory": "before.jsonl",
+    "page_id": "8e2f7e829cbf46ec886cdee00b4029a9",
+    "session_id": "b70bb1487e70426aae8713e61fb29ac4",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:00+00:00",
+  "requested_url": "https://outlook.live.com/",
+  "candidate_workflow": "login and message attachment",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://outlook.live.com/mail/",
+  "inventory": {
+    "url": "https://outlook.live.com/mail/",
+    "inventory": "before.jsonl",
+    "page_id": "b1347a4e78f642bc9898354f24c270ba",
+    "session_id": "c7c21865de6a4a9eba5896701041b683",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

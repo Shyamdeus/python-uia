@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:37+00:00",
+  "requested_url": "https://www.mercari.com/",
+  "candidate_workflow": "login and item photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.mercari.com/",
+  "inventory": {
+    "url": "https://www.mercari.com/",
+    "inventory": "before.jsonl",
+    "page_id": "ff77142f316746f49921aad204964a91",
+    "session_id": "6143043b7a4249d6ac2038eecadde1e1",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

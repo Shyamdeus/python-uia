@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:21+00:00",
+  "requested_url": "https://www.icloud.com/",
+  "candidate_workflow": "login and file sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 7,
+  "observed_url": "https://www.icloud.com/",
+  "inventory": {
+    "url": "https://www.icloud.com/",
+    "inventory": "before.jsonl",
+    "page_id": "00471aba5e864cbba4e47a9b512c5946",
+    "session_id": "c516a6b1266e4813b83a8411f6a06d8e",
+    "revision": 1,
+    "controls": 7,
+    "in_viewport": 4,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 1,
+      "link": 4
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "3754b84b63cb47e1b6a1ef1ae13ac468",
+        "role": "button",
+        "name": "Sign In"
+      }
+    ]
+  }
+}

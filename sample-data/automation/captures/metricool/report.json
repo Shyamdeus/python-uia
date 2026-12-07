@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:39+00:00",
+  "requested_url": "https://metricool.com/",
+  "candidate_workflow": "login and post scheduling",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 82,
+  "observed_url": "https://metricool.com/",
+  "inventory": {
+    "url": "https://metricool.com/",
+    "inventory": "before.jsonl",
+    "page_id": "89de251b3f9741689241334863bb64cd",
+    "session_id": "41e647a96ffa41548eb02497956c5912",
+    "revision": 1,
+    "controls": 82,
+    "in_viewport": 15,
+    "visually_transparent": 0,
+    "role_counts": {
+      "combobox": 1,
+      "link": 73,
+      "presentation": 1,
+      "tab": 7
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "a953b7ae29a64a8fa620e12aed4eb37d",
+        "role": "link",
+        "name": "Login"
+      }
+    ]
+  }
+}

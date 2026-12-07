@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:42+00:00",
+  "requested_url": "https://accounts.snapchat.com/",
+  "candidate_workflow": "login and story workflows",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://accounts.snapchat.com/v2/login",
+  "inventory": {
+    "url": "https://accounts.snapchat.com/v2/login",
+    "inventory": "before.jsonl",
+    "page_id": "f7574f69068c4de09e08861e36cd9c64",
+    "session_id": "64edcd80cfb14ba0ad9d53e4ec90933c",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

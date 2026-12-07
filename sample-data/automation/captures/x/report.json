@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:40+00:00",
+  "requested_url": "https://x.com/i/flow/login",
+  "candidate_workflow": "login, multimedia posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://x.com/i/flow/login",
+  "inventory": {
+    "url": "https://x.com/i/flow/login",
+    "inventory": "before.jsonl",
+    "page_id": "a76fb09e2f014ed5bb0079af568d2590",
+    "session_id": "6259e714f5d84c9a9c46c9bab8c43753",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:22+00:00",
+  "requested_url": "https://marketplace.walmart.com/",
+  "candidate_workflow": "seller entry and listing management",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 32,
+  "observed_url": "https://marketplace.walmart.com/",
+  "inventory": {
+    "url": "https://marketplace.walmart.com/",
+    "inventory": "before.jsonl",
+    "page_id": "e368f7a315a1450a8a1d935b867c68eb",
+    "session_id": "b6bfc8b9436941bba1fd8791c590321f",
+    "revision": 1,
+    "controls": 32,
+    "in_viewport": 7,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 3,
+      "link": 27,
+      "presentation": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

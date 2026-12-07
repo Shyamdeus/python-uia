@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:05+00:00",
+  "requested_url": "https://pixabay.com/",
+  "candidate_workflow": "login and media submission",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://pixabay.com/",
+  "inventory": {
+    "url": "https://pixabay.com/",
+    "inventory": "before.jsonl",
+    "page_id": "42744b4d28d548d99519d9a16a489bc7",
+    "session_id": "1c93e6645f574c11a02fa016f855aa4c",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

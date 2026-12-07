@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:40+00:00",
+  "requested_url": "https://studio.youtube.com/",
+  "candidate_workflow": "video and Shorts upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 9,
+  "observed_url": "https://accounts.google.com/v3/signin/identifier",
+  "inventory": {
+    "url": "https://accounts.google.com/v3/signin/identifier",
+    "inventory": "before.jsonl",
+    "page_id": "9ff251cbe78e48bdb4277501c8673043",
+    "session_id": "4455a82861a84bd2957e7c587dda972d",
+    "revision": 1,
+    "controls": 9,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "combobox": 1,
+      "link": 6,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "c5234bda9f9d4733a3d10428aa4a40e2",
+        "role": "textbox",
+        "name": "Email or phone"
+      }
+    ]
+  }
+}

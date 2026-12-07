@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:26+00:00",
+  "requested_url": "https://www.paypal.com/signin",
+  "candidate_workflow": "login and business workflows",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 1,
+  "observed_url": "https://www.paypal.com/signin",
+  "inventory": {
+    "url": "https://www.paypal.com/signin",
+    "inventory": "before.jsonl",
+    "page_id": "13948ef4a7f84458a4bf74cb74182cbf",
+    "session_id": "d25718fcb6a84ddbbae9b3238381559e",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 1
+  },
+  "signals": {}
+}

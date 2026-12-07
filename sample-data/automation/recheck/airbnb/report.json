@@ -1,0 +1,28 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:40+00:00",
+  "requested_url": "https://www.airbnb.com/host/homes",
+  "candidate_workflow": "host entry and listing photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 47,
+  "observed_url": "https://www.airbnb.co.in/host/homes",
+  "inventory": {
+    "url": "https://www.airbnb.co.in/host/homes",
+    "inventory": "before.jsonl",
+    "page_id": "20c9b0fedc6745d1bca7639c47267c5f",
+    "session_id": "fe6becc8337843d38bac31ad6e75bba0",
+    "revision": 1,
+    "controls": 47,
+    "in_viewport": 2,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 3,
+      "generic": 1,
+      "link": 42,
+      "slider": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

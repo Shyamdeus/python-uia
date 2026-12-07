@@ -1,0 +1,26 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:40+00:00",
+  "requested_url": "https://www.upwork.com/ab/account-security/login",
+  "candidate_workflow": "login and portfolio files",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 2,
+  "observed_url": "https://www.upwork.com/ab/account-security/login",
+  "inventory": {
+    "url": "https://www.upwork.com/ab/account-security/login",
+    "inventory": "before.jsonl",
+    "page_id": "a7668f24edc349759b5391c9c7f7dba4",
+    "session_id": "a4d6d0c6e8374667aed2dfab19825559",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

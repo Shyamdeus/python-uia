@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:04+00:00",
+  "requested_url": "https://www.pexels.com/",
+  "candidate_workflow": "login and media submission",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.pexels.com/",
+  "inventory": {
+    "url": "https://www.pexels.com/",
+    "inventory": "before.jsonl",
+    "page_id": "2f30a2509be546eda3320870edd0040f",
+    "session_id": "51f4c07f5b58413185edc0cd143aff8c",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

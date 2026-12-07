@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:59+00:00",
+  "requested_url": "https://kick.com/",
+  "candidate_workflow": "login and creator studio",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 73,
+  "observed_url": "https://kick.com/",
+  "inventory": {
+    "url": "https://kick.com/",
+    "inventory": "before.jsonl",
+    "page_id": "3b6148d9a0dc458581d87a0b5e443da7",
+    "session_id": "ddaf5c7c53ba4fe8bea28531a7b7a81a",
+    "revision": 1,
+    "controls": 73,
+    "in_viewport": 11,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 9,
+      "generic": 12,
+      "link": 51,
+      "searchbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "ad5655481dcb47d2b548c49c39e96b0a",
+        "role": "button",
+        "name": "Log In"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:40+00:00",
+  "requested_url": "https://www.facebook.com/login/",
+  "candidate_workflow": "login, posts and photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 37,
+  "observed_url": "https://www.facebook.com/login/",
+  "inventory": {
+    "url": "https://www.facebook.com/login/",
+    "inventory": "before.jsonl",
+    "page_id": "66d49136732140078e468dd354ed2cdf",
+    "session_id": "7a3eadae42cd45719581fe744c2c811f",
+    "revision": 1,
+    "controls": 37,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 34,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

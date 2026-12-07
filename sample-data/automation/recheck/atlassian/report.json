@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:30+00:00",
+  "requested_url": "https://id.atlassian.com/login",
+  "candidate_workflow": "login and issue workflows",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 202,
+  "controls": 1,
+  "observed_url": "https://id.atlassian.com/login",
+  "inventory": {
+    "url": "https://id.atlassian.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "35ab71d5bb1a45159b2ca1e5f9db6eed",
+    "session_id": "a5a79bbbcafa43e39a4f805afef1d0bc",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

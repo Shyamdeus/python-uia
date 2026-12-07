@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:41+00:00",
+  "requested_url": "https://www.socialpilot.co/",
+  "candidate_workflow": "login and content scheduling",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 86,
+  "observed_url": "https://www.socialpilot.co/",
+  "inventory": {
+    "url": "https://www.socialpilot.co/",
+    "inventory": "before.jsonl",
+    "page_id": "00d59ab753be424d8e9a4157e709125e",
+    "session_id": "94b80b4c6e01449c9fba0b8de2ac41aa",
+    "revision": 1,
+    "controls": 86,
+    "in_viewport": 14,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "generic": 5,
+      "link": 71,
+      "tab": 5
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "60857230d8964aa2b469779d591b2883",
+        "role": "link",
+        "name": "Log In"
+      }
+    ],
+    "compose_or_publish": [
+      {
+        "uia_id": "73cd6e7d551148bf8dba3b0eff64989e",
+        "role": "tab",
+        "name": "Publishing"
+      },
+      {
+        "uia_id": "fb08caf0220f4a38a52b381c0b010093",
+        "role": "link",
+        "name": "Social Media Publishing"
+      }
+    ]
+  }
+}

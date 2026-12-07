@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:01+00:00",
+  "requested_url": "https://slack.com/signin",
+  "candidate_workflow": "workspace login and attachments",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 14,
+  "observed_url": "https://slack.com/signin",
+  "inventory": {
+    "url": "https://slack.com/signin",
+    "inventory": "before.jsonl",
+    "page_id": "2b1d133598964b768754273c82357fb6",
+    "session_id": "b65b60b0cc52472fbfbc4209c4d60ad2",
+    "revision": 1,
+    "controls": 14,
+    "in_viewport": 13,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 3,
+      "link": 8,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "83b7296b410e4f928f9f2eb6ecc132c9",
+        "role": "textbox",
+        "name": "Enter your email address"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "c5ed194999df4a6ca136af698ba21e4c",
+        "role": "generic",
+        "name": "New to Slack?Create an accountEnter your email to sign inOr choose another way to sign in.Sign In With EmailOR SIGN IN WITHGoogleMicrosoftAppleHaving trouble? Try entering a workspace URLPrivacy & TermsContact UsChange region"
+      },
+      {
+        "uia_id": "939e0211eef04aecb2b0338d1ec757e4",
+        "role": "button",
+        "name": "Sign In With Email"
+      }
+    ]
+  }
+}

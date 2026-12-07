@@ -1,0 +1,33 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:24+00:00",
+  "requested_url": "https://buymeacoffee.com/",
+  "candidate_workflow": "login and creator posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 10,
+  "observed_url": "https://buymeacoffee.com/",
+  "inventory": {
+    "url": "https://buymeacoffee.com/",
+    "inventory": "before.jsonl",
+    "page_id": "45a57bc677dd42dbae856809fac5d3f6",
+    "session_id": "508cb711bb8e47c2b4760f7aed92bdaa",
+    "revision": 1,
+    "controls": 10,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 10
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "e134520b73934540af0cef2cf8c4acf8",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

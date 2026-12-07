@@ -1,0 +1,68 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:02+00:00",
+  "requested_url": "https://www.loom.com/login",
+  "candidate_workflow": "login and video sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 20,
+  "observed_url": "https://www.loom.com/login",
+  "inventory": {
+    "url": "https://www.loom.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "62e12efc0b244b688f417faf676a425c",
+    "session_id": "a72f7e2ca84d43849f6639e2ddbd0c7b",
+    "revision": 1,
+    "controls": 20,
+    "in_viewport": 12,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "generic": 2,
+      "link": 12,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "0cf93a1ac7864cc38822bb59d5115a04",
+        "role": "textbox",
+        "name": "Work email"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "f034d6388a834681972e8f440acbe4ee",
+        "role": "generic",
+        "name": "LoomSign up for freeGet Loom for FreeWays to use LoomAbout usPricingLoom BlogDesktop AppCareersLog in to LoomLog in with GoogleLog in with SlackLog in with AppleLog in with OutlookLog in with SSOorWork emailContinueBy signing up, you acknow"
+      },
+      {
+        "uia_id": "60e472a74452477b88235154e44de710",
+        "role": "button",
+        "name": "Log in with Google"
+      },
+      {
+        "uia_id": "ec3cc43d351b4e749bb16399ab4a64fc",
+        "role": "button",
+        "name": "Log in with Slack"
+      },
+      {
+        "uia_id": "8a2ec24d6e484b15a1696ae98fb4a6cf",
+        "role": "button",
+        "name": "Log in with Apple"
+      },
+      {
+        "uia_id": "709836707f474204bf1fbdcae317e0d8",
+        "role": "button",
+        "name": "Log in with Outlook"
+      },
+      {
+        "uia_id": "03870d95b2af45d4bc9b8dccfda661e2",
+        "role": "button",
+        "name": "Log in with Single Sign-on"
+      }
+    ]
+  }
+}

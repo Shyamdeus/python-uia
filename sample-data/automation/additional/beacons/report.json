@@ -1,0 +1,26 @@
+{
+  "captured_at_utc": "2026-12-07T09:23:14+00:00",
+  "requested_url": "https://beacons.ai/",
+  "candidate_workflow": "login and creator media or storefront links",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 2,
+  "observed_url": "https://beacons.ai/",
+  "inventory": {
+    "url": "https://beacons.ai/",
+    "inventory": "before.jsonl",
+    "page_id": "7bdda693aafa490b99cfc929944ec794",
+    "session_id": "ee579c99af244904a8f23010a5321e10",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

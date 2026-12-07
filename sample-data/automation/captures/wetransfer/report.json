@@ -1,0 +1,26 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:55+00:00",
+  "requested_url": "https://wetransfer.com/",
+  "candidate_workflow": "file selection and transfer setup",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 4,
+  "observed_url": "https://wetransfer.com/",
+  "inventory": {
+    "url": "https://wetransfer.com/",
+    "inventory": "before.jsonl",
+    "page_id": "3b88df3d4ed14b5eb85bedb4d4bb1294",
+    "session_id": "82bc2deea4444c2c8f2ba4379a3bb706",
+    "revision": 1,
+    "controls": 4,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 3,
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

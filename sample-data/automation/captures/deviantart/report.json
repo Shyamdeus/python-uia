@@ -1,0 +1,41 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:06+00:00",
+  "requested_url": "https://www.deviantart.com/",
+  "candidate_workflow": "login and image submission",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 124,
+  "observed_url": "https://www.deviantart.com/",
+  "inventory": {
+    "url": "https://www.deviantart.com/",
+    "inventory": "before.jsonl",
+    "page_id": "91e11c494e554290bc05cd0f3a7eadfc",
+    "session_id": "b4e49020f578436481bb6ad54ad9b91e",
+    "revision": 1,
+    "controls": 124,
+    "in_viewport": 44,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 10,
+      "generic": 4,
+      "link": 109,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "437346df4c1b47b89274016bf75fad73",
+        "role": "link",
+        "name": "Log In"
+      },
+      {
+        "uia_id": "9506d63afb1a47e9b041352a81d49d81",
+        "role": "link",
+        "name": "Log In"
+      }
+    ]
+  }
+}

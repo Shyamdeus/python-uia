@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:25+00:00",
+  "requested_url": "https://www.gofundme.com/",
+  "candidate_workflow": "login and campaign images",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 56,
+  "observed_url": "https://www.gofundme.com/",
+  "inventory": {
+    "url": "https://www.gofundme.com/",
+    "inventory": "before.jsonl",
+    "page_id": "2e9514f9097148c99e0bdfa2fe6ec2d0",
+    "session_id": "76527aac7c974561aad29cb746fb6787",
+    "revision": 1,
+    "controls": 56,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 8,
+      "generic": 2,
+      "link": 46
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "9bdd176eda9e47f5a5ba95fff6b9b239",
+        "role": "link",
+        "name": "Sign in"
+      }
+    ]
+  }
+}

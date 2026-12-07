@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:10+00:00",
+  "requested_url": "https://airtable.com/login",
+  "candidate_workflow": "login and record attachments",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 2,
+  "observed_url": "https://airtable.com/login",
+  "inventory": {
+    "url": "https://airtable.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "82fb36bd036840058e2d53c180c5a948",
+    "session_id": "c250ac8445c84b719c28134298f6821f",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 2,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

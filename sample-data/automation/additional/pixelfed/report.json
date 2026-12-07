@@ -1,0 +1,38 @@
+{
+  "captured_at_utc": "2026-12-07T09:23:10+00:00",
+  "requested_url": "https://pixelfed.social/",
+  "candidate_workflow": "login and photo sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 21,
+  "observed_url": "https://pixelfed.social/",
+  "inventory": {
+    "url": "https://pixelfed.social/",
+    "inventory": "before.jsonl",
+    "page_id": "59447e1aa1d3418f8cc521326415003e",
+    "session_id": "afac6413a0c5493690570f75a7a71c2e",
+    "revision": 1,
+    "controls": 21,
+    "in_viewport": 11,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 21
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "21b8343041854a8a8ffa18de107b4910",
+        "role": "link",
+        "name": "Login"
+      },
+      {
+        "uia_id": "f687212c5fa04cb8a9ce625a982dc9d9",
+        "role": "link",
+        "name": "Login"
+      }
+    ]
+  }
+}

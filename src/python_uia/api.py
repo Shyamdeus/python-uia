@@ -57,6 +57,8 @@ class Command(RequestModel):
 
     @model_validator(mode="after")
     def validate_value(self) -> "Command":
+        if self.action == Capability.UPLOAD:
+            raise ValueError("Attach local files through the Python SDK.")
         if self.action in (Capability.FILL, Capability.SELECT, Capability.PRESS):
             if not isinstance(self.value, str):
                 raise ValueError("This action requires a text value.")
@@ -109,6 +111,8 @@ async def execute(page: UIAPage, uia_id: str, command: Command) -> ActionResult:
             return await page.check(uia_id, command.value is not False, expect=command.expect)
         case Capability.PRESS:
             return await page.press(uia_id, str(command.value), expect=command.expect)
+        case Capability.UPLOAD:
+            raise HTTPException(422, "Attach local files through the Python SDK.")
 
 
 def navigate_url(url: str) -> str:

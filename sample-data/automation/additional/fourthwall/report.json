@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-07T09:23:13+00:00",
+  "requested_url": "https://fourthwall.com/",
+  "candidate_workflow": "login, product assets and creator storefront",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 120,
+  "observed_url": "https://fourthwall.com/",
+  "inventory": {
+    "url": "https://fourthwall.com/",
+    "inventory": "before.jsonl",
+    "page_id": "7c13343b6d5442edbd175e207c58e559",
+    "session_id": "6a3849caaab74a0d8b1bf92a394e0ce0",
+    "revision": 1,
+    "controls": 120,
+    "in_viewport": 42,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "generic": 29,
+      "link": 90
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "2ca7a84737094b869d2cf6d29539f82d",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

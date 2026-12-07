@@ -152,6 +152,7 @@
             (el.isContentEditable && el.contentEditable !== "inherit");
         if (editable && !el.readOnly && attr(el, "aria-readonly") !== "true") capabilities.push("fill");
         if (el.localName === "select") capabilities.push("select");
+        if (el.localName === "input" && el.type === "file" && !el.webkitdirectory) capabilities.push("upload");
         if (el.localName === "input" && ["checkbox", "radio"].includes(el.type)) capabilities.push("check");
         return capabilities;
     }

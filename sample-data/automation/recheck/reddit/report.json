@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:45+00:00",
+  "requested_url": "https://www.reddit.com/login/",
+  "candidate_workflow": "login and community posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://www.reddit.com/login/",
+  "inventory": {
+    "url": "https://www.reddit.com/login/",
+    "inventory": "before.jsonl",
+    "page_id": "322c74c4c75640038edce65c35202f94",
+    "session_id": "aa78f80c08a847f6842888e5aaf04db5",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

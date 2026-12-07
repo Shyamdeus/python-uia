@@ -1,0 +1,11 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:52+00:00",
+  "requested_url": "https://weibo.com/",
+  "candidate_workflow": "login and media publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "navigation_error",
+  "http_status": null,
+  "controls": 0,
+  "error_code": "ACTION_FAILED",
+  "detail": "Navigation failed."
+}

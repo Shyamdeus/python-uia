@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:20+00:00",
+  "requested_url": "https://www.etsy.com/sell",
+  "candidate_workflow": "seller entry and listing photos",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 1,
+  "observed_url": "https://www.etsy.com/sell",
+  "inventory": {
+    "url": "https://www.etsy.com/sell",
+    "inventory": "before.jsonl",
+    "page_id": "c6e26e2ce6814a218c3fb0e4de54a457",
+    "session_id": "1563e299d1de42f89ecb8b8425083e5e",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 1
+  },
+  "signals": {}
+}

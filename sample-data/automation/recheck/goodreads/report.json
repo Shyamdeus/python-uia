@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:48+00:00",
+  "requested_url": "https://www.goodreads.com/",
+  "candidate_workflow": "login and book updates",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 202,
+  "controls": 0,
+  "observed_url": "https://www.goodreads.com/",
+  "inventory": {
+    "url": "https://www.goodreads.com/",
+    "inventory": "before.jsonl",
+    "page_id": "c29a7b233440403fb32642fa29013efa",
+    "session_id": "14ed0a23bf414c70a523d1007d54c6d8",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:24+00:00",
+  "requested_url": "https://www.kickstarter.com/",
+  "candidate_workflow": "login and campaign creation",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://www.kickstarter.com/",
+  "inventory": {
+    "url": "https://www.kickstarter.com/",
+    "inventory": "before.jsonl",
+    "page_id": "c100d0802e5843c4bfc0243f251cbc2c",
+    "session_id": "5a7ee64f08bf430e955527bd15296e34",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

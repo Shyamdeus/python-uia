@@ -1,0 +1,46 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:58+00:00",
+  "requested_url": "https://www.dailymotion.com/",
+  "candidate_workflow": "login and video upload",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 139,
+  "observed_url": "https://www.dailymotion.com/",
+  "inventory": {
+    "url": "https://www.dailymotion.com/",
+    "inventory": "before.jsonl",
+    "page_id": "0bf5663a7b994309b97fe343f5f6a0b4",
+    "session_id": "949d9bc518dd4cbbbfbc573316ee162e",
+    "revision": 1,
+    "controls": 139,
+    "in_viewport": 25,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 21,
+      "link": 118
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "31685b7003a644ba930009e7c0bcc8ba",
+        "role": "button",
+        "name": "Log in"
+      }
+    ],
+    "upload": [
+      {
+        "uia_id": "b5400210b4d844abbb93e293af360535",
+        "role": "button",
+        "name": "Upload"
+      },
+      {
+        "uia_id": "4e1d8436fdd1429fa91857b1e8081c52",
+        "role": "button",
+        "name": "Upload"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:42+00:00",
+  "requested_url": "https://www.twitch.tv/login",
+  "candidate_workflow": "login and creator dashboard",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://www.twitch.tv/login",
+  "inventory": {
+    "url": "https://www.twitch.tv/login",
+    "inventory": "before.jsonl",
+    "page_id": "784786f3a0144234bf34d9b6c82e2399",
+    "session_id": "e77c069a83354d8c9c8f2c04be0c4e4a",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

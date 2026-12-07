@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:01+00:00",
+  "requested_url": "https://teams.microsoft.com/",
+  "candidate_workflow": "login and document sharing",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://teams.microsoft.com/v2/",
+  "inventory": {
+    "url": "https://teams.microsoft.com/v2/",
+    "inventory": "before.jsonl",
+    "page_id": "a4091d2451624658ba55021dacacc348",
+    "session_id": "e7d0d4d8ec7a4d07ade85069875f5fc8",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

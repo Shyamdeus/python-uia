@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:48+00:00",
+  "requested_url": "https://www.framer.com/",
+  "candidate_workflow": "login and site publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 153,
+  "observed_url": "https://www.framer.com/",
+  "inventory": {
+    "url": "https://www.framer.com/",
+    "inventory": "before.jsonl",
+    "page_id": "e78e4e01b44d425791baa06b11fc0813",
+    "session_id": "955e1ca1895c435488fcce64b80854ed",
+    "revision": 1,
+    "controls": 153,
+    "in_viewport": 15,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "generic": 22,
+      "link": 128,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "2877d5aec0834e8196c826722a0611fd",
+        "role": "generic",
+        "name": "Log in"
+      },
+      {
+        "uia_id": "be8af9631533490aaa675517fdc6128f",
+        "role": "link",
+        "name": "Log in"
+      }
+    ],
+    "compose_or_publish": [
+      {
+        "uia_id": "8ea9b6f2b524426e9985bf0957bf0f9d",
+        "role": "link",
+        "name": "Publish"
+      }
+    ]
+  }
+}

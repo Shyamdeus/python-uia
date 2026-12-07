@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:23+00:00",
+  "requested_url": "https://gumroad.com/login",
+  "candidate_workflow": "login and digital product uploads",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://gumroad.com/login",
+  "inventory": {
+    "url": "https://gumroad.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "fa2d4535ec18491e8a0769d23d8c9b1b",
+    "session_id": "096742ac54dc41db9ee8c049b5bfa3f4",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

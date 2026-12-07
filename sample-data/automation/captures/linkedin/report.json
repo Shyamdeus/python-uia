@@ -1,0 +1,63 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:41+00:00",
+  "requested_url": "https://www.linkedin.com/login",
+  "candidate_workflow": "login and Page posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 23,
+  "observed_url": "https://www.linkedin.com/login/",
+  "inventory": {
+    "url": "https://www.linkedin.com/login/",
+    "inventory": "before.jsonl",
+    "page_id": "76ce762e6aa04a76ba8fb56f68774d03",
+    "session_id": "ec59ce11f9ac48fe966ef14617a748c3",
+    "revision": 1,
+    "controls": 23,
+    "in_viewport": 16,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 6,
+      "generic": 3,
+      "link": 12,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "12b75dd575c8418ebecdef94181ec819",
+        "role": "textbox",
+        "name": "Email or phone"
+      },
+      {
+        "uia_id": "233b702ded464030b4618636644444bb",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "3746917735cb4aa8b44798e340881314",
+        "role": "generic",
+        "name": "Sign in with Google Button"
+      },
+      {
+        "uia_id": "47f07d098c79450ea005e080edae3468",
+        "role": "button",
+        "name": "Sign in with Microsoft"
+      },
+      {
+        "uia_id": "bf7c87ebe65b4c0ca4c34943480fb1cf",
+        "role": "button",
+        "name": "Sign in with Apple"
+      },
+      {
+        "uia_id": "974dfbdeac764381b25f1e8bd14377b7",
+        "role": "button",
+        "name": "Sign in"
+      }
+    ]
+  }
+}

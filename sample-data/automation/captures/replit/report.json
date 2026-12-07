@@ -1,0 +1,26 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:19+00:00",
+  "requested_url": "https://replit.com/login",
+  "candidate_workflow": "login and project import",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 2,
+  "observed_url": "https://replit.com/login",
+  "inventory": {
+    "url": "https://replit.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "bdfb36258bc344ca8045be4dc8cc6b31",
+    "session_id": "a0888f0fb01d43cd98a10acc182d4084",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

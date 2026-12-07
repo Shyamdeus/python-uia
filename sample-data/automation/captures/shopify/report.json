@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:20+00:00",
+  "requested_url": "https://accounts.shopify.com/",
+  "candidate_workflow": "merchant login and product media",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 8,
+  "observed_url": "https://accounts.shopify.com/",
+  "inventory": {
+    "url": "https://accounts.shopify.com/",
+    "inventory": "before.jsonl",
+    "page_id": "6a36bf56503746d09f8870424fcd2749",
+    "session_id": "563a2f1972554eaa9208e3670b2ed0d5",
+    "revision": 1,
+    "controls": 8,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "link": 8
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

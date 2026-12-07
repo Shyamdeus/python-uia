@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:57+00:00",
+  "requested_url": "https://letterboxd.com/",
+  "candidate_workflow": "login and reviews",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://letterboxd.com/",
+  "inventory": {
+    "url": "https://letterboxd.com/",
+    "inventory": "before.jsonl",
+    "page_id": "152441060bd447b78e3ed7ae74a05c58",
+    "session_id": "d6ecaf701e7642c998117c0d8e3c77c8",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

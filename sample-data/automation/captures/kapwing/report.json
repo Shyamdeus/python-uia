@@ -1,0 +1,45 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:16+00:00",
+  "requested_url": "https://www.kapwing.com/",
+  "candidate_workflow": "login, upload and video editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 106,
+  "observed_url": "https://www.kapwing.com/",
+  "inventory": {
+    "url": "https://www.kapwing.com/",
+    "inventory": "before.jsonl",
+    "page_id": "f05d5ec4356d431fb2caf22f57e0b204",
+    "session_id": "7c1e7f93bb4740739146a294d3918c2b",
+    "revision": 1,
+    "controls": 106,
+    "in_viewport": 16,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 25,
+      "generic": 4,
+      "link": 77
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "4bfb1e163cd7460685d2b81771a2a176",
+        "role": "link",
+        "name": "Sign In"
+      },
+      {
+        "uia_id": "d8808652006a4ea6a70410a356c21667",
+        "role": "link",
+        "name": "Sign In"
+      },
+      {
+        "uia_id": "c083fda6d9814b3fb5e5b208e271f075",
+        "role": "link",
+        "name": "sign in"
+      }
+    ]
+  }
+}

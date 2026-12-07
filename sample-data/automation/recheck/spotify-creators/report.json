@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:53+00:00",
+  "requested_url": "https://creators.spotify.com/",
+  "candidate_workflow": "sign in and podcast episodes",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 44,
+  "observed_url": "https://creators.spotify.com/",
+  "inventory": {
+    "url": "https://creators.spotify.com/",
+    "inventory": "before.jsonl",
+    "page_id": "a8ebaea0af90442faa7271eac207572f",
+    "session_id": "24c242d3dfc14abc9bdcbc94d31e7ad2",
+    "revision": 1,
+    "controls": 44,
+    "in_viewport": 15,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 3,
+      "generic": 9,
+      "link": 32
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "3bf584f9e55e4d7d95f5a2125f2a67b0",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

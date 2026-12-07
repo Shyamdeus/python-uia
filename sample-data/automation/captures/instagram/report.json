@@ -1,0 +1,23 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:40+00:00",
+  "requested_url": "https://www.instagram.com/accounts/login/",
+  "candidate_workflow": "photo posts, stories",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://www.instagram.com/accounts/login/",
+  "inventory": {
+    "url": "https://www.instagram.com/accounts/login/",
+    "inventory": "before.jsonl",
+    "page_id": "af20f5f68d9443609fd7d7af38b4bf7d",
+    "session_id": "1cca1bbcbbb44a3ba8c6850d9624cdc6",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

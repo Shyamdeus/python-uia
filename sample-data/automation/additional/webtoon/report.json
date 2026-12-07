@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:23:10+00:00",
+  "requested_url": "https://www.webtoons.com/en/",
+  "candidate_workflow": "login and comics publishing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 88,
+  "observed_url": "https://www.webtoons.com/en/",
+  "inventory": {
+    "url": "https://www.webtoons.com/en/",
+    "inventory": "before.jsonl",
+    "page_id": "c33287c43ee944ed9a3c6f84c7a055c5",
+    "session_id": "da20154634fb440dad5d4622b0b3f12e",
+    "revision": 1,
+    "controls": 88,
+    "in_viewport": 18,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 8,
+      "generic": 1,
+      "link": 61,
+      "tab": 18
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "d6707ebeba2d446795af680f581dd883",
+        "role": "button",
+        "name": "Log In"
+      }
+    ]
+  }
+}

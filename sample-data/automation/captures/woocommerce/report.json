@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-12-07T09:19:32+00:00",
+  "requested_url": "https://woocommerce.com/",
+  "candidate_workflow": "account entry and catalog editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 92,
+  "observed_url": "https://woocommerce.com/",
+  "inventory": {
+    "url": "https://woocommerce.com/",
+    "inventory": "before.jsonl",
+    "page_id": "66295a9ff8dd4b03b5ae1f826f517ca4",
+    "session_id": "a77dfe5aa8b24a35a55d7b0fff08f409",
+    "revision": 1,
+    "controls": 92,
+    "in_viewport": 20,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 13,
+      "generic": 5,
+      "link": 71,
+      "tab": 3
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "fce303c26e0142f0adc152e1e544b5fa",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

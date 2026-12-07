@@ -1,0 +1,49 @@
+{
+  "captured_at_utc": "2026-12-07T09:20:45+00:00",
+  "requested_url": "https://www.pinterest.com/login/",
+  "candidate_workflow": "login and image pins",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 14,
+  "observed_url": "https://www.pinterest.com/login/",
+  "inventory": {
+    "url": "https://www.pinterest.com/login/",
+    "inventory": "before.jsonl",
+    "page_id": "67a84713604341648d50dedc782f30ca",
+    "session_id": "3dfb7c4d3e884592afd66c9be0414a18",
+    "revision": 1,
+    "controls": 14,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "generic": 4,
+      "link": 6,
+      "switch": 1,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "62682a50fd7943d5927a3dd1ab83a8b0",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "edaff9d4c85d4a6587519cacc68aa6ef",
+        "role": "generic",
+        "name": "Skip to contentWelcome to PinterestLog in to discover more ideas just for youEmailPasswordForgot your password?Log inORContinue with GoogleNew to Pinterest? Join for freeTerms of Service · Privacy Policy · Notice at CollectionOr, log in ins"
+      },
+      {
+        "uia_id": "6293bd556571417f8324acfd08364647",
+        "role": "generic",
+        "name": "Sign in with Google Button"
+      }
+    ]
+  }
+}

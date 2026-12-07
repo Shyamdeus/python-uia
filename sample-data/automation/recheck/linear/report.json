@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:33+00:00",
+  "requested_url": "https://linear.app/login",
+  "candidate_workflow": "login and issue intake",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://linear.app/login",
+  "inventory": {
+    "url": "https://linear.app/login",
+    "inventory": "before.jsonl",
+    "page_id": "02f9d520922146e3bbd86dfa7af7248b",
+    "session_id": "f1204d4d4ad540ada484630f12a2fe85",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

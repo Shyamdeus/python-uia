@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:46+00:00",
+  "requested_url": "https://bsky.app/",
+  "candidate_workflow": "login and text or image posts",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://bsky.app/",
+  "inventory": {
+    "url": "https://bsky.app/",
+    "inventory": "before.jsonl",
+    "page_id": "78956a9735074fb89356341037496659",
+    "session_id": "51cb35443aa148ffb055b2a61a0a493e",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

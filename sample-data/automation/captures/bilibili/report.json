@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:52+00:00",
+  "requested_url": "https://www.bilibili.com/",
+  "candidate_workflow": "login and video creation",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 34,
+  "observed_url": "https://www.bilibili.com/zh-Hans",
+  "inventory": {
+    "url": "https://www.bilibili.com/zh-Hans",
+    "inventory": "before.jsonl",
+    "page_id": "2db57bb32b834de8ba993ba4bec1493c",
+    "session_id": "1db590aad38c405caa8e1c35d781e987",
+    "revision": 1,
+    "controls": 34,
+    "in_viewport": 30,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1,
+      "link": 32,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

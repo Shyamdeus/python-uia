@@ -33,6 +33,7 @@ class Capability(StrEnum):
     SELECT = "select"
     CHECK = "check"
     PRESS = "press"
+    UPLOAD = "upload"
 
 
 class Bounds(BaseModel):

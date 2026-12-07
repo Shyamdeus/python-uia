@@ -1,0 +1,34 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:26+00:00",
+  "requested_url": "https://business.facebook.com/",
+  "candidate_workflow": "Facebook and Instagram post or story entry",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 19,
+  "observed_url": "https://business.facebook.com/business/loginpage/",
+  "inventory": {
+    "url": "https://business.facebook.com/business/loginpage/",
+    "inventory": "before.jsonl",
+    "page_id": "247b69033f3140e399bddb9dd85aa844",
+    "session_id": "8adfd9d209444fe5aa5761363980d63a",
+    "revision": 1,
+    "controls": 19,
+    "in_viewport": 4,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "link": 14
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "0e17b24423bd46eaa0caf6fa4828f881",
+        "role": "button",
+        "name": "Log in with a managed Meta Account"
+      }
+    ]
+  }
+}

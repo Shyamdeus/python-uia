@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:18:45+00:00",
+  "requested_url": "https://linktr.ee/login",
+  "candidate_workflow": "login and page editing",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://linktr.ee/universal-login",
+  "inventory": {
+    "url": "https://linktr.ee/universal-login",
+    "inventory": "before.jsonl",
+    "page_id": "9a6f5bb05f2c4496988550f91091401a",
+    "session_id": "9045409f5b024de5a53efc54f44b855c",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

@@ -1,0 +1,63 @@
+{
+  "captured_at_utc": "2026-12-07T09:21:35+00:00",
+  "requested_url": "https://gumroad.com/login",
+  "candidate_workflow": "login and digital product uploads",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 14,
+  "observed_url": "https://gumroad.com/login",
+  "inventory": {
+    "url": "https://gumroad.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "9c6a710e8cf344899e3529f8db4de211",
+    "session_id": "65b65eda4f7f400a9f3421725c62a92a",
+    "revision": 1,
+    "controls": 14,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 7,
+      "generic": 2,
+      "link": 3,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "89fab90fc5f749ac9681b9ce7f3b7154",
+        "role": "textbox",
+        "name": "Email"
+      },
+      {
+        "uia_id": "1b88c5c09c9c4027b81063debc0bb4ea",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "0a2cb22b61eb4fc797da2dcf644a31b1",
+        "role": "generic",
+        "name": "GumroadSign upLog inAppleGoogle XStripeorEmailPasswordForgot your password?LoginLog in with a passkey"
+      },
+      {
+        "uia_id": "d4fde245339046088c975ae7eef84ecd",
+        "role": "generic",
+        "name": "GumroadSign upLog inAppleGoogle XStripeorEmailPasswordForgot your password?LoginLog in with a passkey"
+      },
+      {
+        "uia_id": "32b797d52c3748e995fff992ac3f7924",
+        "role": "button",
+        "name": "Login"
+      },
+      {
+        "uia_id": "2d1f5ab0d1c24ff6921e688a5a8560d4",
+        "role": "button",
+        "name": "Log in with a passkey"
+      }
+    ]
+  }
+}

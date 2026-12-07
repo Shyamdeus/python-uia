@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-12-07T09:17:42+00:00",
+  "requested_url": "https://discord.com/login",
+  "candidate_workflow": "login and community attachments",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://discord.com/login",
+  "inventory": {
+    "url": "https://discord.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "611e8ad86dc342dda90ff46aa767f1db",
+    "session_id": "c3ba7e99d1734e92af64fea94143991c",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}
