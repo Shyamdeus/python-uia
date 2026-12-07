@@ -45,6 +45,6 @@ Invoke-RestMethod $sessionUrl -Method Delete -Headers $headers
 
 The action result should have `status=verified` and evidence `visible_text`. Fetch `GET /v1/schema` with the bearer token for the complete OpenAPI schema.
 
-To run a workflow as a job, create a profile with `POST /v1/profiles`, then send the returned `profile_id`, a URL, and a list of role-and-name action steps to `POST /v1/jobs`. Click and press steps need explicit outcomes. Poll `GET /v1/jobs/{job_id}` for the result. For live inventory differences, connect to `/v1/sessions/{session_id}/pages/{page_id}/events` with a WebSocket client that can send the Authorization header.
+To run a workflow as a job, create a profile with `POST /v1/profiles`, then send the returned `profile_id`, a URL, and a list of role-and-name action steps to `POST /v1/jobs`. Click and press steps need explicit outcomes. An action can set `expect.visible_control` with a `role` and `name` to check for an in-viewport control by its accessible name. A workflow step can set `in_viewport: true` to resolve an in-viewport target when the same label appears elsewhere. Poll `GET /v1/jobs/{job_id}` for the result. For live inventory differences, connect to `/v1/sessions/{session_id}/pages/{page_id}/events` with a WebSocket client that can send the Authorization header.
 
 In the PowerShell session where you used `Start-Job`, stop the API with `Stop-Job -Id <id>`, using the job ID printed at startup.

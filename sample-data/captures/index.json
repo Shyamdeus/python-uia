@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-12-07T08:36:03+00:00",
+  "python_uia": "0.1.0a2",
+  "playwright": "1.65.3",
+  "chromium": "159.0.8154.6",
+  "mode": "headless, fresh anonymous session per site",
+  "sites": [
+    {
+      "site_id": "wikipedia",
+      "site": "Wikipedia",
+      "passed": true,
+      "verified_actions": 3,
+      "expected_lookup_errors": 0,
+      "report": "wikipedia/report.json"
+    },
+    {
+      "site_id": "python-docs",
+      "site": "Python Documentation",
+      "passed": true,
+      "verified_actions": 2,
+      "expected_lookup_errors": 1,
+      "report": "python-docs/report.json"
+    },
+    {
+      "site_id": "github",
+      "site": "GitHub",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 0,
+      "report": "github/report.json"
+    },
+    {
+      "site_id": "mdn",
+      "site": "MDN Web Docs",
+      "passed": true,
+      "verified_actions": 2,
+      "expected_lookup_errors": 0,
+      "report": "mdn/report.json"
+    },
+    {
+      "site_id": "stack-overflow",
+      "site": "Stack Overflow",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 1,
+      "report": "stack-overflow/report.json"
+    }
+  ]
+}

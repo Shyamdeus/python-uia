@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "site": "Python Documentation",
+  "requested_url": "https://docs.python.org/3.13/",
+  "captured_at_utc": "2026-12-07T08:36:07+00:00",
+  "coverage": "Deliberate ambiguity, explicit viewport disambiguation, and a versioned documentation link.",
+  "steps": [
+    {
+      "id": "detect-duplicate-search",
+      "operation": "find",
+      "target": {
+        "role": "searchbox",
+        "name": "Quick search"
+      },
+      "expected_error": "AMBIGUOUS_ELEMENT",
+      "outcome": "lookup_error",
+      "passed": true,
+      "error_code": "AMBIGUOUS_ELEMENT"
+    },
+    {
+      "id": "fill-header-search",
+      "operation": "fill",
+      "target": {
+        "role": "searchbox",
+        "name": "Quick search",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "73f19f7517614b97b0b398be5cd77f9b",
+        "session_id": "06449d00d6fc4d17be84b302f38bd993",
+        "page_id": "eba56472b8ce448193f390443ea0242c",
+        "frame_id": "b7c9473a14044622b79f17a7d621102f",
+        "document_epoch": "bd99dc1887d64abf89ee91da5e7a5ec3",
+        "role": "searchbox",
+        "name": "Quick search",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "fill"
+        ],
+        "bounds": {
+          "x": 945.375,
+          "y": 20.375,
+          "width": 151.0,
+          "height": 20.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "17d88dfc5b63401e881ead948b54ca6c",
+        "uia_id": "73f19f7517614b97b0b398be5cd77f9b",
+        "action": "fill",
+        "status": "verified",
+        "duration_ms": 93.4889999916777,
+        "revision": 1,
+        "evidence": [
+          "field_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://docs.python.org/3.13/"
+    },
+    {
+      "id": "open-library-reference",
+      "operation": "click",
+      "target": {
+        "role": "link",
+        "name": "Library reference"
+      },
+      "element": {
+        "uia_id": "b7319253712e47c7be6b8e25b8b7b51a",
+        "session_id": "06449d00d6fc4d17be84b302f38bd993",
+        "page_id": "eba56472b8ce448193f390443ea0242c",
+        "frame_id": "b7c9473a14044622b79f17a7d621102f",
+        "document_epoch": "bd99dc1887d64abf89ee91da5e7a5ec3",
+        "role": "link",
+        "name": "Library reference",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 395.1875,
+          "y": 427.203125,
+          "width": 153.734375,
+          "height": 27.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "434a3db9c3df45fd879c585be7cc6cf2",
+        "uia_id": "b7319253712e47c7be6b8e25b8b7b51a",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 219.70889996737242,
+        "revision": 1,
+        "evidence": [
+          "url"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://docs.python.org/3.13/library/index.html"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "controls_at_dom_content_loaded": 80,
+  "before": {
+    "url": "https://docs.python.org/3.13/",
+    "inventory": "before.jsonl",
+    "page_id": "eba56472b8ce448193f390443ea0242c",
+    "session_id": "06449d00d6fc4d17be84b302f38bd993",
+    "revision": 1,
+    "controls": 80,
+    "in_viewport": 51,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "combobox": 6,
+      "link": 70,
+      "searchbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "https://docs.python.org/3.13/library/index.html",
+    "inventory": "after.jsonl",
+    "page_id": "eba56472b8ce448193f390443ea0242c",
+    "session_id": "06449d00d6fc4d17be84b302f38bd993",
+    "revision": 2,
+    "controls": 305,
+    "in_viewport": 20,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "combobox": 6,
+      "link": 295,
+      "searchbox": 2
+    },
+    "skipped_frames": 0
+  }
+}

@@ -37,15 +37,15 @@ asyncio.run(main())
 
 ## How the engine works
 
-1. `goto()` opens the page. For a client-rendered app, use `wait_for(Expectation(visible_text="..."))` when a control appears later.
+1. `goto()` opens the page and returns the document's HTTP status when available. For a client-rendered app, use `wait_for(Expectation(visible_text="..."))` when a control appears later.
 2. `scan()` reads rendered native controls and accessibility cues across available frames and open shadow roots. It returns a typed inventory. A mutation observer marks a frame for rescanning when its DOM changes. Use `scan(fresh=True)` to refresh every frame on demand.
-3. `find()` matches a role, name, and optional scope. If two table rows say **Edit**, choose a scope such as `scope="beta"` based on the inventory.
+3. `find()` matches a role, name, and optional scope. If two table rows say **Edit**, choose a scope such as `scope="beta"` based on the inventory. Use `in_viewport=True` to distinguish a visible search field from an offscreen duplicate.
 4. The action verifies that the referenced control still exists and supports the operation. A unique stable key and matching control identity can preserve a reference when a framework replaces a node. References expire on navigation and belong to a single page and session.
-5. `fill()`, `select()`, and `check()` check the resulting control value. A click or key press can verify exact visible text, an exact URL, or both. Choose a postcondition specific to this action, such as a newly displayed confirmation or destination URL.
+5. `fill()`, `select()`, and `check()` check the resulting control value. A click or key press can verify exact visible text, an exact URL after `DOMContentLoaded`, or a rendered control with a given role and accessible name. Use `Expectation(visible_control=VisibleControl(role="link", name="See all JavaScript references"))` to verify the menu link in the MDN sample. Import `VisibleControl` from `python_uia`.
 
 A result can be `verified`, `executed` without a requested outcome, `unverified` when an attempted action has an uncertain result, or `failed` before dispatch. An unverified click may have changed the page. Inspect the page state before deciding whether to repeat it. The SDK never automatically replays actions.
 
-UIA IDs and reported rectangle coordinates refer to the document as scanned. Bounds for iframe controls use the iframe viewport. In-page styles, menus, and overlays can affect actionability after the scan, so action execution checks the live element.
+UIA IDs and reported rectangle coordinates refer to the document as scanned. Bounds for iframe controls use the iframe viewport. The scanner records transparent native selects if they receive pointer hits and marks them with `visually_rendered=False`. In-page styles, menus, and overlays can affect actionability after the scan, so action execution checks the live element.
 
 ## Work with named profiles
 

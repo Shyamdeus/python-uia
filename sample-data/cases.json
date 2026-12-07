@@ -1,0 +1,175 @@
+[
+  {
+    "id": "wikipedia",
+    "name": "Wikipedia",
+    "url": "https://www.wikipedia.org/",
+    "coverage": "A transparent native select, a labeled input, and a real search navigation.",
+    "steps": [
+      {
+        "id": "choose-language",
+        "operation": "select",
+        "target": {
+          "role": "combobox",
+          "in_viewport": true
+        },
+        "value": "en"
+      },
+      {
+        "id": "fill-search",
+        "operation": "fill",
+        "target": {
+          "role": "searchbox",
+          "name": "Search Wikipedia"
+        },
+        "value": "Python (programming language)"
+      },
+      {
+        "id": "open-result",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "Search"
+        },
+        "expect": {
+          "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+          "visible_text": "Python (programming language)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "python-docs",
+    "name": "Python Documentation",
+    "url": "https://docs.python.org/3.13/",
+    "coverage": "Deliberate ambiguity, explicit viewport disambiguation, and a versioned documentation link.",
+    "steps": [
+      {
+        "id": "detect-duplicate-search",
+        "operation": "find",
+        "target": {
+          "role": "searchbox",
+          "name": "Quick search"
+        },
+        "expected_error": "AMBIGUOUS_ELEMENT"
+      },
+      {
+        "id": "fill-header-search",
+        "operation": "fill",
+        "target": {
+          "role": "searchbox",
+          "name": "Quick search",
+          "in_viewport": true
+        },
+        "value": "asyncio"
+      },
+      {
+        "id": "open-library-reference",
+        "operation": "click",
+        "target": {
+          "role": "link",
+          "name": "Library reference"
+        },
+        "expect": {
+          "url": "https://docs.python.org/3.13/library/index.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "url": "https://github.com/python/cpython",
+    "ready": {
+      "visible_text": "README.rst"
+    },
+    "coverage": "A client-rendered repository file list and an initially offscreen link.",
+    "steps": [
+      {
+        "id": "find-file-combobox",
+        "operation": "find",
+        "target": {
+          "role": "combobox",
+          "name": "Go to file"
+        }
+      },
+      {
+        "id": "open-readme",
+        "operation": "click",
+        "target": {
+          "role": "link",
+          "name": "README.rst, (File)"
+        },
+        "expect": {
+          "url": "https://github.com/python/cpython/blob/main/README.rst"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mdn",
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web",
+    "coverage": "An icon button with a title and a menu with separate responsive labels.",
+    "steps": [
+      {
+        "id": "find-icon-button",
+        "operation": "find",
+        "target": {
+          "role": "button",
+          "name": "Search the site",
+          "in_viewport": true
+        }
+      },
+      {
+        "id": "expand-javascript-menu",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "JavaScript",
+          "in_viewport": true
+        },
+        "expect": {
+          "visible_control": {"role": "link", "name": "See all JavaScript references"}
+        }
+      },
+      {
+        "id": "open-javascript-reference",
+        "operation": "click",
+        "target": {
+          "role": "link",
+          "name": "JavaScript: Scripting language"
+        },
+        "expect": {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stack-overflow",
+    "name": "Stack Overflow",
+    "url": "https://stackoverflow.com/tags/python/info",
+    "coverage": "An editable ARIA combobox and duplicate links in distinct parts of a long page.",
+    "steps": [
+      {
+        "id": "detect-duplicate-tag-links",
+        "operation": "find",
+        "target": {
+          "role": "link",
+          "name": "show questions tagged 'python'"
+        },
+        "expected_error": "AMBIGUOUS_ELEMENT"
+      },
+      {
+        "id": "fill-search-field",
+        "operation": "fill",
+        "target": {
+          "role": "combobox",
+          "name": "Search",
+          "in_viewport": true
+        },
+        "value": "python list comprehension"
+      }
+    ]
+  }
+]

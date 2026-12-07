@@ -11,6 +11,7 @@ from .models import (
     Profile,
     SessionInfo,
     UIAError,
+    VisibleControl,
 )
 from .page import UIAPage
 from .runtime import UIA, Job, Session
@@ -32,4 +33,5 @@ __all__ = [
     "SessionInfo",
     "UIAError",
     "UIAPage",
+    "VisibleControl",
 ]

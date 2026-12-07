@@ -26,7 +26,7 @@ Each variant opens a fresh browser and warms up before collecting repeated measu
 
 ## Published alpha measurements
 
-The Windows run used Python 3.14, Playwright 1.65, and 75 measured repetitions after five warmups per browser and implementation.
+The original 0.1.0a1 Windows run used Python 3.14, Playwright 1.65, and 75 measured repetitions after five warmups per browser and implementation.
 
 | Python UIA browser mode | Initial scan p95 | Mutation update p95 | Verified actions |
 | --- | ---: | ---: | ---: |

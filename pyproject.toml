@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "python-uia"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Discover browser controls and run verified, session-scoped actions with Python."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -17,7 +17,7 @@ dependencies = [
 
 [project.optional-dependencies]
 persist = ["cryptography>=45", "keyring>=25.6,<26"]
-api = ["fastapi>=0.115,<1", "uvicorn>=0.34,<1"]
+api = ["anyio>=4,<5", "fastapi>=0.115,<1", "uvicorn>=0.34,<1"]
 dev = [
     "build>=1.2,<2",
     "httpx>=0.28,<1",

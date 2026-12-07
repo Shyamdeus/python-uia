@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "site": "Wikipedia",
+  "requested_url": "https://www.wikipedia.org/",
+  "captured_at_utc": "2026-12-07T08:36:03+00:00",
+  "coverage": "A transparent native select, a labeled input, and a real search navigation.",
+  "steps": [
+    {
+      "id": "choose-language",
+      "operation": "select",
+      "target": {
+        "role": "combobox",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "5a2dde05f7bd4debb2d3672378619449",
+        "session_id": "ab30730d33c047889a8151861bf26fe5",
+        "page_id": "9290b14e76c84a579ec5839e0f7ba1ab",
+        "frame_id": "efe8b2c280d745b6a760e7260fa35fc8",
+        "document_epoch": "315e4db8b67f4b41ac7f451046dc2cb2",
+        "role": "combobox",
+        "name": "en",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "select"
+        ],
+        "bounds": {
+          "x": 748.78125,
+          "y": 481.84375,
+          "width": 110.0,
+          "height": 24.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": false
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "8b9c3246bce64c32bbac62568eb62626",
+        "uia_id": "5a2dde05f7bd4debb2d3672378619449",
+        "action": "select",
+        "status": "verified",
+        "duration_ms": 85.10940009728074,
+        "revision": 1,
+        "evidence": [
+          "selected_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://www.wikipedia.org/"
+    },
+    {
+      "id": "fill-search",
+      "operation": "fill",
+      "target": {
+        "role": "searchbox",
+        "name": "Search Wikipedia"
+      },
+      "element": {
+        "uia_id": "022069ec016b4f26a2d259f1ef6858b2",
+        "session_id": "ab30730d33c047889a8151861bf26fe5",
+        "page_id": "9290b14e76c84a579ec5839e0f7ba1ab",
+        "frame_id": "efe8b2c280d745b6a760e7260fa35fc8",
+        "document_epoch": "315e4db8b67f4b41ac7f451046dc2cb2",
+        "role": "searchbox",
+        "name": "Search Wikipedia",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "fill"
+        ],
+        "bounds": {
+          "x": 414.90625,
+          "y": 471.84375,
+          "width": 394.1875,
+          "height": 44.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "8048de0cd1d64a7eb0420d7af7b7a1f0",
+        "uia_id": "022069ec016b4f26a2d259f1ef6858b2",
+        "action": "fill",
+        "status": "verified",
+        "duration_ms": 41.25969996675849,
+        "revision": 1,
+        "evidence": [
+          "field_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://www.wikipedia.org/"
+    },
+    {
+      "id": "open-result",
+      "operation": "click",
+      "target": {
+        "role": "button",
+        "name": "Search"
+      },
+      "element": {
+        "uia_id": "b957ae6b7639499d91d4ee08767f92d1",
+        "session_id": "ab30730d33c047889a8151861bf26fe5",
+        "page_id": "9290b14e76c84a579ec5839e0f7ba1ab",
+        "frame_id": "efe8b2c280d745b6a760e7260fa35fc8",
+        "document_epoch": "315e4db8b67f4b41ac7f451046dc2cb2",
+        "role": "button",
+        "name": "Search",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 809.09375,
+          "y": 471.84375,
+          "width": 56.0,
+          "height": 44.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "7c4ba32a4e194197897eb2ea8e24120c",
+        "uia_id": "b957ae6b7639499d91d4ee08767f92d1",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 1576.4939000364393,
+        "revision": 1,
+        "evidence": [
+          "visible_text",
+          "url"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "controls_at_dom_content_loaded": 33,
+  "before": {
+    "url": "https://www.wikipedia.org/",
+    "inventory": "before.jsonl",
+    "page_id": "9290b14e76c84a579ec5839e0f7ba1ab",
+    "session_id": "ab30730d33c047889a8151861bf26fe5",
+    "revision": 1,
+    "controls": 33,
+    "in_viewport": 17,
+    "visually_transparent": 1,
+    "role_counts": {
+      "button": 2,
+      "combobox": 1,
+      "link": 29,
+      "searchbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "inventory": "after.jsonl",
+    "page_id": "9290b14e76c84a579ec5839e0f7ba1ab",
+    "session_id": "ab30730d33c047889a8151861bf26fe5",
+    "revision": 2,
+    "controls": 1487,
+    "in_viewport": 78,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 15,
+      "link": 1471,
+      "searchbox": 1
+    },
+    "skipped_frames": 0
+  }
+}

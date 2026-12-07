@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Responsive controls</title>
+<style>
+    .short-label { display: none; }
+    .transparent-select { opacity: 0; }
+    #masked-language { pointer-events: none; }
+    footer { margin-top: 150vh; }
+    @media (max-width: 500px) {
+        .long-label { display: none; }
+        .short-label { display: inline; }
+    }
+</style>
+<form>
+    <input type="search" aria-label="Quick search">
+    <button type="button" id="open-menu">Open menu</button>
+    <div id="menu" hidden>
+        <a href="/frame.html" aria-label="See all JavaScript references">See all</a>
+    </div>
+    <a href="/navigation-check.html">Open delayed page</a>
+    <button type="button"><span class="long-label">JavaScript</span><span class="short-label">JS</span><span aria-hidden="true">!</span></button>
+    <button type="button" title="Search the site">
+        <svg aria-hidden="true" width="14" height="14"><title>Decorative icon</title><circle cx="7" cy="7" r="5"/></svg>
+    </button>
+    <button type="button" aria-labelledby="hidden-label">Unused visible text</button>
+    <span id="hidden-label" hidden>Accessible label</span>
+    <span>Search language</span>
+    <select class="transparent-select" aria-label="Search language">
+        <option value="en">English</option>
+        <option value="es">Spanish</option>
+    </select>
+    <select id="masked-language" class="transparent-select" aria-label="Masked language">
+        <option value="en">English</option>
+    </select>
+</form>
+<footer><input type="search" aria-label="Quick search"></footer>
+<script>
+    document.getElementById("open-menu").onclick = () => {
+        document.getElementById("menu").hidden = false;
+    };
+</script>

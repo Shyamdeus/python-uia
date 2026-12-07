@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "site": "Stack Overflow",
+  "requested_url": "https://stackoverflow.com/tags/python/info",
+  "captured_at_utc": "2026-12-07T08:36:14+00:00",
+  "coverage": "An editable ARIA combobox and duplicate links in distinct parts of a long page.",
+  "steps": [
+    {
+      "id": "detect-duplicate-tag-links",
+      "operation": "find",
+      "target": {
+        "role": "link",
+        "name": "show questions tagged 'python'"
+      },
+      "expected_error": "AMBIGUOUS_ELEMENT",
+      "outcome": "lookup_error",
+      "passed": true,
+      "error_code": "AMBIGUOUS_ELEMENT"
+    },
+    {
+      "id": "fill-search-field",
+      "operation": "fill",
+      "target": {
+        "role": "combobox",
+        "name": "Search",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "0d1e046d843a4481abb983267743b94b",
+        "session_id": "4fe455b26a5c40539783d7685489e465",
+        "page_id": "8728024defb340ecb898dc96740fcfa6",
+        "frame_id": "dfa6b0c54e2c4701860570d217eaf16c",
+        "document_epoch": "133ca3da558c4bdca0cb66ce5418e83f",
+        "role": "combobox",
+        "name": "Search",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "fill"
+        ],
+        "bounds": {
+          "x": 462.984375,
+          "y": 12.703125,
+          "width": 584.34375,
+          "height": 32.59375
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "37ee2391ce6f42aabcaf1bf7819603a2",
+        "uia_id": "0d1e046d843a4481abb983267743b94b",
+        "action": "fill",
+        "status": "verified",
+        "duration_ms": 209.04579991474748,
+        "revision": 2,
+        "evidence": [
+          "field_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://stackoverflow.com/tags/python/info"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "controls_at_dom_content_loaded": 329,
+  "before": {
+    "url": "https://stackoverflow.com/tags/python/info",
+    "inventory": "before.jsonl",
+    "page_id": "8728024defb340ecb898dc96740fcfa6",
+    "session_id": "4fe455b26a5c40539783d7685489e465",
+    "revision": 1,
+    "controls": 329,
+    "in_viewport": 53,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 3,
+      "combobox": 1,
+      "link": 325
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "https://stackoverflow.com/tags/python/info",
+    "inventory": "after.jsonl",
+    "page_id": "8728024defb340ecb898dc96740fcfa6",
+    "session_id": "4fe455b26a5c40539783d7685489e465",
+    "revision": 2,
+    "controls": 334,
+    "in_viewport": 58,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 6,
+      "combobox": 1,
+      "generic": 1,
+      "link": 326
+    },
+    "skipped_frames": 0
+  }
+}

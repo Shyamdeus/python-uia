@@ -23,6 +23,7 @@ class Candidate(TypedDict):
     bounds: dict[str, float]
     in_viewport: bool
     hit_testable: bool | None
+    visually_rendered: bool
 
 
 @dataclass(frozen=True)
@@ -152,6 +153,7 @@ class Registry:
                 bounds=Bounds.model_validate(row["bounds"]),
                 in_viewport=row["in_viewport"],
                 hit_testable=row["hit_testable"],
+                visually_rendered=row["visually_rendered"],
             )
             entries[element.uia_id] = Entry(element, row)
         state.entries = entries

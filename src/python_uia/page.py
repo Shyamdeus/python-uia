@@ -18,6 +18,7 @@ from .models import (
     Inventory,
     InventoryDiff,
     UIAError,
+    VisibleControl,
 )
 from .registry import Registry
 
@@ -47,14 +48,17 @@ class UIAPage:
         if self._closed or self._page.is_closed():
             raise UIAError(ErrorCode.PAGE_CLOSED, "This page is closed.")
 
-    async def goto(self, url: str) -> None:
+    async def goto(self, url: str) -> int | None:
         location = urlsplit(url)
         if location.scheme not in ("http", "https") or not location.hostname:
             raise ValueError("Navigation requires an HTTP or HTTPS URL.")
         async with self._operation:
             self._ensure_open()
             try:
-                await self._page.goto(url, wait_until="domcontentloaded", timeout=self._timeout_ms)
+                response = await self._page.goto(
+                    url, wait_until="domcontentloaded", timeout=self._timeout_ms
+                )
+                return response.status if response is not None else None
             except BrowserTimeout as exc:
                 raise UIAError(ErrorCode.ACTION_TIMEOUT, "Navigation timed out.") from exc
             except Error as exc:
@@ -75,20 +79,23 @@ class UIAPage:
         role: str | None = None,
         name: str | None = None,
         scope: str | None = None,
+        in_viewport: bool | None = None,
     ) -> Element:
         if role is None and name is None and scope is None:
             raise ValueError("Provide a role, name, or scope.")
-        inventory = await self.scan()
+        inventory = await self.scan(fresh=in_viewport is not None)
         matches = [
             item
             for item in inventory.elements
             if (role is None or item.role == role)
             and (name is None or item.name == name)
             and (scope is None or item.scope == scope)
+            and (in_viewport is None or item.in_viewport == in_viewport)
         ]
         if len(matches) > 1:
             raise UIAError(
-                ErrorCode.AMBIGUOUS_ELEMENT, "Several controls match. Supply a narrower scope."
+                ErrorCode.AMBIGUOUS_ELEMENT,
+                "Several controls match. Refine the scope or viewport filter.",
             )
         if not matches:
             raise UIAError(ErrorCode.ELEMENT_NOT_FOUND, "No actionable control matches.")
@@ -106,19 +113,46 @@ class UIAPage:
                 ) from exc
 
     async def _verify(self, expected: Expectation) -> None:
-        text = expected.visible_text
         while True:
             self._ensure_open()
+            if expected.url is not None and self.url == expected.url:
+                # Wait beyond URL commitment so the next scan has a parsed document.
+                await self._page.wait_for_load_state("domcontentloaded", timeout=0)
             right_url = expected.url is None or self.url == expected.url
-            if right_url:
-                if text is None:
-                    return
-                for frame in self._page.frames:
-                    with suppress(Error):
-                        visible = frame.get_by_text(text, exact=True).filter(visible=True)
-                        if await visible.count():
-                            return
+            if right_url and await self._meets_visible_conditions(expected):
+                return
             await asyncio.sleep(0.05)
+
+    async def _meets_visible_conditions(self, expected: Expectation) -> bool:
+        if expected.visible_control is not None and not await self._has_visible_control(
+            expected.visible_control
+        ):
+            return False
+        text = expected.visible_text
+        if text is None:
+            return True
+        for frame in self._page.frames:
+            with suppress(Error):
+                visible = frame.get_by_text(text, exact=True).filter(visible=True)
+                if await visible.count():
+                    return True
+        return False
+
+    async def _has_visible_control(self, control: VisibleControl) -> bool:
+        try:
+            inventory = await self._registry.scan(fresh=False)
+        except UIAError as error:
+            if error.code != ErrorCode.SCAN_FAILED:
+                raise
+            return False
+        return any(
+            item.role == control.role
+            and item.name == control.name
+            and (control.scope is None or item.scope == control.scope)
+            and item.in_viewport
+            and item.visually_rendered
+            for item in inventory.elements
+        )
 
     async def changes(self, *, interval: float = 0.25) -> AsyncIterator[InventoryDiff]:
         if interval <= 0:
@@ -207,6 +241,8 @@ class UIAPage:
                                 evidence.append("visible_text")
                             if expect.url is not None:
                                 evidence.append("url")
+                            if expect.visible_control is not None:
+                                evidence.append("visible_control")
                         status = "verified" if evidence else "executed"
                     finally:
                         with suppress(Error):

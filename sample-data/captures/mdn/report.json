@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "site": "MDN Web Docs",
+  "requested_url": "https://developer.mozilla.org/en-US/docs/Web",
+  "captured_at_utc": "2026-12-07T08:36:12+00:00",
+  "coverage": "An icon button with a title and a menu with separate responsive labels.",
+  "steps": [
+    {
+      "id": "find-icon-button",
+      "operation": "find",
+      "target": {
+        "role": "button",
+        "name": "Search the site",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "f8b611e26c23479ab4acda1bfc08935f",
+        "session_id": "e19d1baf57fe4eec83699f693a5bd68a",
+        "page_id": "14c661f22ac2482297226330599b00ee",
+        "frame_id": "bcce476c022449be8c44b25591bfff1a",
+        "document_epoch": "dcc3ae76e2824e52b1e61f60bf4a17aa",
+        "role": "button",
+        "name": "Search the site",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 1119.0,
+          "y": 107.0,
+          "width": 80.0,
+          "height": 34.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "found",
+      "passed": true
+    },
+    {
+      "id": "expand-javascript-menu",
+      "operation": "click",
+      "target": {
+        "role": "button",
+        "name": "JavaScript",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "6c0ffbd5dd664eab8be1978dd8bde780",
+        "session_id": "e19d1baf57fe4eec83699f693a5bd68a",
+        "page_id": "14c661f22ac2482297226330599b00ee",
+        "frame_id": "bcce476c022449be8c44b25591bfff1a",
+        "document_epoch": "dcc3ae76e2824e52b1e61f60bf4a17aa",
+        "role": "button",
+        "name": "JavaScript",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 366.921875,
+          "y": 105.5,
+          "width": 121.890625,
+          "height": 37.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "c4393ca28c744cb79bfd02c7f9f56e4e",
+        "uia_id": "6c0ffbd5dd664eab8be1978dd8bde780",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 191.73070008400828,
+        "revision": 2,
+        "evidence": [
+          "visible_control"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://developer.mozilla.org/en-US/docs/Web"
+    },
+    {
+      "id": "open-javascript-reference",
+      "operation": "click",
+      "target": {
+        "role": "link",
+        "name": "JavaScript: Scripting language"
+      },
+      "element": {
+        "uia_id": "0a740cb7394f41548a84d113733c409d",
+        "session_id": "e19d1baf57fe4eec83699f693a5bd68a",
+        "page_id": "14c661f22ac2482297226330599b00ee",
+        "frame_id": "bcce476c022449be8c44b25591bfff1a",
+        "document_epoch": "dcc3ae76e2824e52b1e61f60bf4a17aa",
+        "role": "link",
+        "name": "JavaScript: Scripting language",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 227.984375,
+          "y": 155.6875,
+          "width": 229.46875,
+          "height": 20.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "c22b2048de1a49fbb14fca9c5a1e067a",
+        "uia_id": "0a740cb7394f41548a84d113733c409d",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 299.60260004736483,
+        "revision": 2,
+        "evidence": [
+          "url"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "controls_at_dom_content_loaded": 108,
+  "before": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web",
+    "inventory": "before.jsonl",
+    "page_id": "14c661f22ac2482297226330599b00ee",
+    "session_id": "e19d1baf57fe4eec83699f693a5bd68a",
+    "revision": 1,
+    "controls": 108,
+    "in_viewport": 33,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 13,
+      "link": 94,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "inventory": "after.jsonl",
+    "page_id": "14c661f22ac2482297226330599b00ee",
+    "session_id": "e19d1baf57fe4eec83699f693a5bd68a",
+    "revision": 3,
+    "controls": 160,
+    "in_viewport": 53,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 24,
+      "link": 135,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  }
+}

@@ -60,6 +60,7 @@ class Element(BaseModel):
     bounds: Bounds
     in_viewport: bool
     hit_testable: bool | None
+    visually_rendered: bool = True
 
 
 class Inventory(BaseModel):
@@ -81,16 +82,25 @@ class InventoryDiff(BaseModel):
     removed: tuple[str, ...]
 
 
+class VisibleControl(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    role: str = Field(min_length=1, max_length=80)
+    name: str = Field(min_length=1, max_length=240)
+    scope: str | None = Field(default=None, max_length=240)
+
+
 class Expectation(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
     visible_text: str | None = Field(default=None, min_length=1, max_length=500)
     url: str | None = Field(default=None, min_length=1, max_length=2048)
+    visible_control: VisibleControl | None = None
 
     @model_validator(mode="after")
     def validate_conditions(self) -> "Expectation":
-        if self.visible_text is None and self.url is None:
-            raise ValueError("Provide visible_text, url, or both.")
+        if self.visible_text is None and self.url is None and self.visible_control is None:
+            raise ValueError("Provide visible_text, url, or visible_control.")
         return self
 
 

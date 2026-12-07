@@ -2,7 +2,7 @@
 
 ## Alpha status
 
-Version 0.1.0a1 includes the browser foundation, DOM scanner, verified actions, frame and open shadow-root inspection, named session profiles, CLI, and authenticated local API. Six runnable framework fixtures cover the current compatibility examples. See the [verification and benchmark guide](benchmarks/README.md) for test coverage and results.
+Version 0.1.0a2 includes the browser foundation, DOM scanner, verified actions, frame and open shadow-root inspection, named session profiles, CLI, and authenticated local API. Six runnable framework fixtures and five anonymous public-site workflows cover the current compatibility examples. See the [public-site sample data](sample-data/README.md) and [benchmark guide](benchmarks/README.md) for results.
 
 The milestones below retain the original acceptance targets. Broader framework and UI-library coverage, headed benchmark runs, full persistent browser profiles, and optional MCP, desktop, and vision work remain roadmap items.
 

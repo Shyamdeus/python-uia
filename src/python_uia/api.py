@@ -1,9 +1,10 @@
-import asyncio
 from collections.abc import AsyncIterator
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, suppress
+from importlib.metadata import version
 from secrets import compare_digest
 from typing import Annotated, Literal
 
+from anyio import create_task_group
 from fastapi import (
     APIRouter,
     Depends,
@@ -75,6 +76,7 @@ class Step(Command):
     role: str
     name: str
     scope: str | None = None
+    in_viewport: bool | None = None
 
     @model_validator(mode="after")
     def validate_workflow_step(self) -> "Step":
@@ -142,7 +144,7 @@ def create_app(runtime: UIA, *, token: str) -> FastAPI:
 
     app = FastAPI(
         title="Python UIA",
-        version="0.1.0a1",
+        version=version("python-uia"),
         lifespan=lifespan,
         docs_url=None,
         redoc_url=None,
@@ -237,7 +239,9 @@ def create_app(runtime: UIA, *, token: str) -> FastAPI:
                 await page.wait_for(body.ready)
             results: list[ActionResult] = []
             for step in body.steps:
-                element = await page.find(role=step.role, name=step.name, scope=step.scope)
+                element = await page.find(
+                    role=step.role, name=step.name, scope=step.scope, in_viewport=step.in_viewport
+                )
                 result = await execute(page, element.uia_id, step)
                 results.append(result.require_verified())
             return results
@@ -275,30 +279,29 @@ def create_app(runtime: UIA, *, token: str) -> FastAPI:
             return
         await socket.accept()
 
-        async def send_changes() -> None:
-            async for change in page.changes():
-                await socket.send_json(change.model_dump(mode="json"))
+        async with create_task_group() as tasks:
 
-        async def listen_for_disconnect() -> None:
-            while (await socket.receive())["type"] != "websocket.disconnect":
-                continue
+            async def send_changes() -> None:
+                close_code = 1000
+                try:
+                    try:
+                        async for change in page.changes():
+                            await socket.send_json(change.model_dump(mode="json"))
+                    except UIAError:
+                        close_code = 1011
+                    with suppress(WebSocketDisconnect):
+                        await socket.close(code=close_code)
+                except WebSocketDisconnect:
+                    return
+                finally:
+                    tasks.cancel_scope.cancel()
 
-        stream = asyncio.create_task(send_changes())
-        listener = asyncio.create_task(listen_for_disconnect())
-        try:
-            done, _ = await asyncio.wait((stream, listener), return_when=asyncio.FIRST_COMPLETED)
-            if stream in done:
-                stream.result()
-                if listener not in done:
-                    await socket.close()
-        except WebSocketDisconnect:
-            return
-        except UIAError:
-            await socket.close(code=1011)
-        finally:
-            stream.cancel()
-            listener.cancel()
-            await asyncio.gather(stream, listener, return_exceptions=True)
+            tasks.start_soon(send_changes)
+            try:
+                while (await socket.receive())["type"] != "websocket.disconnect":
+                    continue
+            finally:
+                tasks.cancel_scope.cancel()
 
     app.include_router(routes)
     return app

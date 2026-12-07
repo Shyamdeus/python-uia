@@ -11,7 +11,7 @@
     const observers = new Map();
     let nextToken = 0;
     let dirty = true;
-    let last = null;
+    let scannedViewport = null;
     const invalidate = () => { dirty = true; };
     const normalize = (value) => (value || "").replace(/\s+/g, " ").trim().slice(0, 240);
     const attr = (el, name) => el.getAttribute(name) || "";
@@ -60,24 +60,45 @@
         }
     }
 
-    function labelText(element) {
-        if (!element) return "";
-        const editable = "input, select, textarea, [contenteditable]:not([contenteditable='false'])";
-        const walk = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+    function hiddenForName(element) {
+        const style = getComputedStyle(element);
+        return attr(element, "aria-hidden") === "true" || style.display === "none" ||
+            style.visibility === "hidden" || style.visibility === "collapse" ||
+            style.contentVisibility === "hidden";
+    }
+
+    function labelText(element, includeHidden = false) {
+        const excluded = "input, select, textarea, script, style, [contenteditable]:not([contenteditable='false'])";
+        if (!element || element.closest(excluded) || (!includeHidden && hiddenForName(element))) return "";
+        const walk = document.createTreeWalker(element, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+            acceptNode(node) {
+                if (node.nodeType === Node.TEXT_NODE) return NodeFilter.FILTER_ACCEPT;
+                if (node.matches(excluded) || (!includeHidden && hiddenForName(node))) {
+                    return NodeFilter.FILTER_REJECT;
+                }
+                return NodeFilter.FILTER_SKIP;
+            },
+        });
         const parts = [];
-        for (let node = walk.nextNode(); node; node = walk.nextNode()) {
-            if (!node.parentElement?.closest(editable)) parts.push(node.textContent);
-        }
+        for (let node = walk.nextNode(); node; node = walk.nextNode()) parts.push(node.textContent);
         return parts.join("");
+    }
+
+    function referencedText(element) {
+        for (let node = element; node; node = parent(node)) {
+            if (hiddenForName(node)) return labelText(element, true);
+        }
+        return labelText(element);
     }
 
     function nameOf(el, role) {
         const root = el.getRootNode();
         const references = attr(el, "aria-labelledby").split(/\s+/).filter(Boolean);
-        const labelled = references.map((id) => labelText(root.getElementById(id))).join(" ");
-        const labels = Array.from(el.labels || [], labelText).join(" ");
-        const title = attr(el, "title");
-        const explicit = normalize(labelled || attr(el, "aria-label") || labels || attr(el, "alt"));
+        const labelled = references.map((id) => referencedText(root.getElementById(id))).join(" ");
+        const labels = Array.from(el.labels || [], (label) => referencedText(label)).join(" ");
+        const title = normalize(attr(el, "title"));
+        const explicit = normalize(labelled) || normalize(attr(el, "aria-label")) ||
+            normalize(labels) || normalize(attr(el, "alt"));
         if (explicit) return explicit;
         if (el.isContentEditable || textRoles.has(role) || (el.localName === "input" && role !== "button")) {
             return normalize(title || attr(el, "placeholder"));
@@ -86,7 +107,7 @@
             const defaults = { submit: "Submit", reset: "Reset" };
             return normalize(attr(el, "value") || title || defaults[el.type]);
         }
-        return normalize(labelText(el) || title);
+        return normalize(labelText(el)) || title;
     }
 
     function scopeOf(el) {
@@ -115,10 +136,7 @@
             if (cursor.hidden || cursor.inert || attr(cursor, "aria-hidden") === "true" ||
                 attr(cursor, "aria-disabled") === "true") return false;
         }
-        return el.checkVisibility({
-            checkOpacity: true,
-            checkVisibilityCSS: true,
-        });
+        return el.checkVisibility({ checkVisibilityCSS: true });
     }
 
     function capabilitiesOf(el, role) {
@@ -142,6 +160,10 @@
         const role = roleOf(el) || "generic";
         const capabilities = capabilitiesOf(el, role);
         if (!capabilities.length || !isAvailable(el)) return null;
+        const visuallyRendered = el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true });
+        const state = stateOf(el);
+        // Some styled selects place a transparent native field over visible artwork.
+        if (!visuallyRendered && (el.localName !== "select" || !state.hit_testable)) return null;
         const name = nameOf(el, role);
         const scope = scopeOf(el);
         const stable = [
@@ -152,7 +174,7 @@
             el.localName, el.type || "", role, name, scope, attr(el, "name"),
             attr(el, "href"), capabilities,
         ]);
-        return { role, name, scope, capabilities, stable, fingerprint };
+        return { role, name, scope, capabilities, stable, fingerprint, visually_rendered: visuallyRendered, ...state };
     }
 
     function stateOf(el) {
@@ -186,7 +208,8 @@
     }
 
     function scan(force) {
-        if (!force && !dirty && last) return null;
+        const viewport = [innerWidth, innerHeight, scrollX, scrollY].join(":");
+        if (!force && !dirty && scannedViewport === viewport) return null;
         dirty = false;
         const rows = [];
         const roots = [document];
@@ -205,7 +228,7 @@
                 }
                 nodes.set(token, new WeakRef(el));
                 activeTokens.add(token);
-                rows.push({ token, ...identity, ...stateOf(el) });
+                rows.push({ token, ...identity });
             }
         }
         const activeRoots = new Set(roots);
@@ -215,7 +238,7 @@
         for (const token of nodes.keys()) {
             if (!activeTokens.has(token)) nodes.delete(token);
         }
-        last = rows;
+        scannedViewport = viewport;
         return rows;
     }
 
@@ -232,7 +255,7 @@
             window.removeEventListener("resize", invalidate);
             for (const [root, observer] of observers) unwatch(root, observer);
             nodes.clear();
-            last = null;
+            scannedViewport = null;
         },
     };
 }
