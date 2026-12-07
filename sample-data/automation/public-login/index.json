@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-12-07T09:29:49+00:00",
+  "python_uia": "0.1.0a3",
+  "playwright": "1.65.3",
+  "chromium": "159.0.8154.6",
+  "mode": "headless, fresh anonymous session per site",
+  "sites": [
+    {
+      "site_id": "instagram",
+      "site": "Instagram",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 0,
+      "report": "instagram/report.json"
+    },
+    {
+      "site_id": "facebook",
+      "site": "Facebook",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 0,
+      "report": "facebook/report.json"
+    },
+    {
+      "site_id": "linkedin",
+      "site": "LinkedIn",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 0,
+      "report": "linkedin/report.json"
+    },
+    {
+      "site_id": "youtube-studio",
+      "site": "YouTube Studio",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 0,
+      "report": "youtube-studio/report.json"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "url": "https://www.instagram.com/accounts/login/",
+    "ready": {
+      "visible_control": {
+        "role": "textbox",
+        "name": "Mobile number, username or email"
+      }
+    },
+    "coverage": "Verify a synthetic identifier in the real public login field. The form remains unsubmitted.",
+    "steps": [
+      {
+        "id": "fill-login-identifier",
+        "operation": "fill",
+        "target": {
+          "role": "textbox",
+          "name": "Mobile number, username or email",
+          "in_viewport": true
+        },
+        "value": "uia-demo@example.invalid"
+      }
+    ]
+  },
+  {
+    "id": "facebook",
+    "name": "Facebook",
+    "url": "https://www.facebook.com/login/",
+    "ready": {
+      "visible_control": {
+        "role": "textbox",
+        "name": "மின்னஞ்சல் அல்லது மொபைல் எண்"
+      }
+    },
+    "coverage": "Verify a synthetic identifier in the real public login field. The form remains unsubmitted.",
+    "steps": [
+      {
+        "id": "fill-login-identifier",
+        "operation": "fill",
+        "target": {
+          "role": "textbox",
+          "name": "மின்னஞ்சல் அல்லது மொபைல் எண்",
+          "in_viewport": true
+        },
+        "value": "uia-demo@example.invalid"
+      }
+    ]
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/login",
+    "ready": {
+      "visible_control": {
+        "role": "textbox",
+        "name": "Email or phone"
+      }
+    },
+    "coverage": "Verify a synthetic identifier in the real public login field. The form remains unsubmitted.",
+    "steps": [
+      {
+        "id": "fill-login-identifier",
+        "operation": "fill",
+        "target": {
+          "role": "textbox",
+          "name": "Email or phone",
+          "in_viewport": true
+        },
+        "value": "uia-demo@example.invalid"
+      }
+    ]
+  },
+  {
+    "id": "youtube-studio",
+    "name": "YouTube Studio",
+    "url": "https://studio.youtube.com/",
+    "ready": {
+      "visible_control": {
+        "role": "textbox",
+        "name": "Email or phone"
+      }
+    },
+    "coverage": "Verify a synthetic identifier in the real public login field. The form remains unsubmitted.",
+    "steps": [
+      {
+        "id": "fill-login-identifier",
+        "operation": "fill",
+        "target": {
+          "role": "textbox",
+          "name": "Email or phone",
+          "in_viewport": true
+        },
+        "value": "uia-demo@example.invalid"
+      }
+    ]
+  }
+]

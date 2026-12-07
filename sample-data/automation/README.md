@@ -26,6 +26,8 @@ Python UIA attempted **148 distinct services** in fresh anonymous Chromium sessi
 | X | The login URL returned HTTP 403 in this run. [Report](captures/x/report.json) |
 | TikTok | Navigation to the creator upload URL failed in this run. [Report](captures/tiktok/report.json) |
 
+A follow-up run verified entry of a synthetic account identifier in the real Instagram, Facebook, LinkedIn, and YouTube Studio login fields. Each run ended with the identifier field filled and the form unsubmitted. [Four verified login-field checks](public-login/index.json) · [Runnable recipes](login-cases.json)
+
 The live catalog checks public entry pages. A scan can find fields, links, or an access prompt. Signed-in behavior needs its own test with a designated account. The candidate-workflow column describes why a service was selected. The English signal matches in a report are hints for reading the inventory, so confirm a control's role and capability before acting. For example, Instagram's reference to contact uploading is a help link.
 
 For a live run, use the site's rendered locale and wait for its known readiness signal before acting. Use exact role and name with a scope or viewport filter if several controls match. Treat HTTP errors and unresolved sign-in pages as stopping points. Creator platforms describe their signed-in flows in their own documentation. [Meta Business Suite posts and stories](https://en-gb.facebook.com/business/learn/lessons/introduction-meta-business-suite) · [YouTube Studio upload flow](https://support.google.com/youtube/answer/57407)
@@ -44,6 +46,7 @@ From the repository root, install the package and Chromium. Select the services 
 uv sync
 uv run playwright install chromium
 uv run python sample-data/scan_catalog.py --site instagram --site youtube-studio --settle-ms 1600 --output live-site-replay/social
+uv run python sample-data/capture.py --cases sample-data/automation/login-cases.json --output live-site-replay/login-fields
 uv run python sample-data/social_demo.py --output live-site-replay/local-demo.json
 ```
 

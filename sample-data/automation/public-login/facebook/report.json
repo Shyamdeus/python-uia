@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "site": "Facebook",
+  "requested_url": "https://www.facebook.com/login/",
+  "captured_at_utc": "2026-12-07T09:29:51+00:00",
+  "coverage": "Verify a synthetic identifier in the real public login field. The form remains unsubmitted.",
+  "steps": [
+    {
+      "id": "fill-login-identifier",
+      "operation": "fill",
+      "target": {
+        "role": "textbox",
+        "name": "மின்னஞ்சல் அல்லது மொபைல் எண்",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "c6b84fb1621c47d8a45314dea19a903a",
+        "session_id": "982048afab9a4c9a9df9ca12025bb41a",
+        "page_id": "407392aedc014dbd877f9ecacfd94ced",
+        "frame_id": "c7f72d65a7ea4c799f9f831a06151478",
+        "document_epoch": "0da70659c80b4b1982dbdb4ce630afa5",
+        "role": "textbox",
+        "name": "மின்னஞ்சல் அல்லது மொபைல் எண்",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "fill"
+        ],
+        "bounds": {
+          "x": 707.0,
+          "y": 214.0,
+          "width": 506.0,
+          "height": 38.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "f3ee716356d74fa1b6e7e6688f2db532",
+        "uia_id": "c6b84fb1621c47d8a45314dea19a903a",
+        "action": "fill",
+        "status": "verified",
+        "duration_ms": 70.42980007827282,
+        "revision": 1,
+        "evidence": [
+          "field_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://www.facebook.com/login/"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "controls_at_dom_content_loaded": 37,
+  "before": {
+    "url": "https://www.facebook.com/login/",
+    "inventory": "before.jsonl",
+    "page_id": "407392aedc014dbd877f9ecacfd94ced",
+    "session_id": "982048afab9a4c9a9df9ca12025bb41a",
+    "revision": 1,
+    "controls": 37,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 34,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "https://www.facebook.com/login/",
+    "inventory": "after.jsonl",
+    "page_id": "407392aedc014dbd877f9ecacfd94ced",
+    "session_id": "982048afab9a4c9a9df9ca12025bb41a",
+    "revision": 1,
+    "controls": 37,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 34,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  }
+}

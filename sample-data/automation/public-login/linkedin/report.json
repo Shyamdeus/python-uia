@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "site": "LinkedIn",
+  "requested_url": "https://www.linkedin.com/login",
+  "captured_at_utc": "2026-12-07T09:29:53+00:00",
+  "coverage": "Verify a synthetic identifier in the real public login field. The form remains unsubmitted.",
+  "steps": [
+    {
+      "id": "fill-login-identifier",
+      "operation": "fill",
+      "target": {
+        "role": "textbox",
+        "name": "Email or phone",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "102c0b6a7c1540eabd4339e3a15fd4a0",
+        "session_id": "d3fadad196eb4807969ebdffe0cb2400",
+        "page_id": "3b67d919ed4341918fce7c33b9e0543b",
+        "frame_id": "3950f95941c141a5be2bd94875967d09",
+        "document_epoch": "1ce05bad41f94b5e930696ad7b253aa4",
+        "role": "textbox",
+        "name": "Email or phone",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "fill"
+        ],
+        "bounds": {
+          "x": 440.0,
+          "y": 396.75,
+          "width": 400.0,
+          "height": 48.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "2b20f02e9907424aa54a4b82046a4113",
+        "uia_id": "102c0b6a7c1540eabd4339e3a15fd4a0",
+        "action": "fill",
+        "status": "verified",
+        "duration_ms": 422.64060000889003,
+        "revision": 1,
+        "evidence": [
+          "field_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://www.linkedin.com/login/"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "controls_at_dom_content_loaded": 20,
+  "before": {
+    "url": "https://www.linkedin.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "3b67d919ed4341918fce7c33b9e0543b",
+    "session_id": "d3fadad196eb4807969ebdffe0cb2400",
+    "revision": 1,
+    "controls": 20,
+    "in_viewport": 13,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 6,
+      "link": 12,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "https://www.linkedin.com/login/",
+    "inventory": "after.jsonl",
+    "page_id": "3b67d919ed4341918fce7c33b9e0543b",
+    "session_id": "d3fadad196eb4807969ebdffe0cb2400",
+    "revision": 2,
+    "controls": 22,
+    "in_viewport": 15,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 6,
+      "generic": 2,
+      "link": 12,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  }
+}

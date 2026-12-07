@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "site": "YouTube Studio",
+  "requested_url": "https://studio.youtube.com/",
+  "captured_at_utc": "2026-12-07T09:29:55+00:00",
+  "coverage": "Verify a synthetic identifier in the real public login field. The form remains unsubmitted.",
+  "steps": [
+    {
+      "id": "fill-login-identifier",
+      "operation": "fill",
+      "target": {
+        "role": "textbox",
+        "name": "Email or phone",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "e7bcac739e5d49cb9b337b6d680a1108",
+        "session_id": "9426d8310ea0480ba497cbf95ccd904f",
+        "page_id": "86bc2156f74e4f24bc38595a72fc37ec",
+        "frame_id": "d81a95817d98491ebb30a51d5886db46",
+        "document_epoch": "7ef22498ba5d4a2e85b98242c8b78a78",
+        "role": "textbox",
+        "name": "Email or phone",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "fill"
+        ],
+        "bounds": {
+          "x": 456.0,
+          "y": 293.984375,
+          "width": 368.0,
+          "height": 56.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "155e19da25e043c48553602399ad5b7b",
+        "uia_id": "e7bcac739e5d49cb9b337b6d680a1108",
+        "action": "fill",
+        "status": "verified",
+        "duration_ms": 51.34760006330907,
+        "revision": 1,
+        "evidence": [
+          "field_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://accounts.google.com/v3/signin/identifier"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "controls_at_dom_content_loaded": 9,
+  "before": {
+    "url": "https://accounts.google.com/v3/signin/identifier",
+    "inventory": "before.jsonl",
+    "page_id": "86bc2156f74e4f24bc38595a72fc37ec",
+    "session_id": "9426d8310ea0480ba497cbf95ccd904f",
+    "revision": 1,
+    "controls": 9,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "combobox": 1,
+      "link": 6,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "https://accounts.google.com/v3/signin/identifier",
+    "inventory": "after.jsonl",
+    "page_id": "86bc2156f74e4f24bc38595a72fc37ec",
+    "session_id": "9426d8310ea0480ba497cbf95ccd904f",
+    "revision": 1,
+    "controls": 9,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "combobox": 1,
+      "link": 6,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  }
+}

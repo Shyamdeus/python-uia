@@ -150,10 +150,17 @@ async def capture_site(uia: UIA, case: Case, output: Path) -> dict[str, object]:
         try:
             status = await page.goto(case.url)
             report["initial_http_status"] = status
-            initial = await page.scan(fresh=True)
-            report["controls_at_dom_content_loaded"] = len(initial.elements)
+            initial = None
+            try:
+                initial = await page.scan(fresh=True)
+                report["controls_at_dom_content_loaded"] = len(initial.elements)
+            except UIAError as error:
+                if case.ready is None or error.code != ErrorCode.SCAN_FAILED:
+                    raise
+                report["initial_scan_error"] = error.code
             if status is None or status >= 400:
-                report["before"] = write_inventory(directory, "before", initial, page.url)
+                if initial is not None:
+                    report["before"] = write_inventory(directory, "before", initial, page.url)
                 report["stopped"] = "The initial page did not return a successful HTTP response."
             else:
                 if case.ready is not None:
@@ -211,13 +218,16 @@ async def capture(cases: list[Case], output: Path) -> bool:
 
 
 def main() -> int:
-    cases = TypeAdapter(list[Case]).validate_json((SAMPLE_DATA / "cases.json").read_bytes())
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cases", type=Path, default=SAMPLE_DATA / "cases.json")
     parser.add_argument(
         "--output", required=True, type=Path, help="Directory for generated reports."
     )
-    parser.add_argument("--site", action="append", choices=[case.id for case in cases])
+    parser.add_argument("--site", action="append")
     args = parser.parse_args()
+    cases = TypeAdapter(list[Case]).validate_json(args.cases.read_bytes())
+    if args.site is not None and set(args.site) - {case.id for case in cases}:
+        parser.error("All selected site IDs must be defined in the case file.")
     selected = [case for case in cases if args.site is None or case.id in args.site]
     args.output.mkdir(parents=True, exist_ok=True)
     return 0 if asyncio.run(capture(selected, args.output)) else 1
