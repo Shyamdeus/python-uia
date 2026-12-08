@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:56+00:00",
+  "requested_url": "https://app.metricool.com/",
+  "candidate_workflow": "Check the scheduling app entry",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 8,
+  "observed_url": "https://app.metricool.com/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": null,
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://app.metricool.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "d9f932b1c7b7406b919902019179c0fa",
+    "session_id": "c137da01e18a48299ce3a340b4eaebe7",
+    "revision": 1,
+    "controls": 8,
+    "in_viewport": 8,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 3,
+      "generic": 2,
+      "link": 1,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "64dba033047c456aa8a6e033001b472e",
+        "role": "textbox",
+        "name": "E-mail *"
+      },
+      {
+        "uia_id": "816e6aa3c01444258ec33a2b9d9d5679",
+        "role": "textbox",
+        "name": "Password *"
+      }
+    ]
+  }
+}

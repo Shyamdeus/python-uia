@@ -1,0 +1,54 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:41+00:00",
+  "requested_url": "https://restream.io/login",
+  "candidate_workflow": "Check the streaming account entry",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 7,
+  "observed_url": "https://restream.io/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "AmazonS3",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://restream.io/login",
+    "inventory": "before.jsonl",
+    "page_id": "bb40d3f990f5411f8d30018fd0fc5d3d",
+    "session_id": "e8dee0004b5d4e86aa7a7d361a2b408f",
+    "revision": 1,
+    "controls": 7,
+    "in_viewport": 7,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "link": 3,
+      "textbox": 2
+    },
+    "skipped_frames": 2
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "22de974f99c94d87b011a23404c2d54f",
+        "role": "textbox",
+        "name": "Email address"
+      },
+      {
+        "uia_id": "40ea45537dd94bd7b89328e710376c2b",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "c2332a4b0a6e4745bf288ee8f4b60f1a",
+        "role": "button",
+        "name": "Log In"
+      }
+    ]
+  }
+}

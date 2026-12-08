@@ -1,0 +1,13 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:38+00:00",
+  "requested_url": "https://www.tiktok.com/tiktokstudio",
+  "candidate_workflow": "Check the creator studio landing page",
+  "mode": "anonymous entry-page discovery",
+  "status": "navigation_error",
+  "access": "navigation_error",
+  "http_status": null,
+  "controls": 0,
+  "error_code": "ACTION_FAILED",
+  "detail": "Navigation failed.",
+  "network_error": "net::ERR_CONNECTION_RESET"
+}

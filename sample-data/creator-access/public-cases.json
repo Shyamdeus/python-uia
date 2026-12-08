@@ -1,0 +1,125 @@
+[
+  {
+    "id": "youtube-search",
+    "name": "YouTube public search",
+    "url": "https://www.youtube.com/",
+    "ready": {
+      "visible_control": {
+        "role": "combobox",
+        "name": "Search"
+      }
+    },
+    "coverage": "Submit a public search and verify the search results surface.",
+    "steps": [
+      {
+        "id": "fill-search",
+        "operation": "fill",
+        "target": {
+          "role": "combobox",
+          "name": "Search",
+          "in_viewport": true
+        },
+        "value": "python ui automation"
+      },
+      {
+        "id": "open-results",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "Search",
+          "in_viewport": true
+        },
+        "expect": {
+          "url": "https://www.youtube.com/results?search_query=python+ui+automation",
+          "visible_control": {
+            "role": "button",
+            "name": "Search filters"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "youtube-sign-in",
+    "name": "YouTube sign-in handoff",
+    "url": "https://www.youtube.com/",
+    "ready": {
+      "visible_control": {
+        "role": "link",
+        "name": "Sign in"
+      }
+    },
+    "coverage": "Open the public sign-in control and verify that Google presents its identifier field. The form stays empty.",
+    "steps": [
+      {
+        "id": "open-sign-in",
+        "operation": "click",
+        "target": {
+          "role": "link",
+          "name": "Sign in",
+          "in_viewport": true
+        },
+        "expect": {
+          "visible_control": {
+            "role": "textbox",
+            "name": "Email or phone"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "pinterest-login-modal",
+    "name": "Pinterest login modal",
+    "url": "https://www.pinterest.com/",
+    "ready": {
+      "visible_control": {
+        "role": "button",
+        "name": "Log in",
+        "scope": "Main"
+      }
+    },
+    "coverage": "Open the login modal and verify the scoped email control. The form stays empty.",
+    "steps": [
+      {
+        "id": "open-login-modal",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "Log in",
+          "scope": "Main"
+        },
+        "expect": {
+          "visible_control": {
+            "role": "textbox",
+            "name": "Email",
+            "scope": "login form"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vimeo-file-chooser",
+    "name": "Vimeo public file chooser",
+    "url": "https://vimeo.com/upload",
+    "ready": {
+      "visible_control": {
+        "name": "Select files",
+        "role": "button"
+      }
+    },
+    "coverage": "Verify that the public uploader opens a file chooser. No file is selected by this operation.",
+    "steps": [
+      {
+        "target": {
+          "role": "button",
+          "in_viewport": true,
+          "name": "Select files"
+        },
+        "operation": "probe_file_chooser",
+        "id": "open-file-chooser"
+      }
+    ]
+  }
+]

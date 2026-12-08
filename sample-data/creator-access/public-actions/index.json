@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-12-08T09:15:30+00:00",
+  "python_uia": "0.1.0a4",
+  "playwright": "1.65.3",
+  "chromium": "159.0.8154.6",
+  "mode": "headless, fresh anonymous session per site",
+  "sites": [
+    {
+      "site_id": "youtube-search",
+      "site": "YouTube public search",
+      "passed": true,
+      "verified_actions": 2,
+      "expected_lookup_errors": 0,
+      "report": "youtube-search/report.json"
+    },
+    {
+      "site_id": "youtube-sign-in",
+      "site": "YouTube sign-in handoff",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 0,
+      "report": "youtube-sign-in/report.json"
+    },
+    {
+      "site_id": "pinterest-login-modal",
+      "site": "Pinterest login modal",
+      "passed": true,
+      "verified_actions": 1,
+      "expected_lookup_errors": 0,
+      "report": "pinterest-login-modal/report.json"
+    }
+  ]
+}

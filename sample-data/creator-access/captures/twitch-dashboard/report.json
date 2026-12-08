@@ -1,0 +1,66 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:33+00:00",
+  "requested_url": "https://dashboard.twitch.tv/",
+  "candidate_workflow": "Creator dashboard and account gate",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 11,
+  "observed_url": "https://dashboard.twitch.tv/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": null,
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://dashboard.twitch.tv/",
+    "inventory": "before.jsonl",
+    "page_id": "7881ee583eb54bbc87832025f135e85d",
+    "session_id": "0f1c5866c2be4027b7b1fea1d8f27e78",
+    "revision": 1,
+    "controls": 11,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "dialog": 1,
+      "generic": 3,
+      "link": 1,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "ef28217d3d624492b3a045595231f6ed",
+        "role": "textbox",
+        "name": "Email or Username"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "05b5ae0cbb2440468eba8d74f7c3cf66",
+        "role": "generic",
+        "name": "Log in to TwitchEmail or UsernameTrouble logging in?ContinueorContinue with GoogleContinue with AmazonContinue with AppleDon't have an account? Sign up"
+      },
+      {
+        "uia_id": "8308365f1d4d450ab72562ee5fa5e78c",
+        "role": "generic",
+        "name": "Log in to TwitchEmail or UsernameTrouble logging in?ContinueorContinue with GoogleContinue with AmazonContinue with AppleDon't have an account? Sign up"
+      },
+      {
+        "uia_id": "bb3d3a54e4764e22a6d46e45c3f351af",
+        "role": "dialog",
+        "name": "Log in to Twitch"
+      },
+      {
+        "uia_id": "7e7ca6d66a0b443dad2154c97f27dbc2",
+        "role": "generic",
+        "name": "Log in to TwitchEmail or UsernameTrouble logging in?ContinueorContinue with GoogleContinue with AmazonContinue with AppleDon't have an account? Sign up"
+      }
+    ]
+  }
+}

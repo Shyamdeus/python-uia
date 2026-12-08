@@ -1,0 +1,71 @@
+[
+  {
+    "id": "channel-switch",
+    "name": "Local signed-in channel switcher",
+    "url": "http://127.0.0.1:8135/channel-switch.html",
+    "coverage": "Verify one uniquely scoped channel selection and the matching upload destination in a fixture that starts signed in.",
+    "steps": [
+      {
+        "id": "open-account-menu",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "Account menu"
+        },
+        "expect": {
+          "visible_control": {
+            "role": "button",
+            "name": "Switch account"
+          }
+        }
+      },
+      {
+        "id": "open-channel-picker",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "Switch account"
+        },
+        "expect": {
+          "visible_control": {
+            "role": "button",
+            "name": "Creator channel",
+            "scope": "@demo-cooking"
+          }
+        }
+      },
+      {
+        "id": "refuse-duplicate-display-name",
+        "operation": "find",
+        "target": {
+          "role": "button",
+          "name": "Creator channel"
+        },
+        "expected_error": "AMBIGUOUS_ELEMENT"
+      },
+      {
+        "id": "switch-by-handle",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "Creator channel",
+          "scope": "@demo-cooking"
+        },
+        "expect": {
+          "visible_text": "Active channel @demo-cooking"
+        }
+      },
+      {
+        "id": "check-upload-destination",
+        "operation": "click",
+        "target": {
+          "role": "button",
+          "name": "Upload video"
+        },
+        "expect": {
+          "visible_text": "Upload destination @demo-cooking"
+        }
+      }
+    ]
+  }
+]

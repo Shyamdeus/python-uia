@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:51+00:00",
+  "requested_url": "https://sproutvideo.com/login",
+  "candidate_workflow": "Check video dashboard login",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 37,
+  "observed_url": "https://sproutvideo.com/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "nginx",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://sproutvideo.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "ec270820a5c04e48ac55da17dbf5e8da",
+    "session_id": "cd872e11a5674271bd668cfbb8d458fb",
+    "revision": 1,
+    "controls": 37,
+    "in_viewport": 6,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "link": 34,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "8fbcbec136084d8f9c55a342a9d8858d",
+        "role": "button",
+        "name": "log in"
+      }
+    ]
+  }
+}

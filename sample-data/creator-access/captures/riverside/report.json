@@ -1,0 +1,32 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:44+00:00",
+  "requested_url": "https://riverside.com/login",
+  "candidate_workflow": "Check login for the recording workspace",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://riverside.com/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "istio-envoy",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://riverside.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "7cd847a9c4f34affb250a82794d2d15a",
+    "session_id": "b6d88a564c2e433cbd7e7379c9d7b83c",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

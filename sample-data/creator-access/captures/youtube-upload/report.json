@@ -1,0 +1,43 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:26+00:00",
+  "requested_url": "https://www.youtube.com/upload",
+  "candidate_workflow": "Check the upload entry and any redirect",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 9,
+  "observed_url": "https://accounts.google.com/v3/signin/identifier",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "ESF",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://accounts.google.com/v3/signin/identifier",
+    "inventory": "before.jsonl",
+    "page_id": "99a0d6af7ef14982866aa4783ca0d3ac",
+    "session_id": "9a4e7515e48a4da5b3af93fe3d455a26",
+    "revision": 1,
+    "controls": 9,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "combobox": 1,
+      "link": 6,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "ba347cea1467406e9dd90cefd42ea4be",
+        "role": "textbox",
+        "name": "Email or phone"
+      }
+    ]
+  }
+}

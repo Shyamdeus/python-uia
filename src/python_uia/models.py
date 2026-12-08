@@ -27,6 +27,27 @@ class UIAError(RuntimeError):
         self.code = code
 
 
+NavigationOutcome = Literal[
+    "loaded",
+    "challenge",
+    "authentication_required",
+    "access_denied",
+    "rate_limited",
+    "http_error",
+    "no_response",
+]
+
+
+class NavigationResult(BaseModel):
+    model_config = ConfigDict(frozen=True)
+
+    url: str
+    status: int | None
+    outcome: NavigationOutcome
+    server: str | None = None
+    retry_after: str | None = None
+
+
 class Capability(StrEnum):
     CLICK = "click"
     FILL = "fill"

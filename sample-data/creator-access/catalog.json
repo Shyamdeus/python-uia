@@ -1,0 +1,207 @@
+[
+  {
+    "id": "youtube-home",
+    "name": "YouTube home",
+    "group": "social",
+    "url": "https://www.youtube.com/",
+    "workflow": "Browse signed-out navigation and search"
+  },
+  {
+    "id": "youtube-channel",
+    "name": "YouTube Creators channel",
+    "group": "social",
+    "url": "https://www.youtube.com/@YouTubeCreators",
+    "workflow": "Open a real public channel and inspect its tabs"
+  },
+  {
+    "id": "youtube-studio",
+    "name": "YouTube Studio",
+    "group": "media",
+    "url": "https://studio.youtube.com/",
+    "workflow": "Creator dashboard, access and destination switching"
+  },
+  {
+    "id": "youtube-upload",
+    "name": "YouTube upload entry",
+    "group": "media",
+    "url": "https://www.youtube.com/upload",
+    "workflow": "Check the upload entry and any redirect"
+  },
+  {
+    "id": "youtube-account",
+    "name": "YouTube account settings",
+    "group": "social",
+    "url": "https://www.youtube.com/account",
+    "workflow": "Check account settings access"
+  },
+  {
+    "id": "twitch-dashboard",
+    "name": "Twitch Creator Dashboard",
+    "group": "media",
+    "url": "https://dashboard.twitch.tv/",
+    "workflow": "Creator dashboard and account gate"
+  },
+  {
+    "id": "vimeo-upload",
+    "name": "Vimeo upload",
+    "group": "media",
+    "url": "https://vimeo.com/upload",
+    "workflow": "Check access to the upload interface"
+  },
+  {
+    "id": "dailymotion-studio",
+    "name": "Dailymotion Studio",
+    "group": "media",
+    "url": "https://studio.dailymotion.com/",
+    "workflow": "Creator workspace and authentication"
+  },
+  {
+    "id": "meta-business",
+    "name": "Meta Business Suite dashboard",
+    "group": "publishing",
+    "url": "https://business.facebook.com/latest/home",
+    "workflow": "Business portfolio, Page and creator access"
+  },
+  {
+    "id": "pinterest-create",
+    "name": "Pinterest Pin creator",
+    "group": "social",
+    "url": "https://www.pinterest.com/pin-creation-tool/",
+    "workflow": "Check the Pin creation gate"
+  },
+  {
+    "id": "reddit-submit",
+    "name": "Reddit submit entry",
+    "group": "social",
+    "url": "https://www.reddit.com/submit",
+    "workflow": "Check the create-post entry"
+  },
+  {
+    "id": "tiktok-studio",
+    "name": "TikTok Studio",
+    "group": "social",
+    "url": "https://www.tiktok.com/tiktokstudio",
+    "workflow": "Check the creator studio landing page"
+  },
+  {
+    "id": "tumblr-photo",
+    "name": "Tumblr photo composer",
+    "group": "social",
+    "url": "https://www.tumblr.com/new/photo",
+    "workflow": "Check the photo composer entry"
+  },
+  {
+    "id": "flickr-upload",
+    "name": "Flickr upload",
+    "group": "media",
+    "url": "https://www.flickr.com/photos/upload/",
+    "workflow": "Check photo upload access",
+    "sign_in_hosts": [
+      "identity.flickr.com"
+    ]
+  },
+  {
+    "id": "streamyard",
+    "name": "StreamYard login",
+    "group": "media",
+    "url": "https://streamyard.com/login",
+    "workflow": "Check creator account and dashboard entry"
+  },
+  {
+    "id": "restream",
+    "name": "Restream login",
+    "group": "media",
+    "url": "https://restream.io/login",
+    "workflow": "Check the streaming account entry"
+  },
+  {
+    "id": "riverside",
+    "name": "Riverside login",
+    "group": "media",
+    "url": "https://riverside.com/login",
+    "workflow": "Check login for the recording workspace"
+  },
+  {
+    "id": "frame-io",
+    "name": "Frame.io",
+    "group": "work",
+    "url": "https://app.frame.io/",
+    "workflow": "Check media workspace and account access",
+    "sign_in_hosts": [
+      "auth.frame.io"
+    ]
+  },
+  {
+    "id": "wistia",
+    "name": "Wistia login",
+    "group": "media",
+    "url": "https://home.wistia.com/login",
+    "workflow": "Check video library access"
+  },
+  {
+    "id": "vidyard",
+    "name": "Vidyard",
+    "group": "media",
+    "url": "https://secure.vidyard.com/",
+    "workflow": "Check creator workspace access",
+    "sign_in_hosts": [
+      "auth.vidyard.com"
+    ]
+  },
+  {
+    "id": "synthesia",
+    "name": "Synthesia",
+    "group": "media",
+    "url": "https://app.synthesia.io/",
+    "workflow": "Check access to the video editor"
+  },
+  {
+    "id": "heygen",
+    "name": "HeyGen",
+    "group": "media",
+    "url": "https://app.heygen.com/",
+    "workflow": "Check access to the creator workspace"
+  },
+  {
+    "id": "opusclip",
+    "name": "OpusClip",
+    "group": "media",
+    "url": "https://clip.opus.pro/",
+    "workflow": "Check access to the clip editor"
+  },
+  {
+    "id": "mux",
+    "name": "Mux Dashboard",
+    "group": "media",
+    "url": "https://dashboard.mux.com/",
+    "workflow": "Check the video asset dashboard entry"
+  },
+  {
+    "id": "sproutvideo",
+    "name": "SproutVideo login",
+    "group": "media",
+    "url": "https://sproutvideo.com/login",
+    "workflow": "Check video dashboard login"
+  },
+  {
+    "id": "animoto",
+    "name": "Animoto login",
+    "group": "media",
+    "url": "https://animoto.com/login",
+    "workflow": "Check entry to the video editor"
+  },
+  {
+    "id": "later-app",
+    "name": "Later app",
+    "group": "publishing",
+    "url": "https://app.later.com/",
+    "workflow": "Check the scheduling dashboard"
+  },
+  {
+    "id": "metricool-app",
+    "name": "Metricool app",
+    "group": "publishing",
+    "url": "https://app.metricool.com/",
+    "workflow": "Check the scheduling app entry"
+  }
+]

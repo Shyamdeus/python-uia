@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "python-uia"
-version = "0.1.0a3"
+version = "0.1.0a4"
 description = "Discover browser controls and run verified, session-scoped actions with Python."
 readme = "README.md"
 requires-python = ">=3.11"

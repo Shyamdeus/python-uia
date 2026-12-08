@@ -1,0 +1,30 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:51+00:00",
+  "requested_url": "https://dashboard.mux.com/",
+  "candidate_workflow": "Check the video asset dashboard entry",
+  "mode": "anonymous entry-page discovery",
+  "status": "empty_inventory",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 0,
+  "observed_url": "https://dashboard.mux.com/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "AmazonS3",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://dashboard.mux.com/",
+    "inventory": "before.jsonl",
+    "page_id": "800af0e66cdf4bbfa100168c2e72bac1",
+    "session_id": "0a03419963a64a689f5cec5735e8ea2f",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

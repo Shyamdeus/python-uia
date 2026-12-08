@@ -1,0 +1,33 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:56+00:00",
+  "requested_url": "https://app.later.com/",
+  "candidate_workflow": "Check the scheduling dashboard",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 7,
+  "observed_url": "https://app.later.com/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "cloudflare",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://app.later.com/",
+    "inventory": "before.jsonl",
+    "page_id": "dbab20f3f1b94daeaee2540bc0c22537",
+    "session_id": "0b5e466a8d5d4b768fb18701abcfc625",
+    "revision": 1,
+    "controls": 7,
+    "in_viewport": 6,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1,
+      "link": 6
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

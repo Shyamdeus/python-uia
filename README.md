@@ -2,7 +2,7 @@
 
 Python UIA discovers interactive controls in Chromium, gives them session-scoped IDs, and verifies browser actions. It uses async Playwright and works from Python, the command line, or a local HTTP API.
 
-**Version 0.1.0a3** is an early alpha. The repository includes runnable samples for plain HTML, React, Vue, Svelte, HTMX, and open-shadow Web Components.
+**Version 0.1.0a4** is an early alpha. The repository includes runnable samples for plain HTML, React, Vue, Svelte, HTMX, and open-shadow Web Components.
 
 ## Quick start
 
@@ -28,6 +28,7 @@ The JSON inventory shows roles, names, supported actions, viewport bounds, and U
 - [Discover controls and verify actions with Python](docs/python-sdk.md), including isolated profiles, filtering, and error handling.
 - [Run the authenticated local HTTP API](docs/local-api.md) and submit a verified workflow.
 - Inspect 148 public website entry points and replay local login, photo post, and story drafts. [Website automation catalog](sample-data/automation/README.md)
+- See which YouTube and creator pages were accessible, plus the file-chooser and account-switch checks. [Creator access samples](sample-data/creator-access/README.md)
 - Inspect and replay the captured workflows on Wikipedia, Python Docs, GitHub, MDN, and Stack Overflow. [Public-site sample data](sample-data/README.md)
 - [Run the tests and compare with raw Playwright](benchmarks/README.md).
 

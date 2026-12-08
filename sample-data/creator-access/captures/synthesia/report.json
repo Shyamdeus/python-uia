@@ -1,0 +1,32 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:46+00:00",
+  "requested_url": "https://app.synthesia.io/",
+  "candidate_workflow": "Check access to the video editor",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://app.synthesia.io/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "AmazonS3",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://app.synthesia.io/",
+    "inventory": "before.jsonl",
+    "page_id": "fc59b3401e254674a25c2a5b619b8724",
+    "session_id": "9ef6c169024f490dbb843296c79def97",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

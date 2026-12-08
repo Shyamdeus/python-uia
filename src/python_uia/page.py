@@ -8,7 +8,7 @@ from typing import Literal
 from urllib.parse import urlsplit
 from uuid import uuid4
 
-from playwright.async_api import ElementHandle, Error, Page
+from playwright.async_api import ElementHandle, Error, FileChooser, Page
 from playwright.async_api import TimeoutError as BrowserTimeout
 
 from .models import (
@@ -19,6 +19,8 @@ from .models import (
     Expectation,
     Inventory,
     InventoryDiff,
+    NavigationOutcome,
+    NavigationResult,
     UIAError,
     VisibleControl,
 )
@@ -60,6 +62,9 @@ class UIAPage:
             raise UIAError(ErrorCode.PAGE_CLOSED, "This page is closed.")
 
     async def goto(self, url: str) -> int | None:
+        return (await self.navigate(url)).status
+
+    async def navigate(self, url: str) -> NavigationResult:
         location = urlsplit(url)
         if location.scheme not in ("http", "https") or not location.hostname:
             raise ValueError("Navigation requires an HTTP or HTTPS URL.")
@@ -69,11 +74,37 @@ class UIAPage:
                 response = await self._page.goto(
                     url, wait_until="domcontentloaded", timeout=self._timeout_ms
                 )
-                return response.status if response is not None else None
+
             except BrowserTimeout as exc:
                 raise UIAError(ErrorCode.ACTION_TIMEOUT, "Navigation timed out.") from exc
             except Error as exc:
                 raise UIAError(ErrorCode.ACTION_FAILED, "Navigation failed.") from exc
+
+            if response is None:
+                return NavigationResult(url=self.url, status=None, outcome="no_response")
+            headers = response.headers
+            status = response.status
+            outcome: NavigationOutcome
+            if headers.get("cf-mitigated", "").strip().lower() == "challenge":
+                outcome = "challenge"
+            elif status == 401:
+                outcome = "authentication_required"
+            elif status == 403:
+                outcome = "access_denied"
+            elif status == 429:
+                outcome = "rate_limited"
+            elif status >= 400:
+                outcome = "http_error"
+            else:
+                outcome = "loaded"
+
+            return NavigationResult(
+                url=self.url,
+                status=status,
+                outcome=outcome,
+                server=headers.get("server"),
+                retry_after=headers.get("retry-after"),
+            )
 
     async def scan(self, *, fresh: bool = False) -> Inventory:
         async with self._operation:
@@ -211,6 +242,11 @@ class UIAPage:
     ) -> ActionResult:
         return await self._act(Capability.PRESS, uia_id, key, expect=expect)
 
+    async def probe_file_chooser(
+        self, uia_id: str, *, expect: Expectation | None = None
+    ) -> ActionResult:
+        return await self._act(Capability.CLICK, uia_id, expect=expect, probe_chooser=True)
+
     async def upload(
         self, uia_id: str, *files: str | Path, expect: Expectation | None = None
     ) -> ActionResult:
@@ -234,6 +270,7 @@ class UIAPage:
         value: ActionValue = None,
         *,
         expect: Expectation | None,
+        probe_chooser: bool = False,
     ) -> ActionResult:
         started = monotonic()
         deadline = started + self._timeout_ms / 1000
@@ -260,7 +297,11 @@ class UIAPage:
                             )
                         attempted = True
                         browser_timeout = max(1.0, (deadline - monotonic()) * 1000)
-                        if action == Capability.UPLOAD:
+                        if probe_chooser:
+                            chooser = await self._open_file_chooser(target, browser_timeout)
+                            file_input = chooser.element
+                            evidence.append("file_chooser")
+                        elif action == Capability.UPLOAD:
                             assert isinstance(value, tuple)
                             file_input = await self._attach_files(
                                 target, value, browser_timeout, direct_upload=direct_upload
@@ -319,9 +360,7 @@ class UIAPage:
         if direct_upload:
             await target.set_input_files(paths, timeout=timeout)
             return target
-        async with self._page.expect_file_chooser(timeout=timeout) as opened:
-            await target.click(timeout=timeout)
-        chooser = await opened.value
+        chooser = await self._open_file_chooser(target, timeout)
         file_input = chooser.element
         try:
             await chooser.set_files(paths, timeout=timeout)
@@ -330,6 +369,11 @@ class UIAPage:
                 await file_input.dispose()
             raise
         return file_input
+
+    async def _open_file_chooser(self, target: ElementHandle, timeout: float) -> FileChooser:
+        async with self._page.expect_file_chooser(timeout=timeout) as opened:
+            await target.click(timeout=timeout)
+        return await opened.value
 
     @staticmethod
     async def _perform(

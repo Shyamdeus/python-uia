@@ -1,0 +1,43 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:26+00:00",
+  "requested_url": "https://www.youtube.com/",
+  "candidate_workflow": "Browse signed-out navigation and search",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 13,
+  "observed_url": "https://www.youtube.com/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "ESF",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://www.youtube.com/",
+    "inventory": "before.jsonl",
+    "page_id": "cb1b46b39ac34fb58060578f8a535688",
+    "session_id": "1ca5c45ee2134515a8484e036fde7b82",
+    "revision": 1,
+    "controls": 13,
+    "in_viewport": 12,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "combobox": 1,
+      "generic": 1,
+      "link": 6
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "6b415429b1fd4a18aa24f4c8f654de8b",
+        "role": "link",
+        "name": "Sign in"
+      }
+    ]
+  }
+}

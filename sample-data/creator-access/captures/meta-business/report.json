@@ -1,0 +1,53 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:37+00:00",
+  "requested_url": "https://business.facebook.com/latest/home",
+  "candidate_workflow": "Business portfolio, Page and creator access",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 87,
+  "observed_url": "https://business.facebook.com/business/loginpage/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": null,
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://business.facebook.com/business/loginpage/",
+    "inventory": "before.jsonl",
+    "page_id": "52cba3e8ec7d4014a744c606a8939374",
+    "session_id": "4ede5a1f966e4d58a822f67f70a887b7",
+    "revision": 1,
+    "controls": 87,
+    "in_viewport": 4,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "link": 82
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "2caed999cfaf4a9dba55ff9314e6732c",
+        "role": "button",
+        "name": "Log in with a managed Meta Account"
+      }
+    ],
+    "compose_or_publish": [
+      {
+        "uia_id": "aea7ed7d903e405ea7baef998066e0bd",
+        "role": "link",
+        "name": "Media and Publisher"
+      },
+      {
+        "uia_id": "f3d06427cab14dc5a4c5768e61020522",
+        "role": "link",
+        "name": "Publish and Distribute Content"
+      }
+    ]
+  }
+}

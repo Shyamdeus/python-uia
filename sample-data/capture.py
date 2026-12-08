@@ -31,7 +31,7 @@ class Step(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     id: str
-    operation: Literal["find", "click", "fill", "select", "press"]
+    operation: Literal["find", "click", "fill", "select", "press", "probe_file_chooser"]
     target: Target
     value: str | None = None
     expect: Expectation | None = None
@@ -119,6 +119,8 @@ async def run_step(page: UIAPage, step: Step) -> dict[str, object]:
 
     if step.operation == "click":
         result = await page.click(element.uia_id, expect=step.expect)
+    elif step.operation == "probe_file_chooser":
+        result = await page.probe_file_chooser(element.uia_id, expect=step.expect)
     else:
         assert step.value is not None
         operation = {"fill": page.fill, "select": page.select, "press": page.press}[step.operation]
@@ -148,8 +150,10 @@ async def capture_site(uia: UIA, case: Case, output: Path) -> dict[str, object]:
     async with uia.session() as session:
         page = await session.new_page()
         try:
-            status = await page.goto(case.url)
+            navigation = await page.navigate(case.url)
+            status = navigation.status
             report["initial_http_status"] = status
+            report["navigation"] = navigation.model_dump(exclude={"url"})
             initial = None
             try:
                 initial = await page.scan(fresh=True)
@@ -158,10 +162,10 @@ async def capture_site(uia: UIA, case: Case, output: Path) -> dict[str, object]:
                 if case.ready is None or error.code != ErrorCode.SCAN_FAILED:
                     raise
                 report["initial_scan_error"] = error.code
-            if status is None or status >= 400:
+            if navigation.outcome != "loaded":
                 if initial is not None:
                     report["before"] = write_inventory(directory, "before", initial, page.url)
-                report["stopped"] = "The initial page did not return a successful HTTP response."
+                report["stopped"] = f"Initial navigation outcome: {navigation.outcome}."
             else:
                 if case.ready is not None:
                     await page.wait_for(case.ready)

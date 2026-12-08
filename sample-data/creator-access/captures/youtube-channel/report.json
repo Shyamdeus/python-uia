@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:26+00:00",
+  "requested_url": "https://www.youtube.com/@YouTubeCreators",
+  "candidate_workflow": "Open a real public channel and inspect its tabs",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 5,
+  "observed_url": "https://www.youtube.com/ytcreators",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "ESF",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://www.youtube.com/ytcreators",
+    "inventory": "before.jsonl",
+    "page_id": "263e0da10ca44d13a4e3edf7a5a99169",
+    "session_id": "2f57a8385d894466add7300ba014b58b",
+    "revision": 1,
+    "controls": 5,
+    "in_viewport": 5,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "combobox": 1,
+      "generic": 1,
+      "link": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

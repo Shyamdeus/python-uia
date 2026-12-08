@@ -1,0 +1,41 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:44+00:00",
+  "requested_url": "https://app.frame.io/",
+  "candidate_workflow": "Check media workspace and account access",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 2,
+  "observed_url": "https://accounts.frame.io/welcome",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "Cowboy",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://accounts.frame.io/welcome",
+    "inventory": "before.jsonl",
+    "page_id": "88835d037f3c459ab200b2aa881957fc",
+    "session_id": "049ee1d079d5471aa808f4387f0505e4",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 2,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "dfc44c3f401b455981708ed68727004a",
+        "role": "textbox",
+        "name": "Email"
+      }
+    ]
+  }
+}

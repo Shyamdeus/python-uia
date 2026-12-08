@@ -27,6 +27,9 @@ async def test_upload_verifies_files_on_input_and_file_chooser(
         assert result.evidence == ("selected_files", "visible_text")
 
         chooser = await page.find(role="button", name="Add photo")
+        probe = await page.probe_file_chooser(chooser.uia_id)
+        assert probe.verified and probe.evidence == ("file_chooser",)
+        assert await page._page.locator("#private-field").evaluate("el => el.files.length") == 0
         result = await page.upload(
             chooser.uia_id,
             second,

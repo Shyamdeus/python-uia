@@ -1,0 +1,84 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:34+00:00",
+  "requested_url": "https://vimeo.com/upload",
+  "candidate_workflow": "Check access to the upload interface",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 39,
+  "observed_url": "https://vimeo.com/video-uploader",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "cloudflare",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://vimeo.com/video-uploader",
+    "inventory": "before.jsonl",
+    "page_id": "4bfd7f66d664416287621d9f0350566b",
+    "session_id": "f892872dd083450db8da639518ff1be9",
+    "revision": 1,
+    "controls": 39,
+    "in_viewport": 9,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 10,
+      "generic": 2,
+      "link": 27
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "account_entry": [
+      {
+        "uia_id": "5b826f6ff08f42d0b06f9008a64d35c8",
+        "role": "button",
+        "name": "Log in"
+      }
+    ],
+    "upload": [
+      {
+        "uia_id": "79d2e5008a0f447f92e11b059d70c94e",
+        "role": "button",
+        "name": "Select files"
+      },
+      {
+        "uia_id": "4a3a8f5db05d445ca3784ca6ea0b5a8b",
+        "role": "link",
+        "name": "Upload"
+      },
+      {
+        "uia_id": "610267bc8cd24d2cb42f1f2956ed6e95",
+        "role": "button",
+        "name": "How do I upload a video online?"
+      },
+      {
+        "uia_id": "114c1a50495445e18ab6819218e01015",
+        "role": "button",
+        "name": "Is there a video file size upload limit?"
+      },
+      {
+        "uia_id": "d1001c1b6fe84fe19ed6eb5ea5dc9c18",
+        "role": "button",
+        "name": "What types of video files can I upload?"
+      },
+      {
+        "uia_id": "7bd2be538d344e879efd7ffeb835bae8",
+        "role": "button",
+        "name": "Can I upload videos from a phone?"
+      },
+      {
+        "uia_id": "f587aa5be7a144dcb4f628a7f189e8a1",
+        "role": "button",
+        "name": "Can I edit uploaded videos?"
+      },
+      {
+        "uia_id": "6761e58e112d4d499cf054fcd6285ca3",
+        "role": "button",
+        "name": "How can I share the video I uploaded?"
+      }
+    ]
+  }
+}

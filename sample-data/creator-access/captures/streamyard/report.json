@@ -1,0 +1,55 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:40+00:00",
+  "requested_url": "https://streamyard.com/login",
+  "candidate_workflow": "Check creator account and dashboard entry",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 14,
+  "observed_url": "https://streamyard.com/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "cloudflare",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://streamyard.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "45aa2325c47f45e195c3d092e6ee1458",
+    "session_id": "6f4ce24a5ee5498ea200e78ae18ccbf7",
+    "revision": 1,
+    "controls": 14,
+    "in_viewport": 14,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "generic": 2,
+      "link": 6,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "bc415cc393c94da08992765e72f93cac",
+        "role": "textbox",
+        "name": "Email address"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "c5c6d1b7fd574c98a9d1c0fc552895ba",
+        "role": "generic",
+        "name": "Log in to your accountContinue with GoogleOr continue with emailLog inNew to StreamYard? Create an account.By continuing, you accept our Terms of Serviceopens in a new tab and Plan Usage Policyopens in a new tab and acknowledge receipt of o"
+      },
+      {
+        "uia_id": "82ce454c15ff4d44aa6a0dc6e39b874f",
+        "role": "generic",
+        "name": "Sign in with Google Button"
+      }
+    ]
+  }
+}

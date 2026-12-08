@@ -1,0 +1,55 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:39+00:00",
+  "requested_url": "https://www.tumblr.com/new/photo",
+  "candidate_workflow": "Check the photo composer entry",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 20,
+  "observed_url": "https://www.tumblr.com/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "nginx",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://www.tumblr.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "1bff8a57962e49649e31f9356e1417d7",
+    "session_id": "cb5076d221284609aeaa93f25cca670b",
+    "revision": 1,
+    "controls": 20,
+    "in_viewport": 19,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 1,
+      "generic": 1,
+      "link": 15,
+      "textbox": 3
+    },
+    "skipped_frames": 1
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "314f7461fd2742ada1997c101c97a50a",
+        "role": "textbox",
+        "name": "email"
+      },
+      {
+        "uia_id": "1874ab87a4b343bf93272bd289585d29",
+        "role": "textbox",
+        "name": "password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "f6494a5cab944e26a46dc0dd0b41eb59",
+        "role": "button",
+        "name": "Log in"
+      }
+    ]
+  }
+}

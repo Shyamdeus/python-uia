@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:46+00:00",
+  "requested_url": "https://secure.vidyard.com/",
+  "candidate_workflow": "Check creator workspace access",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 7,
+  "observed_url": "https://auth.vidyard.com/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": null,
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://auth.vidyard.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "04da563716334d4792d7af82de166a37",
+    "session_id": "f190fe36ff0a4c5bb172ea4c112ead7e",
+    "revision": 1,
+    "controls": 7,
+    "in_viewport": 7,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "link": 1,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "5eb245c796b746619ef9839cc61beea3",
+        "role": "textbox",
+        "name": "Email"
+      }
+    ]
+  }
+}

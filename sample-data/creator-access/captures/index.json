@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-08T09:12:22+00:00",
+  "finished_at_utc": "2026-12-08T09:13:01+00:00",
+  "python_uia": "0.1.0a4",
+  "playwright": "1.65.3",
+  "chromium": "159.0.8154.6",
+  "mode": "headless, one fresh anonymous context per entry page",
+  "settle_ms": 1400,
+  "summary": {
+    "scanned": 25,
+    "navigation_error": 1,
+    "empty_inventory": 1,
+    "http_error": 1
+  },
+  "access_summary": {
+    "loaded": 15,
+    "sign_in_page": 11,
+    "navigation_error": 1,
+    "access_denied": 1
+  },
+  "sites": [
+    {
+      "id": "youtube-home",
+      "name": "YouTube home",
+      "group": "social",
+      "requested_url": "https://www.youtube.com/",
+      "observed_url": "https://www.youtube.com/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 13,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "youtube-home/report.json"
+    },
+    {
+      "id": "youtube-channel",
+      "name": "YouTube Creators channel",
+      "group": "social",
+      "requested_url": "https://www.youtube.com/@YouTubeCreators",
+      "observed_url": "https://www.youtube.com/ytcreators",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 5,
+      "signals": [],
+      "report": "youtube-channel/report.json"
+    },
+    {
+      "id": "youtube-studio",
+      "name": "YouTube Studio",
+      "group": "media",
+      "requested_url": "https://studio.youtube.com/",
+      "observed_url": "https://accounts.google.com/v3/signin/identifier",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 9,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "youtube-studio/report.json"
+    },
+    {
+      "id": "youtube-upload",
+      "name": "YouTube upload entry",
+      "group": "media",
+      "requested_url": "https://www.youtube.com/upload",
+      "observed_url": "https://accounts.google.com/v3/signin/identifier",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 9,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "youtube-upload/report.json"
+    },
+    {
+      "id": "youtube-account",
+      "name": "YouTube account settings",
+      "group": "social",
+      "requested_url": "https://www.youtube.com/account",
+      "observed_url": "https://accounts.google.com/v3/signin/identifier",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 9,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "youtube-account/report.json"
+    },
+    {
+      "id": "twitch-dashboard",
+      "name": "Twitch Creator Dashboard",
+      "group": "media",
+      "requested_url": "https://dashboard.twitch.tv/",
+      "observed_url": "https://dashboard.twitch.tv/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 11,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "twitch-dashboard/report.json"
+    },
+    {
+      "id": "vimeo-upload",
+      "name": "Vimeo upload",
+      "group": "media",
+      "requested_url": "https://vimeo.com/upload",
+      "observed_url": "https://vimeo.com/video-uploader",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 39,
+      "signals": [
+        "account_entry",
+        "upload"
+      ],
+      "report": "vimeo-upload/report.json"
+    },
+    {
+      "id": "dailymotion-studio",
+      "name": "Dailymotion Studio",
+      "group": "media",
+      "requested_url": "https://studio.dailymotion.com/",
+      "observed_url": "https://www.dailymotion.com/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 134,
+      "signals": [
+        "account_entry",
+        "upload"
+      ],
+      "report": "dailymotion-studio/report.json"
+    },
+    {
+      "id": "meta-business",
+      "name": "Meta Business Suite dashboard",
+      "group": "publishing",
+      "requested_url": "https://business.facebook.com/latest/home",
+      "observed_url": "https://business.facebook.com/business/loginpage/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 87,
+      "signals": [
+        "account_entry",
+        "compose_or_publish"
+      ],
+      "report": "meta-business/report.json"
+    },
+    {
+      "id": "pinterest-create",
+      "name": "Pinterest Pin creator",
+      "group": "social",
+      "requested_url": "https://www.pinterest.com/pin-creation-tool/",
+      "observed_url": "https://www.pinterest.com/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 55,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "pinterest-create/report.json"
+    },
+    {
+      "id": "reddit-submit",
+      "name": "Reddit submit entry",
+      "group": "social",
+      "requested_url": "https://www.reddit.com/submit",
+      "observed_url": "https://www.reddit.com/submit",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "reddit-submit/report.json"
+    },
+    {
+      "id": "tiktok-studio",
+      "name": "TikTok Studio",
+      "group": "social",
+      "requested_url": "https://www.tiktok.com/tiktokstudio",
+      "observed_url": null,
+      "status": "navigation_error",
+      "access": "navigation_error",
+      "network_error": "net::ERR_CONNECTION_RESET",
+      "http_status": null,
+      "controls": 0,
+      "signals": [],
+      "report": "tiktok-studio/report.json"
+    },
+    {
+      "id": "tumblr-photo",
+      "name": "Tumblr photo composer",
+      "group": "social",
+      "requested_url": "https://www.tumblr.com/new/photo",
+      "observed_url": "https://www.tumblr.com/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 20,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "tumblr-photo/report.json"
+    },
+    {
+      "id": "flickr-upload",
+      "name": "Flickr upload",
+      "group": "media",
+      "requested_url": "https://www.flickr.com/photos/upload/",
+      "observed_url": "https://identity.flickr.com/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 10,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "flickr-upload/report.json"
+    },
+    {
+      "id": "streamyard",
+      "name": "StreamYard login",
+      "group": "media",
+      "requested_url": "https://streamyard.com/login",
+      "observed_url": "https://streamyard.com/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 14,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "streamyard/report.json"
+    },
+    {
+      "id": "restream",
+      "name": "Restream login",
+      "group": "media",
+      "requested_url": "https://restream.io/login",
+      "observed_url": "https://restream.io/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 7,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "restream/report.json"
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside login",
+      "group": "media",
+      "requested_url": "https://riverside.com/login",
+      "observed_url": "https://riverside.com/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "riverside/report.json"
+    },
+    {
+      "id": "frame-io",
+      "name": "Frame.io",
+      "group": "work",
+      "requested_url": "https://app.frame.io/",
+      "observed_url": "https://accounts.frame.io/welcome",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 2,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "frame-io/report.json"
+    },
+    {
+      "id": "wistia",
+      "name": "Wistia login",
+      "group": "media",
+      "requested_url": "https://home.wistia.com/login",
+      "observed_url": "https://home.wistia.com/session/new",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 15,
+      "signals": [
+        "account_entry",
+        "credential_field"
+      ],
+      "report": "wistia/report.json"
+    },
+    {
+      "id": "vidyard",
+      "name": "Vidyard",
+      "group": "media",
+      "requested_url": "https://secure.vidyard.com/",
+      "observed_url": "https://auth.vidyard.com/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 7,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "vidyard/report.json"
+    },
+    {
+      "id": "synthesia",
+      "name": "Synthesia",
+      "group": "media",
+      "requested_url": "https://app.synthesia.io/",
+      "observed_url": "https://app.synthesia.io/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "synthesia/report.json"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "group": "media",
+      "requested_url": "https://app.heygen.com/",
+      "observed_url": "https://app.heygen.com/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 1,
+      "signals": [],
+      "report": "heygen/report.json"
+    },
+    {
+      "id": "opusclip",
+      "name": "OpusClip",
+      "group": "media",
+      "requested_url": "https://clip.opus.pro/",
+      "observed_url": "https://clip.opus.pro/dashboard",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 2,
+      "signals": [],
+      "report": "opusclip/report.json"
+    },
+    {
+      "id": "mux",
+      "name": "Mux Dashboard",
+      "group": "media",
+      "requested_url": "https://dashboard.mux.com/",
+      "observed_url": "https://dashboard.mux.com/",
+      "status": "empty_inventory",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 0,
+      "signals": [],
+      "report": "mux/report.json"
+    },
+    {
+      "id": "sproutvideo",
+      "name": "SproutVideo login",
+      "group": "media",
+      "requested_url": "https://sproutvideo.com/login",
+      "observed_url": "https://sproutvideo.com/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 37,
+      "signals": [
+        "account_entry"
+      ],
+      "report": "sproutvideo/report.json"
+    },
+    {
+      "id": "animoto",
+      "name": "Animoto login",
+      "group": "media",
+      "requested_url": "https://animoto.com/login",
+      "observed_url": "https://animoto.com/login",
+      "status": "http_error",
+      "access": "access_denied",
+      "network_error": null,
+      "http_status": 403,
+      "controls": 0,
+      "signals": [],
+      "report": "animoto/report.json"
+    },
+    {
+      "id": "later-app",
+      "name": "Later app",
+      "group": "publishing",
+      "requested_url": "https://app.later.com/",
+      "observed_url": "https://app.later.com/",
+      "status": "scanned",
+      "access": "loaded",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 7,
+      "signals": [],
+      "report": "later-app/report.json"
+    },
+    {
+      "id": "metricool-app",
+      "name": "Metricool app",
+      "group": "publishing",
+      "requested_url": "https://app.metricool.com/",
+      "observed_url": "https://app.metricool.com/login",
+      "status": "scanned",
+      "access": "sign_in_page",
+      "network_error": null,
+      "http_status": 200,
+      "controls": 8,
+      "signals": [
+        "credential_field"
+      ],
+      "report": "metricool-app/report.json"
+    }
+  ]
+}

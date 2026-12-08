@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "site": "Local signed-in channel switcher",
+  "requested_url": "http://127.0.0.1:8135/channel-switch.html",
+  "captured_at_utc": "2026-12-08T09:14:38+00:00",
+  "coverage": "Verify one uniquely scoped channel selection and the matching upload destination in a fixture that starts signed in.",
+  "steps": [
+    {
+      "id": "open-account-menu",
+      "operation": "click",
+      "target": {
+        "role": "button",
+        "name": "Account menu"
+      },
+      "element": {
+        "uia_id": "7d030a77a3024a73acb522efc937eaba",
+        "session_id": "81bbb82654b84215a0da9085d7ce390d",
+        "page_id": "386f5845b231492c8cd1e05f732335a3",
+        "frame_id": "996993b8df704a04b39501aeff0ca8b6",
+        "document_epoch": "9e9b5cd3f338471c86adcebee7579d71",
+        "role": "button",
+        "name": "Account menu",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 8.0,
+          "y": 113.875,
+          "width": 101.21875,
+          "height": 21.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "9bf2285506c64951a0b8aec69c0f6405",
+        "uia_id": "7d030a77a3024a73acb522efc937eaba",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 213.79180008079857,
+        "revision": 2,
+        "evidence": [
+          "visible_control"
+        ],
+        "error_code": null
+      },
+      "observed_url": "http://127.0.0.1:8135/channel-switch.html"
+    },
+    {
+      "id": "open-channel-picker",
+      "operation": "click",
+      "target": {
+        "role": "button",
+        "name": "Switch account"
+      },
+      "element": {
+        "uia_id": "704dc52424e64b01a589b9d858985a54",
+        "session_id": "81bbb82654b84215a0da9085d7ce390d",
+        "page_id": "386f5845b231492c8cd1e05f732335a3",
+        "frame_id": "996993b8df704a04b39501aeff0ca8b6",
+        "document_epoch": "9e9b5cd3f338471c86adcebee7579d71",
+        "role": "button",
+        "name": "Switch account",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 8.0,
+          "y": 134.875,
+          "width": 105.65625,
+          "height": 21.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "13807f247d4348bc8de1716daedc9622",
+        "uia_id": "704dc52424e64b01a589b9d858985a54",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 411.1834999639541,
+        "revision": 3,
+        "evidence": [
+          "visible_control"
+        ],
+        "error_code": null
+      },
+      "observed_url": "http://127.0.0.1:8135/channel-switch.html"
+    },
+    {
+      "id": "refuse-duplicate-display-name",
+      "operation": "find",
+      "target": {
+        "role": "button",
+        "name": "Creator channel"
+      },
+      "expected_error": "AMBIGUOUS_ELEMENT",
+      "outcome": "lookup_error",
+      "passed": true,
+      "error_code": "AMBIGUOUS_ELEMENT"
+    },
+    {
+      "id": "switch-by-handle",
+      "operation": "click",
+      "target": {
+        "role": "button",
+        "name": "Creator channel",
+        "scope": "@demo-cooking"
+      },
+      "element": {
+        "uia_id": "50b86018b9f642318346d4194f0490aa",
+        "session_id": "81bbb82654b84215a0da9085d7ce390d",
+        "page_id": "386f5845b231492c8cd1e05f732335a3",
+        "frame_id": "996993b8df704a04b39501aeff0ca8b6",
+        "document_epoch": "9e9b5cd3f338471c86adcebee7579d71",
+        "role": "button",
+        "name": "Creator channel",
+        "scope": "@demo-cooking",
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 115.15625,
+          "y": 176.875,
+          "width": 110.859375,
+          "height": 21.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "ad717c6174e84a68a7106e83a7d1df14",
+        "uia_id": "50b86018b9f642318346d4194f0490aa",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 538.9895000262186,
+        "revision": 3,
+        "evidence": [
+          "visible_text"
+        ],
+        "error_code": null
+      },
+      "observed_url": "http://127.0.0.1:8135/channel-switch.html"
+    },
+    {
+      "id": "check-upload-destination",
+      "operation": "click",
+      "target": {
+        "role": "button",
+        "name": "Upload video"
+      },
+      "element": {
+        "uia_id": "88eee86c4294452a923a5b11373cd54f",
+        "session_id": "81bbb82654b84215a0da9085d7ce390d",
+        "page_id": "386f5845b231492c8cd1e05f732335a3",
+        "frame_id": "996993b8df704a04b39501aeff0ca8b6",
+        "document_epoch": "9e9b5cd3f338471c86adcebee7579d71",
+        "role": "button",
+        "name": "Upload video",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 113.21875,
+          "y": 113.875,
+          "width": 93.8125,
+          "height": 21.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "90f73fad83bc4fd9b17ca771c04e410b",
+        "uia_id": "88eee86c4294452a923a5b11373cd54f",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 456.6589000169188,
+        "revision": 4,
+        "evidence": [
+          "visible_text"
+        ],
+        "error_code": null
+      },
+      "observed_url": "http://127.0.0.1:8135/channel-switch.html"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "SimpleHTTP/0.6 Python/3.14.5",
+    "retry_after": null
+  },
+  "controls_at_dom_content_loaded": 2,
+  "before": {
+    "url": "http://127.0.0.1:8135/channel-switch.html",
+    "inventory": "before.jsonl",
+    "page_id": "386f5845b231492c8cd1e05f732335a3",
+    "session_id": "81bbb82654b84215a0da9085d7ce390d",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 2,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2
+    },
+    "skipped_frames": 0
+  },
+  "after": {
+    "url": "http://127.0.0.1:8135/channel-switch.html",
+    "inventory": "after.jsonl",
+    "page_id": "386f5845b231492c8cd1e05f732335a3",
+    "session_id": "81bbb82654b84215a0da9085d7ce390d",
+    "revision": 4,
+    "controls": 2,
+    "in_viewport": 2,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2
+    },
+    "skipped_frames": 0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:51+00:00",
+  "requested_url": "https://clip.opus.pro/",
+  "candidate_workflow": "Check access to the clip editor",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 2,
+  "observed_url": "https://clip.opus.pro/dashboard",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "cloudflare",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://clip.opus.pro/dashboard",
+    "inventory": "before.jsonl",
+    "page_id": "472e6d641c7d41b6bd6aa0aa4a1e4d0b",
+    "session_id": "2336ba8cbd534e578bd4a7375f1569c0",
+    "revision": 1,
+    "controls": 2,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

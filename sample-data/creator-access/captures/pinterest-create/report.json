@@ -1,0 +1,72 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:37+00:00",
+  "requested_url": "https://www.pinterest.com/pin-creation-tool/",
+  "candidate_workflow": "Check the Pin creation gate",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 55,
+  "observed_url": "https://www.pinterest.com/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": null,
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://www.pinterest.com/",
+    "inventory": "before.jsonl",
+    "page_id": "9ddd963ca8044f0a9bb1419e8e780a74",
+    "session_id": "a55ccf6b9bdc4e4b8d2a0bcd498d6068",
+    "revision": 1,
+    "controls": 55,
+    "in_viewport": 19,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 24,
+      "combobox": 1,
+      "generic": 5,
+      "input": 1,
+      "link": 22,
+      "textbox": 2
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "2186f4303b60473ea9e0a9629fe5d40c",
+        "role": "textbox",
+        "name": "Email"
+      },
+      {
+        "uia_id": "48720fd63fce45318436b44877dc8cd5",
+        "role": "textbox",
+        "name": "Password"
+      }
+    ],
+    "account_entry": [
+      {
+        "uia_id": "ac936fc032d441c281f434bf13820bfb",
+        "role": "generic",
+        "name": "Skip to contentExploreAbout; Opens a new tabBusinesses; Opens a new tabCreate; Opens a new tabNews; Opens a new tabLog inSign upCreate the life you love on PinterestJoin Pinterest for freeI already have an accountMake holiday magic happen D"
+      },
+      {
+        "uia_id": "c27f3ca771f94945b4fa808dc39a6acd",
+        "role": "button",
+        "name": "Log in"
+      },
+      {
+        "uia_id": "89e6e8e6b0e641a8ba6a71bacfbc84af",
+        "role": "generic",
+        "name": "Sign in with Google Button"
+      },
+      {
+        "uia_id": "91d3d4b227974e47904b5c82eb258298",
+        "role": "link",
+        "name": "Log in"
+      }
+    ]
+  }
+}

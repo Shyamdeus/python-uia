@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Demo channel switcher</title>
+<h1>Creator workspace</h1>
+<p id="active">Active channel @demo-tech</p>
+<button id="account" type="button">Account menu</button>
+<div id="menu" hidden>
+    <button id="switch" type="button">Switch account</button>
+</div>
+<div id="channels" hidden>
+    <div data-uia-scope="@demo-tech"><span>@demo-tech</span><button type="button" data-handle="@demo-tech">Creator channel</button></div>
+    <div data-uia-scope="@demo-cooking"><span>@demo-cooking</span><button type="button" data-handle="@demo-cooking">Creator channel</button></div>
+</div>
+<button id="upload" type="button">Upload video</button>
+<p id="destination"></p>
+<script>
+    const menu = document.getElementById("menu");
+    const channels = document.getElementById("channels");
+    let selected = "@demo-tech";
+    document.getElementById("account").onclick = () => { menu.hidden = false; };
+    document.getElementById("switch").onclick = () => { channels.hidden = false; };
+    channels.onclick = ({target}) => {
+        if (!target.dataset.handle) return;
+        selected = target.dataset.handle;
+        document.getElementById("active").textContent = "Active channel " + selected;
+        document.getElementById("destination").textContent = "";
+        menu.hidden = true;
+        channels.hidden = true;
+    };
+    document.getElementById("upload").onclick = () => {
+        document.getElementById("destination").textContent = "Upload destination " + selected;
+    };
+</script>

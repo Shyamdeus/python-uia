@@ -1,0 +1,30 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:55+00:00",
+  "requested_url": "https://animoto.com/login",
+  "candidate_workflow": "Check entry to the video editor",
+  "mode": "anonymous entry-page discovery",
+  "status": "http_error",
+  "access": "access_denied",
+  "http_status": 403,
+  "controls": 0,
+  "observed_url": "https://animoto.com/login",
+  "navigation": {
+    "status": 403,
+    "outcome": "access_denied",
+    "server": "CloudFront",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://animoto.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "9e41589aacf84c62b076570c2bbc3534",
+    "session_id": "6ac1391e531a4e358a199e06c17e3eac",
+    "revision": 0,
+    "controls": 0,
+    "in_viewport": 0,
+    "visually_transparent": 0,
+    "role_counts": {},
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

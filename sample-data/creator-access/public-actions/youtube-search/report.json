@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "site": "YouTube public search",
+  "requested_url": "https://www.youtube.com/",
+  "captured_at_utc": "2026-12-08T09:15:30+00:00",
+  "coverage": "Submit a public search and verify the search results surface.",
+  "steps": [
+    {
+      "id": "fill-search",
+      "operation": "fill",
+      "target": {
+        "role": "combobox",
+        "name": "Search",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "4bfbfa658e8e44e09a5506eb99f97692",
+        "session_id": "095aa16ac58f43c685b68eb7cbea5489",
+        "page_id": "e51f184252e9452a9184a7d04a1054db",
+        "frame_id": "56748d905661495d9b54ef81674c19ac",
+        "document_epoch": "43b7dd1b48c044349434abff3487a01c",
+        "role": "combobox",
+        "name": "Search",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press",
+          "fill"
+        ],
+        "bounds": {
+          "x": 339.0,
+          "y": 16.0,
+          "width": 515.0,
+          "height": 24.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "15d58fbfca4540dfbc8cbb0271eea8dd",
+        "uia_id": "4bfbfa658e8e44e09a5506eb99f97692",
+        "action": "fill",
+        "status": "verified",
+        "duration_ms": 473.25280006043613,
+        "revision": 4,
+        "evidence": [
+          "field_value"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://www.youtube.com/"
+    },
+    {
+      "id": "open-results",
+      "operation": "click",
+      "target": {
+        "role": "button",
+        "name": "Search",
+        "in_viewport": true
+      },
+      "element": {
+        "uia_id": "b8dc5475cd5640e68c3c2feb399e2557",
+        "session_id": "095aa16ac58f43c685b68eb7cbea5489",
+        "page_id": "e51f184252e9452a9184a7d04a1054db",
+        "frame_id": "56748d905661495d9b54ef81674c19ac",
+        "document_epoch": "43b7dd1b48c044349434abff3487a01c",
+        "role": "button",
+        "name": "Search",
+        "scope": null,
+        "capabilities": [
+          "click",
+          "press"
+        ],
+        "bounds": {
+          "x": 858.0,
+          "y": 8.0,
+          "width": 64.0,
+          "height": 40.0
+        },
+        "in_viewport": true,
+        "hit_testable": true,
+        "visually_rendered": true
+      },
+      "outcome": "verified",
+      "passed": true,
+      "result": {
+        "action_id": "aa7634405ed94dba8f713ea2823aca23",
+        "uia_id": "b8dc5475cd5640e68c3c2feb399e2557",
+        "action": "click",
+        "status": "verified",
+        "duration_ms": 1339.116599992849,
+        "revision": 8,
+        "evidence": [
+          "url",
+          "visible_control"
+        ],
+        "error_code": null
+      },
+      "observed_url": "https://www.youtube.com/results"
+    }
+  ],
+  "passed": true,
+  "initial_http_status": 200,
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "ESF",
+    "retry_after": null
+  },
+  "controls_at_dom_content_loaded": 0,
+  "before": {
+    "url": "https://www.youtube.com/",
+    "inventory": "before.jsonl",
+    "page_id": "e51f184252e9452a9184a7d04a1054db",
+    "session_id": "095aa16ac58f43c685b68eb7cbea5489",
+    "revision": 3,
+    "controls": 13,
+    "in_viewport": 12,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 5,
+      "combobox": 1,
+      "generic": 1,
+      "link": 6
+    },
+    "skipped_frames": 1
+  },
+  "after": {
+    "url": "https://www.youtube.com/results",
+    "inventory": "after.jsonl",
+    "page_id": "e51f184252e9452a9184a7d04a1054db",
+    "session_id": "095aa16ac58f43c685b68eb7cbea5489",
+    "revision": 9,
+    "controls": 78,
+    "in_viewport": 32,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 23,
+      "combobox": 1,
+      "generic": 10,
+      "link": 38,
+      "tab": 6
+    },
+    "skipped_frames": 0
+  }
+}

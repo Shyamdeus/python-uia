@@ -1,0 +1,32 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:49+00:00",
+  "requested_url": "https://app.heygen.com/",
+  "candidate_workflow": "Check access to the creator workspace",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "loaded",
+  "http_status": 200,
+  "controls": 1,
+  "observed_url": "https://app.heygen.com/",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": "Unknow",
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://app.heygen.com/",
+    "inventory": "before.jsonl",
+    "page_id": "ee1bf1754f424b09a00b92e1a8569b03",
+    "session_id": "60598ff4922843c7af6d188fe8126ea1",
+    "revision": 1,
+    "controls": 1,
+    "in_viewport": 1,
+    "visually_transparent": 0,
+    "role_counts": {
+      "generic": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {}
+}

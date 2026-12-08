@@ -2,7 +2,7 @@
 
 ## Alpha status
 
-Version 0.1.0a3 includes the browser foundation, DOM scanner, verified actions, frame and open shadow-root inspection, named session profiles, CLI, and authenticated local API. Six runnable framework fixtures and five anonymous public-site workflows cover the current compatibility examples. The [website automation catalog](sample-data/automation/README.md) adds 148 public entry pages and a verified local login and media workflow. See the [public-site sample data](sample-data/README.md) and [benchmark guide](benchmarks/README.md) for the original checks.
+Version 0.1.0a4 includes the browser foundation, DOM scanner, verified actions, frame and open shadow-root inspection, named session profiles, CLI, and authenticated local API. Six runnable framework fixtures and five anonymous public-site workflows cover the current compatibility examples. The [website automation catalog](sample-data/automation/README.md) adds 148 public entry pages and a verified local login and media workflow. The [creator access samples](sample-data/creator-access/README.md) cover 28 additional entry checks and a verified local channel switch. See the [public-site sample data](sample-data/README.md) and [benchmark guide](benchmarks/README.md) for the original checks.
 
 The milestones below retain the original acceptance targets. Broader framework and UI-library coverage, headed benchmark runs, full persistent browser profiles, and optional MCP, desktop, and vision work remain roadmap items.
 

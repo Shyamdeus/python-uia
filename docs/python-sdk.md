@@ -47,9 +47,13 @@ A result can be `verified`, `executed` without a requested outcome, `unverified`
 
 UIA IDs and reported rectangle coordinates refer to the document as scanned. Bounds for iframe controls use the iframe viewport. The scanner records transparent native selects if they receive pointer hits and marks them with `visually_rendered=False`. In-page styles, menus, and overlays can affect actionability after the scan, so action execution checks the live element.
 
+## Diagnose an access problem
+
+Use `await page.navigate(url)` for a typed `NavigationResult`. It reports the final URL, HTTP status, outcome, and any server or `Retry-After` header. A confirmed Cloudflare challenge reports `challenge`, including when its HTTP status is successful. Inspect the destination and controls before acting on a loaded page. The existing `goto()` method still returns the HTTP status. [Creator access samples](../sample-data/creator-access/README.md)
+
 ## Attach media and verify the application response
 
-Find a native file input by role and name, or find the button that opens its file chooser. Call `await page.upload(control.uia_id, photo_path, expect=Expectation(visible_text="Image attached"))`. The action verifies selected filenames and sizes. The supplied condition checks the application's response after attachment. The [creator demo](../sample-data/automation/README.md) shows both attachment styles and a server receipt for post and story drafts.
+Find a native file input by role and name, or find the button that opens its file chooser. Call `await page.upload(control.uia_id, photo_path, expect=Expectation(visible_text="Image attached"))`. The action verifies selected filenames and sizes. The supplied condition checks the application's response after attachment. Use `await page.probe_file_chooser(control.uia_id)` to verify that a trigger opens a chooser while leaving file selection to a separate action. The [creator demo](../sample-data/automation/README.md) shows both attachment styles and a server receipt for post and story drafts.
 
 ## Work with named profiles
 

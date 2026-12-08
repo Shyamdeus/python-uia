@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-12-08T09:12:40+00:00",
+  "requested_url": "https://www.flickr.com/photos/upload/",
+  "candidate_workflow": "Check photo upload access",
+  "mode": "anonymous entry-page discovery",
+  "status": "scanned",
+  "access": "sign_in_page",
+  "http_status": 200,
+  "controls": 10,
+  "observed_url": "https://identity.flickr.com/login",
+  "navigation": {
+    "status": 200,
+    "outcome": "loaded",
+    "server": null,
+    "retry_after": null
+  },
+  "inventory": {
+    "url": "https://identity.flickr.com/login",
+    "inventory": "before.jsonl",
+    "page_id": "9cdb3d8793374dbd9441f7064c6c5a71",
+    "session_id": "5d52f711e050411993d2b38e843de479",
+    "revision": 1,
+    "controls": 10,
+    "in_viewport": 10,
+    "visually_transparent": 0,
+    "role_counts": {
+      "button": 2,
+      "link": 7,
+      "textbox": 1
+    },
+    "skipped_frames": 0
+  },
+  "signals": {
+    "credential_field": [
+      {
+        "uia_id": "f677a48d73ce47fa94aad12c86557d10",
+        "role": "textbox",
+        "name": "Email address"
+      }
+    ]
+  }
+}
